@@ -1,7 +1,7 @@
-import { CARD_BACKGROUNDS } from '@/constants'
-import { CardHeight, CardWidth } from '@/types'
+import { CARD_BACKGROUNDS } from "@/constants";
+import { CardHeight, CardWidth } from "@/types";
 
-import Card from './Card'
+import Card from "./Card";
 
 export default function FirstRow() {
   return (
@@ -19,7 +19,8 @@ export default function FirstRow() {
         title="Market. Limit. Custom. All Optimized. Find it first. Trade it first."
         subtitle="Sub-block execution with MEV-resistant routing and priority optimization."
         description="Our proprietary execution engine and colocated infrastructure mean your orders don't wait in line — they cut to the front."
+        backgroundImage={CARD_BACKGROUNDS.SMART_ROUTING}
       />
     </div>
-  )
+  );
 }

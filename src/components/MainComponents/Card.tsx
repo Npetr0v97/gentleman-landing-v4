@@ -1,16 +1,7 @@
 import Image from 'next/image'
 
 import { CARD_HEIGHT_CLASSES, CARD_WIDTH_CLASSES } from '@/constants'
-import { CardHeight, CardWidth } from '@/types'
-
-interface CardProps {
-  title: string
-  subtitle: string
-  description: string
-  height?: CardHeight
-  width?: CardWidth
-  backgroundImage?: string
-}
+import type { CardProps } from '@/types'
 
 export default function Card({
   title,

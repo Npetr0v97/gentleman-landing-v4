@@ -1,5 +1,3 @@
-import type { ReactNode } from 'react'
-
 export type Corner = 'top-left' | 'top-right' | 'bottom-left' | 'bottom-right'
 
 export enum CardHeight {
@@ -18,12 +16,10 @@ export interface CornerDecorationProps {
 }
 
 export interface CardProps {
-  children?: ReactNode
   title?: string
   subtitle?: string
   description?: string
   height?: CardHeight
   width?: CardWidth
   backgroundImage?: string
-  className?: string
 }

@@ -20,15 +20,15 @@ export const CARD_HEIGHT_CLASSES: Record<CardHeight, string> = {
 };
 
 export const CARD_WIDTH_CLASSES: Record<CardWidth, string> = {
-  NARROW: "min-w-[250px] flex-1",
-  WIDE: "w-[780px] shrink-0",
+  NARROW: "w-full lg:min-w-[250px] lg:w-auto lg:flex-1",
+  WIDE: "w-full lg:w-[780px] lg:flex-none",
 };
 
 export const CARD_BACKGROUNDS = {
-  HFT_ENGINE: "/cards/hft-engine.webp",
-  SMART_ROUTING: "/cards/smart-routing.webp",
-  MEV_PROTECTION: "/cards/mev-protection.webp",
-  LIMIT_ORDERS: "/cards/limit-orders.webp",
-  COPY_TRADING: "/cards/copy-trading.webp",
-  TELEGRAM_BOT: "/cards/telegram-bot.webp",
+  HFT_ENGINE: "/cards/mock-card-image.png",
+  SMART_ROUTING: "/cards/mock-card-image.png",
+  MEV_PROTECTION: "/cards/mock-card-image.png",
+  LIMIT_ORDERS: "/cards/mock-card-image.png",
+  COPY_TRADING: "/cards/mock-card-image.png",
+  TELEGRAM_BOT: "/cards/mock-card-image.png",
 } as const;

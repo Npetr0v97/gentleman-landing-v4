@@ -4,9 +4,9 @@ import ExecuteLogo from "./ExecuteLogo";
 
 export default function Header() {
   return (
-    <header className="sticky top-0 z-50 flex items-center justify-between px-6 py-6 backdrop-blur-sm bg-dark-blur/20 md:px-16">
-      {/* Empty left section to balance layout */}
-      <div className="flex-1" />
+    <header className="sticky top-0 z-50 flex items-center justify-between px-5 py-1.5 backdrop-blur-sm bg-dark-blur/20 lg:px-16 lg:py-6">
+      {/* Empty left section to balance layout - hidden on small */}
+      <div className="hidden flex-1 lg:block" />
 
       {/* Centered Logo */}
       <Link href="/" className="flex items-center gap-1.5">
@@ -17,16 +17,16 @@ export default function Header() {
       </Link>
 
       {/* Right Navigation */}
-      <nav className="flex flex-1 items-center justify-end gap-3">
+      <nav className="flex items-center gap-3 lg:flex-1 lg:justify-end">
         <Link
           href="/login"
-          className="rounded-[5px] px-4 py-3 text-base font-medium text-typo-active transition-colors hover:bg-typo-active/10"
+          className="flex w-[68px] items-center justify-center rounded-[5px] py-3 text-base font-medium text-typo-active transition-colors hover:bg-typo-active/10 lg:w-[83px]"
         >
           Log In
         </Link>
         <Link
           href="/signup"
-          className="rounded-[5px] bg-special-btn-dark px-4 py-3 text-base font-medium text-typo-active transition-colors hover:bg-special-btn-mid"
+          className="flex w-[85px] items-center justify-center rounded-[5px] bg-special-btn-dark py-3 text-base font-medium text-typo-active transition-colors hover:bg-special-btn-mid lg:w-[102px]"
         >
           Sign Up
         </Link>
