@@ -1,0 +1,21 @@
+import Divider from './Divider'
+
+export default function Header() {
+  return (
+    <header className="sticky top-0 z-50 flex flex-col items-center justify-center gap-1 bg-black pt-2.5 pb-2.5">
+      <h2 className="font-fyodor text-5xl leading-normal tracking-tight text-typo-active text-center">
+        Precision, Layer by Layer
+      </h2>
+      <div className="h-2.5 w-full" />
+      <Divider />
+
+      {/* Gradient fade overlay - sticks below header */}
+      <div
+        className="pointer-events-none absolute left-0 right-0 top-full h-24"
+        style={{
+          background: 'linear-gradient(to bottom, hsl(var(--black)) 0%, transparent 100%)',
+        }}
+      />
+    </header>
+  )
+}
