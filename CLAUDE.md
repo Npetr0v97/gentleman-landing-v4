@@ -49,6 +49,27 @@ components/Hero/
 └── HeroAnimation.tsx   # Sub-component
 ```
 
+### Barrel Exports
+
+Use `index.ts` files to re-export from folders:
+
+```ts
+// components/index.ts
+export { Hero } from './Hero'
+export { Features } from './Features'
+export { Footer } from './Footer'
+```
+
+```tsx
+// ✅ GOOD - Clean imports
+import { Hero, Features, Footer } from '@/components'
+
+// ❌ BAD - Verbose imports
+import { Hero } from '@/components/Hero'
+import { Features } from '@/components/Features'
+import { Footer } from '@/components/Footer'
+```
+
 ---
 
 ## Animations
