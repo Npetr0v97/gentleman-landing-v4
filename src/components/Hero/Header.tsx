@@ -4,7 +4,7 @@ import { ExecuteLogo } from './ExecuteLogo'
 
 export function Header() {
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-6 backdrop-blur-sm bg-dark-blur/20 md:px-16">
+    <header className="sticky top-0 z-50 flex items-center justify-between px-6 py-6 backdrop-blur-sm bg-dark-blur/20 md:px-16">
       {/* Empty left section to balance layout */}
       <div className="flex-1" />
 
