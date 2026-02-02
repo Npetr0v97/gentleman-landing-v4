@@ -1,4 +1,4 @@
-import type { CardHeight, CardWidth, Corner } from "@/types";
+import type { CardHeight, CardWidth, Corner, CornerDecorationVariant } from "@/types";
 
 export const CORNER_POSITION_CLASSES: Record<Corner, string> = {
   "top-left": "top-0 left-0",
@@ -12,6 +12,11 @@ export const CORNER_BORDER_CLASSES: Record<Corner, string> = {
   "top-right": "border-t border-r",
   "bottom-left": "border-b border-l",
   "bottom-right": "border-b border-r",
+};
+
+export const CORNER_DECORATION_COLOR_CLASSES: Record<CornerDecorationVariant, string> = {
+  DEFAULT: "border-active-stroke-1",
+  SPECIAL: "border-typo-special-case",
 };
 
 export const CARD_HEIGHT_CLASSES: Record<CardHeight, string> = {
@@ -32,3 +37,17 @@ export const CARD_BACKGROUNDS = {
   COPY_TRADING: "/cards/mock-card-image.png",
   TELEGRAM_BOT: "/cards/mock-card-image.png",
 } as const;
+
+const MOCK_BRAND_ICON = "/brands/mock-brand-image.svg";
+
+export const BRAND_ITEMS = [
+  { label: "Solana", icon: MOCK_BRAND_ICON },
+  { label: "Ethereum", icon: MOCK_BRAND_ICON },
+  { label: "Base", icon: MOCK_BRAND_ICON },
+  { label: "BNB", icon: MOCK_BRAND_ICON },
+  { label: "Moonshot", icon: MOCK_BRAND_ICON },
+  { label: "Mayhem", icon: MOCK_BRAND_ICON },
+  { label: "Bonk", icon: MOCK_BRAND_ICON },
+  { label: "Believe", icon: MOCK_BRAND_ICON },
+  { label: "Soar", icon: MOCK_BRAND_ICON },
+] as const;
