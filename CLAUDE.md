@@ -115,11 +115,16 @@ Define animations in globals.css:
 
 ### Rendering Strategy
 
-This is a static landing page. Next.js App Router uses **Static Generation (SSG)** by default.
+Next.js App Router uses **Static Generation (SSG)** by default.
 
 - Pages are pre-rendered at build time
 - No server needed at runtime = fastest possible load
-- SSR is unnecessary for static content
+- Interactive components (`'use client'`) hydrate on the client after load
+
+**SSG + Client Components = best of both worlds:**
+- Initial HTML loads instantly (static)
+- Tabs, accordions, forms become interactive after hydration
+- No SSR server needed
 
 ### Bundle Size
 
