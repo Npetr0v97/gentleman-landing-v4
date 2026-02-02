@@ -1,8 +1,8 @@
 import Link from "next/link";
 
-import { ExecuteLogo } from "./ExecuteLogo";
+import ExecuteLogo from "./ExecuteLogo";
 
-export function Header() {
+export default function Header() {
   return (
     <header className="sticky top-0 z-50 flex items-center justify-between px-6 py-6 backdrop-blur-sm bg-dark-blur/20 md:px-16">
       {/* Empty left section to balance layout */}
@@ -11,7 +11,7 @@ export function Header() {
       {/* Centered Logo */}
       <Link href="/" className="flex items-center gap-1.5">
         <ExecuteLogo />
-        <span className="font-display text-4xl font-bold uppercase tracking-tight text-white">
+        <span className="font-display text-4xl font-bold uppercase tracking-tight text-typo-active">
           Execute
         </span>
       </Link>

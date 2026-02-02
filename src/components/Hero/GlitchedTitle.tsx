@@ -1,4 +1,4 @@
-export function GlitchedTitle() {
+export default function GlitchedTitle() {
   return (
     <div className="relative select-none">
       {/* Main text */}

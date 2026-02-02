@@ -1,7 +1,7 @@
 import { CORNER_BORDER_CLASSES, CORNER_POSITION_CLASSES } from '@/constants'
 import type { CornerDecorationProps } from '@/types'
 
-export function CornerDecoration({
+export default function CornerDecoration({
   corner,
   className = '',
 }: CornerDecorationProps) {

@@ -1,1 +1,1 @@
-export { MainComponents } from './MainComponents'
+export { default as MainComponents } from './MainComponents'

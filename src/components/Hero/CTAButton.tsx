@@ -2,9 +2,9 @@
 
 import { useState } from "react";
 
-import { CornerDecoration } from "./CornerDecoration";
+import CornerDecoration from "./CornerDecoration";
 
-export function CTAButton() {
+export default function CTAButton() {
   const [isHovered, setIsHovered] = useState(false);
 
   return (

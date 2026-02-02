@@ -1,7 +1,7 @@
-import { CTAButton } from './CTAButton'
-import { GlitchedTitle } from './GlitchedTitle'
+import CTAButton from './CTAButton'
+import GlitchedTitle from './GlitchedTitle'
 
-export function HeroContent() {
+export default function HeroContent() {
   return (
     <div className="flex flex-1 flex-col items-center justify-center gap-[70px] px-5 lg:px-0">
       {/* Text container */}
