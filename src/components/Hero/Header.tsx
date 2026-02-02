@@ -14,7 +14,7 @@ export function Header() {
         className="flex items-center gap-1.5 transition-opacity hover:opacity-80"
       >
         <ExecuteLogo />
-        <span className="text-4xl font-bold uppercase tracking-tight text-typo-active">
+        <span className="font-display text-4xl font-bold uppercase tracking-tight text-typo-active">
           Execute
         </span>
       </Link>

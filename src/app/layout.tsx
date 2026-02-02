@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Jost } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -10,6 +11,26 @@ const geistSans = Geist({
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+});
+
+const jost = Jost({
+  variable: "--font-jost",
+  subsets: ["latin"],
+  weight: ["700"],
+});
+
+const fyodor = localFont({
+  src: "../fonts/Fyodor-Bold.ttf",
+  variable: "--font-fyodor",
+  weight: "700",
+});
+
+const imuch = localFont({
+  src: [
+    { path: "../fonts/iMuch Regular.otf", weight: "400" },
+    { path: "../fonts/iMuch Bold.otf", weight: "700" },
+  ],
+  variable: "--font-imuch",
 });
 
 export const metadata: Metadata = {
@@ -25,7 +46,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${jost.variable} ${fyodor.variable} ${imuch.variable} antialiased`}
       >
         {children}
       </body>

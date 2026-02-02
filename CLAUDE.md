@@ -204,20 +204,32 @@ const MapWidget = dynamic(() => import('@/components/MapWidget'), {
 
 ### Fonts
 
-Using `next/font` for optimized font loading (already configured in layout.tsx):
+Using `next/font` for optimized font loading (configured in layout.tsx):
+
+| Usage | Font | Class |
+|-------|------|-------|
+| Default (body) | iMuch | (none needed) |
+| "EXECUTE" logo | Jost | `font-display` |
+| Special headings | Fyodor | `font-fyodor` |
+| Code | Geist Mono | `font-mono` |
 
 ```tsx
-import { Geist } from 'next/font/google'
+// Default - uses iMuch automatically
+<p>Body text</p>
 
-const geist = Geist({
-  subsets: ['latin'],  // Only load needed characters
-  variable: '--font-geist-sans',
-})
+// Jost for branding
+<span className="font-display">EXECUTE</span>
+
+// Fyodor for special headings
+<h2 className="font-fyodor">Heading</h2>
+
+// Monospace for code
+<code className="font-mono">const x = 1</code>
 ```
 
-- Fonts are self-hosted (no external requests)
-- Subsets reduce file size
-- CSS variables enable Tailwind integration
+- Fonts are self-hosted via `next/font` (no external requests)
+- Local fonts (iMuch, Fyodor) in `src/fonts/`
+- Google fonts (Jost, Geist) loaded automatically
 
 ### Code Splitting
 
