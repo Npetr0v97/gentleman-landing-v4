@@ -1,6 +1,6 @@
-import Link from 'next/link'
+import Link from "next/link";
 
-import { ExecuteLogo } from './ExecuteLogo'
+import { ExecuteLogo } from "./ExecuteLogo";
 
 export function Header() {
   return (
@@ -9,12 +9,9 @@ export function Header() {
       <div className="flex-1" />
 
       {/* Centered Logo */}
-      <Link
-        href="/"
-        className="flex items-center gap-1.5 transition-opacity hover:opacity-80"
-      >
+      <Link href="/" className="flex items-center gap-1.5">
         <ExecuteLogo />
-        <span className="font-display text-4xl font-bold uppercase tracking-tight text-typo-active">
+        <span className="font-display text-4xl font-bold uppercase tracking-tight text-white">
           Execute
         </span>
       </Link>
@@ -35,5 +32,5 @@ export function Header() {
         </Link>
       </nav>
     </header>
-  )
+  );
 }

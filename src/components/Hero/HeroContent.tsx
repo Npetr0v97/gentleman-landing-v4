@@ -1,12 +1,12 @@
 import { CTAButton } from './CTAButton'
+import { GlitchedTitle } from './GlitchedTitle'
 
 export function HeroContent() {
   return (
-    <div className="flex flex-1 flex-col items-center justify-center gap-[70px]">
+    <div className="flex flex-1 flex-col items-center justify-center gap-[70px] px-5 lg:px-0">
       {/* Text container */}
       <div className="flex flex-col items-center">
-        {/* Placeholder for glitched title - will be added later */}
-        <div className="min-h-[93px]" />
+        <GlitchedTitle />
 
         {/* Subtitle */}
         <p className="max-w-[810px] text-center text-2xl leading-[1.45] tracking-tight text-typo-sec">

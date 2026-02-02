@@ -1,29 +1,31 @@
-import { CornerDecoration } from './CornerDecoration'
+"use client";
+
+import { useState } from "react";
+
+import { CornerDecoration } from "./CornerDecoration";
 
 export function CTAButton() {
+  const [isHovered, setIsHovered] = useState(false);
+
   return (
-    <div className="flex flex-col items-center backdrop-blur-sm">
-      {/* Top corners */}
-      <div className="flex w-full items-center justify-between bg-dark-blur/20 px-0">
-        <CornerDecoration />
-        <CornerDecoration className="scale-x-[-1]" />
-      </div>
-
-      {/* Button content */}
-      <div className="flex h-[50px] w-full items-center justify-center bg-dark-blur/20 px-[60px]">
-        <button
-          type="button"
-          className="flex h-full w-[207px] items-center justify-center rounded-[10px] text-xl font-bold uppercase tracking-tight text-typo-kicker backdrop-blur-xl transition-colors hover:text-typo-sec"
-        >
-          start now
-        </button>
-      </div>
-
-      {/* Bottom corners */}
-      <div className="flex w-full items-center justify-between bg-dark-blur/20 px-0">
-        <CornerDecoration className="rotate-180" />
-        <CornerDecoration className="rotate-180 scale-x-[-1]" />
-      </div>
-    </div>
-  )
+    <button
+      type="button"
+      onMouseEnter={() => setIsHovered(true)}
+      onMouseLeave={() => setIsHovered(false)}
+      className="relative cursor-pointer bg-dark-blur/20 px-[60px] py-3 backdrop-blur-sm"
+    >
+      {/* Corner decorations */}
+      <CornerDecoration corner="top-left" />
+      <CornerDecoration corner="top-right" />
+      <CornerDecoration corner="bottom-left" />
+      <CornerDecoration corner="bottom-right" /> {/* Button text */}
+      <span
+        className={`flex h-[50px] w-[207px] items-center justify-center rounded-[10px] text-xl font-bold uppercase tracking-tight transition-colors ${
+          isHovered ? "text-typo-special-case" : "text-typo-kicker"
+        }`}
+      >
+        {isHovered ? "launch app" : "start now"}
+      </span>
+    </button>
+  );
 }
