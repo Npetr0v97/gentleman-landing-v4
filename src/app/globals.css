@@ -1,26 +1,283 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /*===COLOR PALETTE===*/
+  /* Base */
+  --base-1: 240 26% 25%; /* Base/Base-1 #2F2F50 */
+  --base-2: 240 29% 18%; /* Base/Base-2 #20203A */
+  --base-2-20: 240 29% 18% / 0.2; /* Base/Base-2-20% rgba(32, 32, 58, 0.20) */
+  --section-fill-1: 240 30% 12%; /* Base/Section-Fill-1 #151527 */
+  --section-fill-2: 240 32% 9%; /* Base/Section-Fill-2 #0F0F1D */
+  --bg-1: 240 28% 14%; /* Base/Background-1 #1A1A2E */
+  --bg-2: 240 38% 6%; /* Base/Background-2 #0A0A16 */
+  --bg-3: 240 44% 4%; /* Base/Background-3 #05050D */
+
+  /* Standard Buttons */
+  --btn-100: 240 46% 70%; /* Buttons/Button-100 #9191D6 */
+  --btn-200: 240 27% 43%; /* Buttons/Button-200 #50508C */
+  --btn-300: 240 25% 25%; /* Buttons/Button-300 #303050 */
+  --btn-default: 240 29% 18%; /* Buttons/Button-Default #20203A */
+  --disable-1: 240 29% 15%; /* Buttons/Disable-1 #1C1C33 */
+  --disable-2: 240 21% 13%; /* Buttons/Disable-2 #1B1B29 */
+  --special-btn-light: 243 75% 59%; /* Buttons/Special-Button-Light #4F46E5 */
+  --special-btn-mid: 245 58% 51%; /* Buttons/Special-Button-Mid #4338CA */
+  --special-btn-dark: 244 55% 41%; /* Buttons/Special-Button-Dark #3730A3 */
+
+  /* Brand Buttons */
+  --raydium-btn: 272 72% 47%; /* Raydium/Button #7E22CE */
+  --raydium-btn-hover: 273 67% 39%; /* Raydium/Button-hover #6B21A8 */
+  --meteora-btn: 12 96% 58%; /* Meteora/Button #FB582E */
+  --meteora-btn-hover: 13 69% 41%; /* Meteora/Button-hover #B03E20 */
+  --pump-fun-btn: 163 94% 24%; /* PumpFun/Button #047857 */
+  --pump-fun-btn-hover: 171 79% 15%; /* PumpFun/Button-hover #08463D */
+
+  /* Memefield Buttons */
+  --mf-new-creations: 179 84% 10%; /* Buttons/MF-Buy-New-Creations #042F2E */
+  --btn-mf-buy-new-creations: 179 84% 10%; /* Buttons/MF-Buy-New-Creations #042F2E */
+  --btn-mf-buy-new-creations-hover: 171 79% 15%; /* Buttons/MF-Buy-New-Creations-Hover #08463D */
+  --mf-about-to-graduate: 244 55% 41%; /* Buttons/MF-Buy-About-To-Graduate #3730A3 */
+  --btn-mf-buy-about-to-graduate: 244 55% 41%; /* Buttons/MF-Buy-About-To-Graduate #3730A3 */
+  --btn-mf-buy-about-to-graduate-hover: 245 58% 51%; /* Buttons/MF-Buy-About-To-Graduate-Hover #4338CA */
+  --mf-graduated: 40 96% 32%; /* Buttons/MF-Buy-Graduated #A26E03 */
+  --btn-mf-buy-graduated: 40 96% 32%; /* Buttons/MF-Buy-Graduated #A26E03 */
+  --btn-mf-buy-graduated-hover: 45 93% 47%; /* Buttons/MF-Buy-Graduated-Hover #EAB308 */
+
+  /* Borders */
+  --stroke-main: 240 29% 16%; /* Borders/Main-Stroke #1D1D35 */
+  --active-stroke-1: 240 31% 35%; /* Borders/Active-Stroke #3D3D75 */
+  --active-stroke-2: 0 0% 100%; /* Borders/Active-Stroke-2 #FFFFFF */
+  --nav-tab: 0 0% 100%; /* Borders/Nav-Tab #FFFFFF */
+  --special-case-stroke: 243 75% 59%; /* Borders/Special-Case-Stroke #4F46E5 */
+  --error-stroke: 343 80% 35%; /* Borders/Error-Stroke #9F1239 */
+
+  /* Icons */
+  --icon-light: 240 17% 53%; /* Icons / Light #72729A */
+  --icon-medium: 240 17% 36%; /* Icons/Medium #4D4D6D */
+  --icon-dark: 240 18% 26%; /* Icons/Dark #36364D */
+  --icon-active: 0 0% 100%; /* Icons/Active #FFFFFF */
+  --icon-special-case: 243 75% 59%; /* Icons/Special-Case #4F46E5 */
+
+  /* Typography */
+  --typo-active: 0 0% 100%; /* Typography/Active #FFFFFF */
+  --typo-sec: 240 15% 74%; /* Typography/Secondary #B3B3C7 */
+  --typo-kicker: 240 7% 55%; /* Typography/Kicker #838393 */
+  --typo-special-case: 243 75% 59%; /* Typography/Special-Case #4F46E5 */
+  --typo-error: 347 77% 50%; /* Typography/Error #E11D48 */
+
+  /* Buy Case */
+  --green-main: 160 84% 39%; /* Buy Case/Green-Main #10B981 */
+  --green-main-hex: #10b981; /* Required for the Trading View Chart */
+  --green-secondary-1: 163 94% 24%; /* Buy Case/Green-Secondary-1 #047857 */
+  --green-secondary-2: 171 79% 15%; /* Buy Case/Green-Secondary-2 #08463D */
+  --green-dark: 179 84% 10%; /* Buy Case/Green-Dark #042F2E */
+  --green-buy-button: 163 94% 24%; /* Buy Case/Green-Buy-Button #047857 */
+
+  /* Sell Case */
+  --red-main: 347 77% 50%; /* Sell Case/Red-Main #E11D48 */
+  --red-main-hex: #e11d48; /* Required for the Trading View Chart */
+  --red-secondary-1: 343 80% 35%; /* Sell Case/Red-Secondary-1 #9F1239 */
+  --red-secondary-2: 343 81% 22%; /* Sell Case/Red-Secondary-2 #660B25 */
+  --red-dark: 341 34% 13%; /* Sell Case/Red-Dark #2B151C */
+  --red-sell-button: 343 80% 35%; /* Sell Case/Red-Sell-Button #9F1239 */
+
+  /* Toggle Switch */
+  --border-on: 163 94% 24%; /* Toggle Switch/Border-On #047857 */
+  --header-on: 156 72% 67%; /* Toggle Switch/Head-On #6EE7B7 */
+  --header-off: 353 96% 82%; /* Toggle Switch/Head-Off #FDA4AF */
+  --border-off: 343 80% 35%; /* Toggle Switch/Border-Off #9F1239 */
+
+  /* Absolute Colors */
+  --white: 0 0% 100%; /* #FFFFFF */
+  --black: 0 0% 0%; /* #000000 */
+  --red: 0 100% 50%; /* #FF0000 */
+  --green: 124 100% 50%; /* #00FF11 */
+  --blue: 251 100% 50%; /* #2F00FF */
+
+  /* Custom */
+  --custom-blue: 227 76% 55%; /* Custom/Blue #355BE3 */
+  --custom-yellow-400: 46 97% 65%; /* Custom/Yellow-400 #FCD34D */
+  --custom-yellow-600: 45 93% 47%; /* Custom/Yellow-600 #EAB308 */
+  --custom-yellow-700: 41 96% 40%; /* Custom/Yellow-700 #CA8A04 */
+  --custom-yellow-900: 50 78% 9%; /* Custom/Yellow-900 #292305 */
+  --custom-purple-600: 271 91% 65%; /* Custom/Purple-600 #A855F7 */
+  --custom-purple-700: 272 72% 47%; /* Custom/Purple-700 #7E22CE */
+  --custom-purple-800: 273 67% 39%; /* Custom/Purple-800 #6B21A8 */
+  --custom-purple-900: 274 87% 21%; /* Custom/Purple-900 #3B0764 */
+  --custom-purple-950: 269 75% 14%; /* Custom/Purple-950 #23093E */
+  --custom-pink-400: 329 86% 70%; /* Custom/Pink-400 #F472B6 */
+  --custom-pink-500: 330 81% 60%; /* Custom/Pink-500 #EC4899 */
+  --custom-pink-600: 333 71% 51%; /* Custom/Pink-600 #DB2777 */
+  --custom-pink-700: 335 78% 42%; /* Custom/Pink-700 #BE185D */
+  --custom-pink-800: 336 74% 35%; /* Custom/Pink-800 #9D174D */
+  --custom-pink-900: 336 69% 30%; /* Custom/Pink-900 #831843 */
+  --custom-pink-950: 336 84% 17%; /* Custom/Pink-950 #500724 */
+
+  /* Indigo */
+  --indigo-100: 226 100% 94%; /* Indigo/Indigo-100 #E0E7FF */
+  --indigo-200: 228 96% 89%; /* Indigo/Indigo-200 #C7D2FE */
+  --indigo-300: 227 76% 80%; /* Indigo/Indigo-300 #A5B6F3 */
+  --indigo-400: 234 89% 74%; /* Indigo/Indigo-400 #818CF8 */
+  --indigo-500: 239 84% 67%; /* Indigo/Indigo-500 #6366F1 */
+  --indigo-600: 243 75% 59%; /* Indigo/Indigo-600 #4F46E5 */
+  --indigo-700: 245 58% 51%; /* Indigo/Indigo-700 #4338CA */
+  --indigo-800: 244 55% 41%; /* Indigo/Indigo-800 #3730A3 */
+  --indigo-900: 242 47% 34%; /* Indigo/Indigo-900 #312E81 */
+  --indigo-950: 244 47% 20%; /* Indigo/Indigo-950 #1E1B4B */
+
+  /* Execute Logo */
+  --logo-right-wing-blue: 237 100% 50%; /* EXE Logo/Right-wing-blue #000DFF */
+  --logo-left-wing-red: 0 100% 50%; /* EXE Logo/Left-wing-red #FF0000 */
+  --logo-white: 0 0% 100%; /* EXE Logo/White #FFFFFF */
+
+  /*===BLUR COLORS===*/
+  --dark-blur: 0 0% 0%; /* Blur-Effect/Dark #000000 */
+  --light-blur: 0 0% 100%; /* Blur-Effect/Light #FFFFFF */
+  --special-blur: 243 75% 59%; /* Blur-Effect/Dark #4F46E5 */
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  /* Breakpoints */
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 800px;
+  --breakpoint-lg: 1280px;
+
+  /* Base */
+  --color-base-1: hsl(var(--base-1));
+  --color-base-2: hsl(var(--base-2));
+  --color-base-2-20: hsl(var(--base-2-20));
+  --color-section-fill-1: hsl(var(--section-fill-1));
+  --color-section-fill-2: hsl(var(--section-fill-2));
+  --color-bg-1: hsl(var(--bg-1));
+  --color-bg-2: hsl(var(--bg-2));
+  --color-bg-3: hsl(var(--bg-3));
+
+  /* Standard Buttons */
+  --color-btn-100: hsl(var(--btn-100));
+  --color-btn-200: hsl(var(--btn-200));
+  --color-btn-300: hsl(var(--btn-300));
+  --color-btn-default: hsl(var(--btn-default));
+  --color-disable-1: hsl(var(--disable-1));
+  --color-disable-2: hsl(var(--disable-2));
+  --color-special-btn-light: hsl(var(--special-btn-light));
+  --color-special-btn-mid: hsl(var(--special-btn-mid));
+  --color-special-btn-dark: hsl(var(--special-btn-dark));
+
+  /* Brand Buttons */
+  --color-raydium-btn: hsl(var(--raydium-btn));
+  --color-raydium-btn-hover: hsl(var(--raydium-btn-hover));
+  --color-meteora-btn: hsl(var(--meteora-btn));
+  --color-meteora-btn-hover: hsl(var(--meteora-btn-hover));
+  --color-pump-fun-btn: hsl(var(--pump-fun-btn));
+  --color-pump-fun-btn-hover: hsl(var(--pump-fun-btn-hover));
+
+  /* Memefield Buttons */
+  --color-mf-new-creations: hsl(var(--mf-new-creations));
+  --color-btn-mf-buy-new-creations: hsl(var(--btn-mf-buy-new-creations));
+  --color-btn-mf-buy-new-creations-hover: hsl(var(--btn-mf-buy-new-creations-hover));
+  --color-mf-about-to-graduate: hsl(var(--mf-about-to-graduate));
+  --color-btn-mf-buy-about-to-graduate: hsl(var(--btn-mf-buy-about-to-graduate));
+  --color-btn-mf-buy-about-to-graduate-hover: hsl(var(--btn-mf-buy-about-to-graduate-hover));
+  --color-mf-graduated: hsl(var(--mf-graduated));
+  --color-btn-mf-buy-graduated: hsl(var(--btn-mf-buy-graduated));
+  --color-btn-mf-buy-graduated-hover: hsl(var(--btn-mf-buy-graduated-hover));
+
+  /* Borders */
+  --color-stroke-main: hsl(var(--stroke-main));
+  --color-active-stroke-1: hsl(var(--active-stroke-1));
+  --color-active-stroke-2: hsl(var(--active-stroke-2));
+  --color-nav-tab: hsl(var(--nav-tab));
+  --color-special-case-stroke: hsl(var(--special-case-stroke));
+  --color-error-stroke: hsl(var(--error-stroke));
+
+  /* Icons */
+  --color-icon-light: hsl(var(--icon-light));
+  --color-icon-medium: hsl(var(--icon-medium));
+  --color-icon-dark: hsl(var(--icon-dark));
+  --color-icon-active: hsl(var(--icon-active));
+  --color-icon-special-case: hsl(var(--icon-special-case));
+
+  /* Typography */
+  --color-typo-active: hsl(var(--typo-active));
+  --color-typo-sec: hsl(var(--typo-sec));
+  --color-typo-kicker: hsl(var(--typo-kicker));
+  --color-typo-special-case: hsl(var(--typo-special-case));
+  --color-typo-error: hsl(var(--typo-error));
+
+  /* Buy Case */
+  --color-green-main: hsl(var(--green-main));
+  --color-green-secondary-1: hsl(var(--green-secondary-1));
+  --color-green-secondary-2: hsl(var(--green-secondary-2));
+  --color-green-dark: hsl(var(--green-dark));
+  --color-green-buy-button: hsl(var(--green-buy-button));
+
+  /* Sell Case */
+  --color-red-main: hsl(var(--red-main));
+  --color-red-secondary-1: hsl(var(--red-secondary-1));
+  --color-red-secondary-2: hsl(var(--red-secondary-2));
+  --color-red-dark: hsl(var(--red-dark));
+  --color-red-sell-button: hsl(var(--red-sell-button));
+
+  /* Toggle Switch */
+  --color-border-on: hsl(var(--border-on));
+  --color-header-on: hsl(var(--header-on));
+  --color-header-off: hsl(var(--header-off));
+  --color-border-off: hsl(var(--border-off));
+
+  /* Absolute Colors */
+  --color-white: hsl(var(--white));
+  --color-black: hsl(var(--black));
+  --color-red: hsl(var(--red));
+  --color-green: hsl(var(--green));
+  --color-blue: hsl(var(--blue));
+
+  /* Custom */
+  --color-custom-blue: hsl(var(--custom-blue));
+  --color-custom-yellow-400: hsl(var(--custom-yellow-400));
+  --color-custom-yellow-600: hsl(var(--custom-yellow-600));
+  --color-custom-yellow-700: hsl(var(--custom-yellow-700));
+  --color-custom-yellow-900: hsl(var(--custom-yellow-900));
+  --color-custom-purple-600: hsl(var(--custom-purple-600));
+  --color-custom-purple-700: hsl(var(--custom-purple-700));
+  --color-custom-purple-800: hsl(var(--custom-purple-800));
+  --color-custom-purple-900: hsl(var(--custom-purple-900));
+  --color-custom-purple-950: hsl(var(--custom-purple-950));
+  --color-custom-pink-400: hsl(var(--custom-pink-400));
+  --color-custom-pink-500: hsl(var(--custom-pink-500));
+  --color-custom-pink-600: hsl(var(--custom-pink-600));
+  --color-custom-pink-700: hsl(var(--custom-pink-700));
+  --color-custom-pink-800: hsl(var(--custom-pink-800));
+  --color-custom-pink-900: hsl(var(--custom-pink-900));
+  --color-custom-pink-950: hsl(var(--custom-pink-950));
+
+  /* Indigo */
+  --color-indigo-100: hsl(var(--indigo-100));
+  --color-indigo-200: hsl(var(--indigo-200));
+  --color-indigo-300: hsl(var(--indigo-300));
+  --color-indigo-400: hsl(var(--indigo-400));
+  --color-indigo-500: hsl(var(--indigo-500));
+  --color-indigo-600: hsl(var(--indigo-600));
+  --color-indigo-700: hsl(var(--indigo-700));
+  --color-indigo-800: hsl(var(--indigo-800));
+  --color-indigo-900: hsl(var(--indigo-900));
+  --color-indigo-950: hsl(var(--indigo-950));
+
+  /* Execute Logo */
+  --color-logo-right-wing-blue: hsl(var(--logo-right-wing-blue));
+  --color-logo-left-wing-red: hsl(var(--logo-left-wing-red));
+  --color-logo-white: hsl(var(--logo-white));
+
+  /* Blur Colors */
+  --color-dark-blur: hsl(var(--dark-blur));
+  --color-light-blur: hsl(var(--light-blur));
+  --color-special-blur: hsl(var(--special-blur));
+
+  /* Fonts */
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
-  background: var(--background);
-  color: var(--foreground);
+  background: hsl(var(--section-fill-2));
+  color: hsl(var(--typo-active));
   font-family: Arial, Helvetica, sans-serif;
 }

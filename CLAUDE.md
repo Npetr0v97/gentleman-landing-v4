@@ -1,0 +1,238 @@
+# CLAUDE.md
+
+## Project
+
+Static landing page for Gentleman. Next.js 16, TypeScript, Tailwind CSS v4.
+
+## Commands
+
+```bash
+yarn dev              # Dev server
+yarn build            # Production build
+yarn lint             # ESLint
+yarn lint --fix       # Auto-fix lint issues
+
+# Full validation
+yarn build && yarn lint
+```
+
+---
+
+## Structure
+
+```
+src/
+├── components/      # All UI components
+├── hooks/           # Custom hooks
+├── utils/           # Utility functions
+├── constants/       # Site-wide constants
+└── app/             # Next.js pages
+```
+
+---
+
+## Component Rules
+
+| Rule             | Limit         |
+| ---------------- | ------------- |
+| File length      | 300 lines max |
+| Function length  | 50 lines max  |
+
+### Module Folders
+
+When a component has sub-components:
+
+```
+components/Hero/
+├── index.tsx           # Main component + exports
+├── HeroTitle.tsx       # Sub-component
+└── HeroAnimation.tsx   # Sub-component
+```
+
+---
+
+## Animations
+
+**Performance-first. No heavy animation libraries.**
+
+Use CSS animations + Intersection Observer:
+
+```tsx
+// ✅ CSS transitions
+<div className="transition-transform duration-300 hover:scale-105" />
+
+// ✅ Intersection Observer for scroll reveals
+const { ref, isInView } = useIntersection()
+<div ref={ref} className={isInView ? 'animate-slide-up' : 'opacity-0'} />
+
+// ❌ AVOID - Heavy libraries
+import { motion } from 'framer-motion'  // ~32-50KB gzipped
+```
+
+Define animations in globals.css:
+
+```css
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+```
+
+---
+
+## Theme System
+
+**NEVER hardcode colors. Use theme variables from globals.css.**
+
+```tsx
+// ❌ BAD
+<div className="bg-[#1a1a1a] text-[#ffffff]">
+
+// ✅ GOOD
+<div className="bg-section-fill-1 text-typo-active">
+```
+
+### Theme Classes
+
+| Category   | Classes                                                     |
+| ---------- | ----------------------------------------------------------- |
+| Background | `bg-base-1`, `bg-base-2`, `bg-bg-1`, `bg-section-fill-1`    |
+| Text       | `text-typo-active`, `text-typo-sec`, `text-typo-kicker`     |
+| Borders    | `border-stroke-main`, `border-active-stroke-1`              |
+| Buttons    | `bg-btn-default`, `bg-btn-100`, `bg-special-btn-light`      |
+| Success    | `text-green-main`, `bg-green-main`                          |
+| Error      | `text-red-main`, `bg-red-main`                              |
+| Indigo     | `bg-indigo-600`, `text-indigo-400`                          |
+
+---
+
+## Performance
+
+### Rendering Strategy
+
+This is a static landing page. Next.js App Router uses **Static Generation (SSG)** by default.
+
+- Pages are pre-rendered at build time
+- No server needed at runtime = fastest possible load
+- SSR is unnecessary for static content
+
+### Bundle Size
+
+- No unnecessary dependencies
+- Prefer CSS over JS for animations
+- Use Next.js Image for all images
+
+### Images
+
+```tsx
+// ✅ GOOD
+import Image from 'next/image'
+<Image src="/hero.webp" alt="Hero" width={800} height={600} priority />
+
+// ❌ BAD
+<img src="/hero.png" alt="Hero" />
+```
+
+### Lazy Loading
+
+Use `next/dynamic` for heavy components below the fold:
+
+```tsx
+import dynamic from 'next/dynamic'
+
+// Heavy section - loads when needed
+const Testimonials = dynamic(() => import('@/components/Testimonials'), {
+  loading: () => <div className="h-96 animate-pulse bg-base-1" />,
+})
+
+// Browser-only component (maps, charts, etc.)
+const MapWidget = dynamic(() => import('@/components/MapWidget'), {
+  ssr: false,
+})
+```
+
+**When to use:**
+- Sections below the fold (not visible on initial load)
+- Heavy third-party components
+- Components using browser-only APIs
+
+### Fonts
+
+Using `next/font` for optimized font loading (already configured in layout.tsx):
+
+```tsx
+import { Geist } from 'next/font/google'
+
+const geist = Geist({
+  subsets: ['latin'],  // Only load needed characters
+  variable: '--font-geist-sans',
+})
+```
+
+- Fonts are self-hosted (no external requests)
+- Subsets reduce file size
+- CSS variables enable Tailwind integration
+
+### Code Splitting
+
+- **Server Components** (default) = zero JS shipped to client
+- Only add `'use client'` when you need interactivity
+- Heavy libraries → dynamic import
+
+---
+
+## TypeScript
+
+No `any`:
+
+```typescript
+// ❌ BAD
+const data: any = response
+
+// ✅ GOOD
+const data: Props = response
+```
+
+---
+
+## Next.js
+
+### Server vs Client Components
+
+```tsx
+// Server Component (default)
+export default function Section() {
+  return <section>Static content</section>
+}
+
+// Client Component - only when needed
+'use client'
+export default function Interactive() {
+  const [state, setState] = useState()
+  return <button onClick={() => {}}>Click</button>
+}
+```
+
+**Use `'use client'` only for:** hooks, browser APIs, event handlers.
+
+---
+
+## DO ✅
+
+- Run `yarn build` after changes
+- Keep components under 300 lines
+- Use theme CSS variables
+- Use Next.js Image
+- Server Components by default
+
+## DON'T ❌
+
+- Add heavy animation libraries
+- Hardcode colors
+- Use `any` type
+- Skip image optimization
