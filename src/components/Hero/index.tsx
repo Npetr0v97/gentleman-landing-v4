@@ -1,0 +1,6 @@
+export { Hero } from './Hero'
+export { Header } from './Header'
+export { HeroContent } from './HeroContent'
+export { ExecuteLogo } from './ExecuteLogo'
+export { CTAButton } from './CTAButton'
+export { CornerDecoration } from './CornerDecoration'

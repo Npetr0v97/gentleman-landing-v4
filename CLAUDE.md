@@ -38,6 +38,21 @@ src/
 | File length      | 300 lines max |
 | Function length  | 50 lines max  |
 
+### One Component Per File
+
+Each component file exports only the component matching its filename:
+
+```tsx
+// Button.tsx
+// ✅ GOOD - Single component export
+export function Button() { ... }
+
+// ❌ BAD - Multiple components in one file
+export function Button() { ... }
+export function IconButton() { ... }  // Move to IconButton.tsx
+function ButtonIcon() { ... }         // Move to ButtonIcon.tsx
+```
+
 ### Module Folders
 
 When a component has sub-components:
