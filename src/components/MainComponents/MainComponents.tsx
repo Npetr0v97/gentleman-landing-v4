@@ -1,4 +1,5 @@
-import AnimatedDecorFooter from "./AnimatedDecorFooter";
+import Image from "next/image";
+
 import Background from "./Background";
 import BrandRows from "./BrandRows";
 import FirstRow from "./FirstRow";
@@ -20,7 +21,15 @@ export default function MainComponents() {
             <BrandRows />
           </div>
           <TradersDemandSection />
-          <AnimatedDecorFooter />
+          <footer className="flex h-20 w-full items-end justify-between lg:px-[100px]">
+            <Image
+              src="/globe.svg"
+              alt=""
+              width={70}
+              height={70}
+              className="shrink-0"
+            />
+          </footer>
           <OrderTypesSection />
         </div>
       </Background>

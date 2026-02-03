@@ -1,8 +1,13 @@
 export type Corner = 'top-left' | 'top-right' | 'bottom-left' | 'bottom-right'
 
-export enum CornerDecorationVariant {
+export enum CornerDecorationColorVariant {
   DEFAULT = 'DEFAULT',
   SPECIAL = 'SPECIAL',
+}
+
+export enum CornerDecorationSize {
+  SM = 'SM',
+  LG = 'LG',
 }
 
 export enum CardHeight {
@@ -16,8 +21,9 @@ export enum CardWidth {
 }
 
 export interface CornerDecorationProps {
-  corner: Corner
-  variant?: CornerDecorationVariant
+  colorVariant?: CornerDecorationColorVariant
+  size?: CornerDecorationSize
+  bold?: boolean
   className?: string
 }
 

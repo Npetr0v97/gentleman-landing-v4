@@ -133,6 +133,10 @@
   --dark-blur: 0 0% 0%; /* Blur-Effect/Dark #000000 */
   --light-blur: 0 0% 100%; /* Blur-Effect/Light #FFFFFF */
   --special-blur: 243 75% 59%; /* Blur-Effect/Dark #4F46E5 */
+
+  /* App Background Gradient */
+  --gradients-app-blue-corner: 240 55% 13%; /* Gradients-colors/App-Gradient/Blue-corner #0F0F34 */
+  --gradients-app-bg-3: 240 44% 4%; /* Gradients-colors/App-Gradient/Background-3 #05050D */
 }
 
 @theme inline {
@@ -338,4 +342,14 @@ body {
 .animate-glitch-2 {
   animation: glitch-2 3s infinite linear;
   animation-delay: 0.1s;
+}
+
+.gradient-app-background {
+  background: linear-gradient(
+    248deg,
+    hsl(var(--gradients-app-blue-corner)) 0.02%,
+    hsl(var(--gradients-app-bg-3)) 25.01%,
+    hsl(var(--gradients-app-bg-3)) 74.99%,
+    hsl(var(--gradients-app-blue-corner)) 99.98%
+  );
 }

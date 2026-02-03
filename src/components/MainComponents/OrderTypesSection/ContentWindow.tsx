@@ -1,27 +1,54 @@
-import type { ReactNode } from 'react'
+import { CornerDecoration } from "@/components/shared";
+import { CornerDecorationColorVariant, CornerDecorationSize } from "@/types";
 
-import { CornerDecoration } from '@/components/shared'
-import { CornerDecorationVariant } from '@/types'
+import type { Tab } from "./Navigation";
+import {
+  Analytics,
+  CopyTrading,
+  GranularTrading,
+  ProOrderTypes,
+  TokenDiscovery,
+  Tracking,
+} from "./tabs";
 
 interface ContentWindowProps {
-  children?: ReactNode
-  backgroundImage?: string
+  selectedTab: Tab;
+  backgroundImage?: string;
 }
 
-export default function ContentWindow({ children, backgroundImage }: ContentWindowProps) {
+const TAB_COMPONENTS: Record<Tab, React.ComponentType> = {
+  "PRO Order Types": ProOrderTypes,
+  "Granular Trading": GranularTrading,
+  "Token Discovery": TokenDiscovery,
+  Tracking: Tracking,
+  "Copy Trading": CopyTrading,
+  Analytics: Analytics,
+};
+
+export default function ContentWindow({
+  selectedTab,
+  backgroundImage,
+}: ContentWindowProps) {
+  const TabContent = TAB_COMPONENTS[selectedTab];
+
   return (
     <div className="relative flex h-[660px] items-center justify-center">
-      <CornerDecoration corner="top-left" variant={CornerDecorationVariant.SPECIAL} />
-      <CornerDecoration corner="top-right" variant={CornerDecorationVariant.SPECIAL} />
-      <CornerDecoration corner="bottom-left" variant={CornerDecorationVariant.SPECIAL} />
-      <CornerDecoration corner="bottom-right" variant={CornerDecorationVariant.SPECIAL} />
+      <CornerDecoration
+        colorVariant={CornerDecorationColorVariant.SPECIAL}
+        size={CornerDecorationSize.LG}
+        bold
+      />
 
       <div
-        className="h-[620px] w-full px-5"
-        style={backgroundImage ? { backgroundImage: `url(${backgroundImage})` } : undefined}
+        className="gradient-app-background mx-5 h-[620px] w-full rounded-[10px] border border-stroke-main"
+        style={
+          backgroundImage
+            ? { backgroundImage: `url(${backgroundImage})` }
+            : undefined
+        }
       >
-        {children}
+        <TabContent />
       </div>
     </div>
-  )
+  );
 }

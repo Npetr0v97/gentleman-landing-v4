@@ -1,8 +1,7 @@
-'use client'
+import { CornerDecoration } from '@/components/shared'
+import { CornerDecorationColorVariant } from '@/types'
 
-import { useState } from 'react'
-
-const TABS = [
+export const TABS = [
   'PRO Order Types',
   'Granular Trading',
   'Token Discovery',
@@ -11,7 +10,7 @@ const TABS = [
   'Analytics',
 ] as const
 
-type Tab = (typeof TABS)[number]
+export type Tab = (typeof TABS)[number]
 
 interface TabButtonProps {
   label: Tab
@@ -24,40 +23,36 @@ function TabButton({ label, isSelected, onClick }: TabButtonProps) {
     <button
       type="button"
       onClick={onClick}
-      className="group relative px-4 py-3 text-sm font-medium tracking-tight transition-colors"
+      className={`group relative cursor-pointer px-4 py-3 text-sm font-medium tracking-tight transition-colors ${
+        isSelected ? 'text-typo-active' : 'text-typo-sec hover:text-typo-active'
+      }`}
     >
-      {/* Top decoration line */}
-      <div
-        className={`absolute left-0 right-0 top-0 h-0.5 transition-opacity ${
-          isSelected
-            ? 'bg-gradient-to-r from-special-btn-light to-special-btn-mid opacity-100'
-            : 'bg-active-stroke-1 opacity-0 group-hover:opacity-100'
-        }`}
-        aria-hidden="true"
-      />
-
-      <span
-        className={`${
-          isSelected ? 'text-typo-active' : 'text-typo-sec group-hover:text-typo-active'
-        }`}
-      >
-        {label}
-      </span>
+      {isSelected ? (
+        <CornerDecoration colorVariant={CornerDecorationColorVariant.SPECIAL} />
+      ) : (
+        <span className="opacity-0 transition-opacity group-hover:opacity-100">
+          <CornerDecoration colorVariant={CornerDecorationColorVariant.DEFAULT} />
+        </span>
+      )}
+      {label}
     </button>
   )
 }
 
-export default function Navigation() {
-  const [selectedTab, setSelectedTab] = useState<Tab>('PRO Order Types')
+interface NavigationProps {
+  selectedTab: Tab
+  onTabChange: (tab: Tab) => void
+}
 
+export default function Navigation({ selectedTab, onTabChange }: NavigationProps) {
   return (
-    <nav className="flex flex-wrap items-center justify-center gap-1">
+    <nav className="flex flex-wrap items-center justify-start gap-1">
       {TABS.map((tab) => (
         <TabButton
           key={tab}
           label={tab}
           isSelected={selectedTab === tab}
-          onClick={() => setSelectedTab(tab)}
+          onClick={() => onTabChange(tab)}
         />
       ))}
     </nav>

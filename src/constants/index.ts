@@ -1,4 +1,6 @@
-import type { CardHeight, CardWidth, Corner, CornerDecorationVariant } from "@/types";
+import type { CardHeight, CardWidth, Corner, CornerDecorationColorVariant, CornerDecorationSize } from "@/types";
+
+export const CORNERS: Corner[] = ["top-left", "top-right", "bottom-left", "bottom-right"];
 
 export const CORNER_POSITION_CLASSES: Record<Corner, string> = {
   "top-left": "top-0 left-0",
@@ -14,9 +16,21 @@ export const CORNER_BORDER_CLASSES: Record<Corner, string> = {
   "bottom-right": "border-b border-r",
 };
 
-export const CORNER_DECORATION_COLOR_CLASSES: Record<CornerDecorationVariant, string> = {
+export const CORNER_BORDER_BOLD_CLASSES: Record<Corner, string> = {
+  "top-left": "border-t-2 border-l-2",
+  "top-right": "border-t-2 border-r-2",
+  "bottom-left": "border-b-2 border-l-2",
+  "bottom-right": "border-b-2 border-r-2",
+};
+
+export const CORNER_DECORATION_COLOR_CLASSES: Record<CornerDecorationColorVariant, string> = {
   DEFAULT: "border-active-stroke-1",
   SPECIAL: "border-typo-special-case",
+};
+
+export const CORNER_DECORATION_SIZE_CLASSES: Record<CornerDecorationSize, string> = {
+  SM: "h-[9px] w-[10px]",
+  LG: "h-[18px] w-[18px]",
 };
 
 export const CARD_HEIGHT_CLASSES: Record<CardHeight, string> = {
