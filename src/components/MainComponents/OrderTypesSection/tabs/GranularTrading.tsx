@@ -9,11 +9,11 @@ export default function GranularTrading() {
       </div>
 
       {/* Content */}
-      <div className="flex flex-1 flex-col items-center justify-center text-center">
-        <h3 className="text-[40px] leading-tight text-typo-active">
-          Dial in every detail.
+      <div className="flex px-[77px] flex-1 flex-col items-center justify-center text-center">
+        <h3 className="text-[32px] leading-tight text-typo-active">
+          Dial In Every Detail.
         </h3>
-        <p className="mt-1.5 max-w-[580px] text-lg leading-relaxed text-typo-sec">
+        <p className="mt-1.5 text-[32px] font-bold leading-normal tracking-[-0.16px] capitalize text-typo-active">
           Slippage, priority fees, gas limits, position sizing, auto-sell
           triggers - configure everything down to the decimal. Save presets for
           different strategies and switch between them instantly. Nothing is

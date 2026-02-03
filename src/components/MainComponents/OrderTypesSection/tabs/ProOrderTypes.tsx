@@ -21,7 +21,7 @@ export default function ProOrderTypes() {
         </div>
 
         {/* Right side - fixed width */}
-        <div className="flex w-[352px] shrink-0 flex-col justify-end">
+        <div className="flex w-[352px] shrink-0 flex-col justify-end mr-1">
           <ProOrderDemoForm />
         </div>
       </div>

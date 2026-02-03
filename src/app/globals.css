@@ -354,3 +354,11 @@ body {
     hsl(var(--gradients-app-blue-corner)) 99.98%
   );
 }
+
+.glow-special-case {
+  box-shadow: 0 0 12px hsl(var(--special-case-stroke) / 0.5);
+}
+
+.glow-active-stroke {
+  box-shadow: 0 0 12px hsl(var(--active-stroke-1) / 0.5);
+}

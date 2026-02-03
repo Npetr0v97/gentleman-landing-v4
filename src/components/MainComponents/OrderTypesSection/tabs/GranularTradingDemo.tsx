@@ -1,6 +1,7 @@
 import {
   ChevronDown,
   Filter,
+  Settings,
   SlidersVertical,
   WalletMinimal,
   Zap,
@@ -10,7 +11,7 @@ import { SolanaLogoOriginal } from "@/components/icons";
 
 export function GranularTradingDemo() {
   return (
-    <div className="flex flex-col sm:flex-row items-start sm:items-center cursor-default select-none font-ibm-plex">
+    <div className="flex flex-col sm:flex-row items-start sm:items-center cursor-default select-none font-ibm-plex mr-3">
       <div className="flex flex-col w-full flex-grow sm:w-auto">
         <div className="flex flex-grow w-full">
           <div className="flex flex-grow flex-col lg:items-end w-full sm:w-auto">
@@ -18,7 +19,7 @@ export function GranularTradingDemo() {
               {/* Wallets Dropdown */}
               <div className="flex gap-2">
                 <div
-                  className="relative flex gap-1 items-center justify-center rounded-[5px] h-[32px] lg:h-[28px] px-[6px]             
+                  className=" glow-active-stroke relative flex gap-1 items-center justify-center rounded-[5px] h-[32px] lg:h-[28px] px-[6px]             
   bg-btn-default border border-active-stroke-1"
                 >
                   <span className="min-w-[10px] text-typo-active !text-[12px] font-medium">
@@ -29,14 +30,9 @@ export function GranularTradingDemo() {
                 </div>
               </div>
 
-              {/* Divider */}
-              <div className="hidden lg:block px-3">
-                <div className="w-[1px] h-[28px] bg-stroke-main" />
-              </div>
-
               {/* Presets Selector */}
               <div
-                className="lg:mr-1 flex items-center justify-center gap-1 p-[1px] bg-section-fill-2 border border-stroke-main        
+                className="lg:mr-1 ml-1 flex items-center justify-center gap-1 p-[1px] bg-section-fill-2 border border-special-case-stroke glow-special-case        
   rounded-[5px]"
               >
                 <div
@@ -50,11 +46,8 @@ export function GranularTradingDemo() {
                 {["P1", "P2", "P3"].map((preset, index) => (
                   <div
                     key={preset}
-                    className={`w-[28px] h-[28px] lg:w-[26px] lg:h-[26px] p-0 flex rounded-[3px] items-center justify-center ${
-                      index === 0
-                        ? "bg-btn-default border border-active-stroke-1"
-                        : "bg-transparent border border-transparent"
-                    }`}
+                    className={`w-[28px] h-[28px] lg:w-[26px] lg:h-[26px] p-0 flex rounded-[3px] items-center justify-center bg-transparent border border-transparent
+                    `}
                   >
                     <span
                       className={`text-[10px] font-medium ${index === 0 ? "text-typo-active" : "text-icon-light"}`}
@@ -65,89 +58,47 @@ export function GranularTradingDemo() {
                 ))}
               </div>
 
-              {/* Divider */}
-              <div className="hidden lg:block px-3">
-                <div className="w-[1px] h-[28px] bg-stroke-main" />
-              </div>
-
-              {/* Filter Sheets */}
-              <div className="flex items-center gap-1">
+              {/* Filter Settings Button */}
+              <div className="flex justify-end">
                 <div
-                  className="flex items-center justify-center gap-1 p-[1px] bg-section-fill-2 border border-stroke-main              
-  rounded-[5px]"
-                >
-                  {[1, 2, 3].map((filterNumber, index) => (
-                    <div
-                      key={filterNumber}
-                      className={`!h-[28px] lg:!h-[26px] !w-[30px] lg:w-9 px-2 py-1 text-xs rounded-[3px] flex items-center             
-  justify-center ${
-    index === 0
-      ? "bg-btn-default border border-active-stroke-1"
-      : "bg-transparent border border-transparent"
-  }`}
-                    >
-                      <Filter
-                        style={{
-                          width: "8px",
-                          minHeight: "8px",
-                          strokeWidth: "3px",
-                          color:
-                            index === 0
-                              ? "hsl(var(--typo-active))"
-                              : "hsl(var(--icon-light))",
-                        }}
-                      />
-                      <span
-                        className={`text-[12px] font-medium ${
-                          index === 0 ? "text-typo-active" : "text-typo-sec"
-                        } ml-[2px]`}
-                      >
-                        {filterNumber}
-                      </span>
-                    </div>
-                  ))}
-                </div>
-
-                {/* Filter Settings Button */}
-                <div className="flex justify-end">
-                  <div
-                    className="h-8 w-8 lg:h-[30px] lg:w-[30px] p-[5px] text-xs bg-transparent rounded-[5px] flex items-center        
+                  className="h-8 w-8 rounded-[3px] border border-special-case-stroke glow-special-case lg:h-[30px] lg:w-[30px] p-[5px] text-xs bg-transparent rounded-[5px] flex items-center        
   justify-center"
-                  >
-                    <SlidersVertical
-                      style={{
-                        width: "14px",
-                        minHeight: "14px",
-                        color: "hsl(var(--icon-light))",
-                      }}
-                    />
-                  </div>
+                >
+                  <SlidersVertical
+                    style={{
+                      width: "14px",
+                      minHeight: "14px",
+                      color: "hsl(var(--icon-light))",
+                    }}
+                  />
                 </div>
               </div>
-
               {/* Divider */}
-              <div className="hidden lg:block px-3">
+              <div className="hidden lg:block px-2">
                 <div className="w-[1px] h-[28px] bg-stroke-main" />
               </div>
 
               {/* Buy Input */}
-              <div
-                className="relative min-w-[167px] hidden lg:flex items-center rounded-md overflow-hidden border border-stroke-main   
-  text-xs h-[28px]"
-              >
-                <div
-                  className="px-2 w-[77px] border-none bg-custom-purple-950 rounded-none text-typo-active flex items-center          
-  justify-center gap-1"
-                >
-                  <Zap className="!h-4 !w-4 ml-2" />
-                  <span className="text-xs font-medium mr-2">Buy</span>
-                </div>
-                <SolanaLogoOriginal className="absolute left-[80px] h-3 w-3 ml-3" />
-                <div className="bg-section-fill-1 flex items-center">
-                  <span className="bg-section-fill-1 text-typo-kicker pl-9 pr-2 w-[90px] h-[28px] flex items-center">
-                    0.5
+              <div className="flex items-center overflow-hidden rounded-[5px] border border-special-case-stroke glow-special-case">
+                {/* Buy Button */}
+                <div className="flex h-[32px] items-center justify-center gap-2 bg-indigo-900 px-3 lg:h-[28px]">
+                  <Zap className="h-4 w-4 text-typo-active" />
+                  <span className="text-sm font-medium text-typo-active">
+                    Buy
                   </span>
                 </div>
+                {/* Value Input */}
+                <div className="flex h-[32px] w-[90px] items-center justify-between border-l border-stroke-main bg-section-fill-1 py-1 pl-1 pr-3 lg:h-[28px]">
+                  <SolanaLogoOriginal className="h-4 w-4" />
+                  <span className="text-xs font-semibold text-typo-active">
+                    0.05
+                  </span>
+                </div>
+              </div>
+
+              {/* Settings Button */}
+              <div className="flex h-[24px] w-[32px] items-center justify-center rounded-[5px] border border-special-case-stroke glow-special-case lg:h-[28px] lg:w-[28px]">
+                <Settings className="h-4 w-4 text-icon-active" />
               </div>
             </div>
           </div>

@@ -21,7 +21,7 @@ export default function ProOrderDemoForm() {
         {/* Wallet Toggle */}
         <div className="mt-3 w-full">
           <div className="flex items-center justify-end">
-            <div className="relative flex h-[28px] items-center justify-center gap-1 rounded-[5px] border border-special-case-stroke bg-btn-default px-[6px]">
+            <div className="relative flex h-[28px] items-center justify-center gap-1 rounded-[5px] border border-special-case-stroke bg-btn-default px-[6px] glow-special-case">
               <span className="min-w-[10px] !text-[12px] font-medium text-typo-active">
                 0
               </span>
@@ -30,8 +30,8 @@ export default function ProOrderDemoForm() {
             </div>
           </div>
         </div>
-        {/* Trading Form */}
-        <div className="flex w-full flex-col overflow-hidden rounded-[5px] border border-stroke-main bg-section-fill-1">
+        {/* Trading Form Wrapper */}
+        <div className="overflow-hidden mt-1 rounded-t-[5px] border-t border-x border-special-case-stroke glow-special-case">
           {/* Order Selection */}
           <div className="border-b border-stroke-main">
             {/* Buy/Sell Toggle */}
@@ -128,108 +128,108 @@ export default function ProOrderDemoForm() {
               </div>
             </div>
           </div>
-        </div>
 
-        {/* TP/SL Settings */}
-        <div className="flex flex-col gap-3 border-t border-stroke-main bg-section-fill-1 px-3 py-2.5">
-          {/* Settings Row */}
-          <div className="flex items-center justify-between">
-            <div className="flex items-center gap-1">
-              <Bot className="h-4 w-4 text-icon-light" />
-              <div className="flex h-[13px] w-6 items-center rounded-full border border-green-main bg-green-dark px-0.5">
-                <div className="h-[11px] w-[11px] rounded-full bg-green-secondary-1" />
+          {/* TP/SL Settings */}
+          <div className="flex flex-col gap-3 border-t border-stroke-main bg-section-fill-1 px-3 py-2.5">
+            {/* Settings Row */}
+            <div className="flex items-center justify-between">
+              <div className="flex items-center gap-1">
+                <Bot className="h-4 w-4 text-icon-light" />
+                <div className="flex h-[13px] w-6 items-center rounded-full border border-green-main bg-green-dark px-0.5">
+                  <div className="h-[11px] w-[11px] rounded-full bg-green-secondary-1" />
+                </div>
+              </div>
+              <div className="flex items-center gap-1">
+                <Droplets className="h-4 w-4 text-icon-light" />
+                <div className="flex h-6 w-[60px] items-center justify-center rounded-[3px] border border-stroke-main bg-btn-default">
+                  <span className="text-xs font-semibold text-typo-active">
+                    0%
+                  </span>
+                </div>
+              </div>
+              <div className="flex items-center gap-1">
+                <Fuel className="h-4 w-4 text-icon-light" />
+                <div className="flex h-6 w-[60px] items-center justify-center rounded-[3px] border border-stroke-main bg-btn-default">
+                  <span className="text-xs font-semibold text-typo-active">
+                    0%
+                  </span>
+                </div>
+              </div>
+              <div className="flex items-center gap-1">
+                <HandCoins className="h-4 w-4 text-icon-light" />
+                <div className="flex h-6 w-[60px] items-center justify-center rounded-[3px] border border-stroke-main bg-btn-default">
+                  <span className="text-xs font-semibold text-typo-active">
+                    0%
+                  </span>
+                </div>
               </div>
             </div>
-            <div className="flex items-center gap-1">
-              <Droplets className="h-4 w-4 text-icon-light" />
-              <div className="flex h-6 w-[60px] items-center justify-center rounded-[3px] border border-stroke-main bg-btn-default">
-                <span className="text-xs font-semibold text-typo-active">
-                  0%
-                </span>
-              </div>
-            </div>
-            <div className="flex items-center gap-1">
-              <Fuel className="h-4 w-4 text-icon-light" />
-              <div className="flex h-6 w-[60px] items-center justify-center rounded-[3px] border border-stroke-main bg-btn-default">
-                <span className="text-xs font-semibold text-typo-active">
-                  0%
-                </span>
-              </div>
-            </div>
-            <div className="flex items-center gap-1">
-              <HandCoins className="h-4 w-4 text-icon-light" />
-              <div className="flex h-6 w-[60px] items-center justify-center rounded-[3px] border border-stroke-main bg-btn-default">
-                <span className="text-xs font-semibold text-typo-active">
-                  0%
-                </span>
-              </div>
-            </div>
-          </div>
 
-          {/* TP/SL Row */}
-          <div className="flex items-center gap-3">
-            <div className="flex items-center gap-0.5 py-1">
-              <ListX className="h-4 w-4 text-icon-light" />
-              <span className="text-xs font-semibold text-typo-active">
-                TP/SL
+            {/* TP/SL Row */}
+            <div className="flex items-center gap-3">
+              <div className="flex items-center gap-0.5 py-1">
+                <ListX className="h-4 w-4 text-icon-light" />
+                <span className="text-xs font-semibold text-typo-active">
+                  TP/SL
+                </span>
+              </div>
+              <div className="flex flex-1 items-center rounded-md border border-stroke-main bg-section-fill-2 px-3 py-1">
+                <span className="text-xs text-typo-active">Custom</span>
+              </div>
+            </div>
+
+            {/* Limit Point / Sell % Headers */}
+            <div className="flex items-center justify-end gap-1.5 pr-6">
+              <span className="w-[90px] text-center text-xs text-typo-sec">
+                Limit Point
+              </span>
+              <span className="w-[90px] text-center text-xs text-typo-sec">
+                Sell %
               </span>
             </div>
-            <div className="flex flex-1 items-center rounded-md border border-stroke-main bg-section-fill-2 px-3 py-1">
-              <span className="text-xs text-typo-active">Custom</span>
-            </div>
-          </div>
 
-          {/* Limit Point / Sell % Headers */}
-          <div className="flex items-center justify-end gap-1.5 pr-6">
-            <span className="w-[90px] text-center text-xs text-typo-sec">
-              Limit Point
-            </span>
-            <span className="w-[90px] text-center text-xs text-typo-sec">
-              Sell %
-            </span>
-          </div>
-
-          {/* Stop Loss Row */}
-          <div className="flex items-center justify-between">
-            <span className="text-xs text-typo-active">Stop Loss</span>
-            <div className="flex items-center">
-              <div className="flex items-center gap-2">
-                <div className="flex h-8 w-[90px] items-center justify-center gap-1 rounded-[3px] border border-stroke-main bg-section-fill-2 px-2.5">
-                  <span className="flex-1 text-center text-xs font-medium text-red-main">
-                    -20
-                  </span>
-                  <Percent className="h-4 w-4 text-icon-light" />
+            {/* Stop Loss Row */}
+            <div className="flex items-center justify-between">
+              <span className="text-xs text-typo-active">Stop Loss</span>
+              <div className="flex items-center">
+                <div className="flex items-center gap-2">
+                  <div className="flex h-8 w-[90px] items-center justify-center gap-1 rounded-[3px] border border-stroke-main bg-section-fill-2 px-2.5">
+                    <span className="flex-1 text-center text-xs font-medium text-red-main">
+                      -20
+                    </span>
+                    <Percent className="h-4 w-4 text-icon-light" />
+                  </div>
+                  <div className="flex h-8 w-[90px] items-center justify-center gap-1 rounded-[3px] border border-stroke-main bg-section-fill-2 px-2.5">
+                    <span className="flex-1 text-center text-xs font-medium text-typo-active">
+                      100
+                    </span>
+                    <Percent className="h-4 w-4 text-icon-light" />
+                  </div>
                 </div>
-                <div className="flex h-8 w-[90px] items-center justify-center gap-1 rounded-[3px] border border-stroke-main bg-section-fill-2 px-2.5">
-                  <span className="flex-1 text-center text-xs font-medium text-typo-active">
-                    100
-                  </span>
-                  <Percent className="h-4 w-4 text-icon-light" />
-                </div>
+                <SquareMinus className="ml-2 h-4 w-4 text-icon-light" />
               </div>
-              <SquareMinus className="ml-2 h-4 w-4 text-icon-light" />
             </div>
-          </div>
 
-          {/* Take Profit Row */}
-          <div className="flex items-center justify-between">
-            <span className="text-xs text-typo-active">Take Profit</span>
-            <div className="flex items-center">
-              <div className="flex items-center gap-2">
-                <div className="flex h-8 w-[90px] items-center justify-center gap-1 rounded-[3px] border border-stroke-main bg-section-fill-2 px-2.5">
-                  <span className="flex-1 text-center text-xs font-medium text-green-main">
-                    +20
-                  </span>
-                  <Percent className="h-4 w-4 text-icon-light" />
+            {/* Take Profit Row */}
+            <div className="flex items-center justify-between">
+              <span className="text-xs text-typo-active">Take Profit</span>
+              <div className="flex items-center">
+                <div className="flex items-center gap-2">
+                  <div className="flex h-8 w-[90px] items-center justify-center gap-1 rounded-[3px] border border-stroke-main bg-section-fill-2 px-2.5">
+                    <span className="flex-1 text-center text-xs font-medium text-green-main">
+                      +20
+                    </span>
+                    <Percent className="h-4 w-4 text-icon-light" />
+                  </div>
+                  <div className="flex h-8 w-[90px] items-center justify-center gap-1 rounded-[3px] border border-stroke-main bg-section-fill-2 px-2.5">
+                    <span className="flex-1 text-center text-xs font-medium text-typo-active">
+                      100
+                    </span>
+                    <Percent className="h-4 w-4 text-icon-light" />
+                  </div>
                 </div>
-                <div className="flex h-8 w-[90px] items-center justify-center gap-1 rounded-[3px] border border-stroke-main bg-section-fill-2 px-2.5">
-                  <span className="flex-1 text-center text-xs font-medium text-typo-active">
-                    100
-                  </span>
-                  <Percent className="h-4 w-4 text-icon-light" />
-                </div>
+                <SquareMinus className="ml-2 h-4 w-4 text-icon-light" />
               </div>
-              <SquareMinus className="ml-2 h-4 w-4 text-icon-light" />
             </div>
           </div>
         </div>
