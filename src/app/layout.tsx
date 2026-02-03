@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Jost } from "next/font/google";
+import { Geist, Geist_Mono, IBM_Plex_Sans, Jost } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
 
@@ -17,6 +17,12 @@ const jost = Jost({
   variable: "--font-jost",
   subsets: ["latin"],
   weight: ["700"],
+});
+
+const ibmPlexSans = IBM_Plex_Sans({
+  variable: "--font-ibm-plex-sans",
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
 });
 
 const fyodor = localFont({
@@ -46,7 +52,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${jost.variable} ${fyodor.variable} ${imuch.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${jost.variable} ${fyodor.variable} ${imuch.variable} ${ibmPlexSans.variable} antialiased`}
       >
         {children}
       </body>
