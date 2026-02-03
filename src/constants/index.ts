@@ -1,3 +1,15 @@
+import type { LucideIcon } from "lucide-react";
+import { Archive, ChartLine, ShoppingCart, Tag } from "lucide-react";
+
+import {
+  Analytics,
+  CopyTrading,
+  GranularTrading,
+  ProOrderTypes,
+  TokenDiscovery,
+  Tracking,
+} from "@/components/MainComponents/OrderTypesSection/tabs";
+import type { Tab } from "@/components/MainComponents/OrderTypesSection/Navigation";
 import type { CardHeight, CardWidth, Corner, CornerDecorationColorVariant, CornerDecorationSize } from "@/types";
 
 export const CORNERS: Corner[] = ["top-left", "top-right", "bottom-left", "bottom-right"];
@@ -65,3 +77,33 @@ export const BRAND_ITEMS = [
   { label: "Believe", icon: MOCK_BRAND_ICON },
   { label: "Soar", icon: MOCK_BRAND_ICON },
 ] as const;
+
+export const TAB_COMPONENTS: Record<Tab, React.ComponentType> = {
+  "PRO Order Types": ProOrderTypes,
+  "Granular Trading": GranularTrading,
+  "Token Discovery": TokenDiscovery,
+  Tracking: Tracking,
+  "Copy Trading": CopyTrading,
+  Analytics: Analytics,
+};
+
+export const TAB_BACKGROUNDS: Record<Tab, string> = {
+  "PRO Order Types": "/tabs/ProOrderTypes.png",
+  "Granular Trading": "/tabs/GranularTrading.png",
+  "Token Discovery": "/tabs/TokenDiscovery.png",
+  Tracking: "/tabs/Tracking.png",
+  "Copy Trading": "/tabs/CopyTrading.png",
+  Analytics: "/tabs/Analytics.png",
+};
+
+// ProOrderDemoForm constants
+export const TIME_PERIODS = ["5m", "1h", "6h", "24h"] as const;
+export const PRESETS = ["P1", "P2", "P3"] as const;
+export const AMOUNT_VALUES = [0.1, 0.25, 0.5, 1] as const;
+
+export const SUMMARY_STATS: { icon: LucideIcon; label: string; value: string; valueClass?: string }[] = [
+  { icon: ShoppingCart, label: "Initial", value: "0" },
+  { icon: Tag, label: "Sold", value: "0" },
+  { icon: Archive, label: "Holding", value: "0" },
+  { icon: ChartLine, label: "PnL", value: "0", valueClass: "text-green-main" },
+];
