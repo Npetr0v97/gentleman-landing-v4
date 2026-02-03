@@ -9,3 +9,5 @@ export { default as BrandButton } from "./BrandButton";
 export { default as BrandRows } from "./BrandRows";
 export { default as LargeContentSection } from "./LargeContentSection";
 export { default as TradersDemandSection } from "./TradersDemandSection";
+export { default as CreateOrderTypesSection } from "./OrderTypesSection";
+export { default as AnimatedDecorFooter } from "./AnimatedDecorFooter";
