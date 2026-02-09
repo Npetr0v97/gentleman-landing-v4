@@ -21,7 +21,7 @@ export default function ContentWindow({ selectedTab }: ContentWindowProps) {
       />
 
       <div
-        className="mx-0 md:mx-5 h-[620px] w-full overflow-hidden rounded-[10px] border border-stroke-main bg-[length:100%_auto] bg-left-top bg-no-repeat"
+        className="mx-0 md:mx-5 h-[620px] w-full overflow-hidden rounded-[10px] border border-stroke-main bg-cover bg-left-top bg-no-repeat"
         style={{ backgroundImage: `url(${backgroundImage})` }}
       >
         <TabContent />

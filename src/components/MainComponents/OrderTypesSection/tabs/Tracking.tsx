@@ -3,11 +3,11 @@ import TrackingTwitterDemo from "./TrackingTwitterDemo";
 
 export default function Tracking() {
   return (
-    <div className="flex h-full flex-col md:flex-row">
+    <div className="flex h-full flex-col lg:flex-row">
       {/* Left Section - Shrinkable */}
       <div className="flex min-w-0 flex-1 flex-col">
         {/* Demo Row */}
-        <div className="mt-8 md:mt-[55px] shrink-0 px-3">
+        <div className="mt-8 md:mt-[55px] flex justify-center lg:justify-end shrink-0 px-0 md:px-3">
           <TrackingDemoRow />
         </div>
 
@@ -28,10 +28,10 @@ export default function Tracking() {
       </div>
 
       {/* Vertical Divider - hidden on small */}
-      <div className="hidden md:flex h-full flex-col items-center justify-center w-0.5 bg-stroke-main" />
+      <div className="hidden lg:flex h-full flex-col items-center justify-center w-0.5 bg-stroke-main" />
 
-      {/* Twitter Demo - below text on small, right side on lg */}
-      <div className="mt-6 md:mt-[70px] shrink-0 px-3">
+      {/* Twitter Demo - full width on small, right side on lg */}
+      <div className="flex mt-6 lg:mt-[70px] shrink-0 px-0 lg:px-3 w-full justify-center lg:justify-start lg:w-auto">
         <TrackingTwitterDemo />
       </div>
     </div>

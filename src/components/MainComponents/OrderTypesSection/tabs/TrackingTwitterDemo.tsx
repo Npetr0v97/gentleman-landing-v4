@@ -10,7 +10,7 @@ const POST_IMAGE = "/tabs/items/image.png";
 
 export default function TrackingTwitterDemo() {
   return (
-    <div className="flex flex-col w-[427px] items-start overflow-hidden rounded-[5px] border border-special-case-stroke glow-special-case bg-base-2-20 p-3 font-ibm-plex">
+    <div className="flex flex-col md:w-[427px] items-start overflow-hidden rounded-[5px] border border-special-case-stroke glow-special-case h-[260px] bg-base-2-20 p-3 font-ibm-plex">
       <div className="flex w-full flex-col gap-3 overflow-hidden rounded-[5px]">
         {/* Repost Header */}
         <div className="flex w-full items-center justify-between">
