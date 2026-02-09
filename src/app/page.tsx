@@ -1,4 +1,4 @@
-import { Hero, MainComponents } from '@/components'
+import { Hero, MainComponents } from "@/components";
 
 export default function Home() {
   return (
@@ -6,5 +6,5 @@ export default function Home() {
       <Hero />
       <MainComponents />
     </>
-  )
+  );
 }

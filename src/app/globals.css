@@ -362,3 +362,12 @@ body {
 .glow-active-stroke {
   box-shadow: 0 0 12px hsl(var(--active-stroke-1) / 0.5);
 }
+
+.gradient-border-special-case {
+  background: linear-gradient(
+    to right,
+    transparent 0%,
+    hsl(var(--special-case-stroke)) 50%,
+    transparent 100%
+  );
+}

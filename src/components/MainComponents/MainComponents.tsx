@@ -8,6 +8,7 @@ import OrderTypesSection from "./OrderTypesSection";
 import SecondRow from "./SecondRow";
 import ThirdRow from "./ThirdRow";
 import TradersDemandSection from "./TradersDemandSection";
+import TurnKeySection from "./TurnKeySection";
 export default function MainComponents() {
   return (
     <section className="flex flex-col bg-black">
@@ -29,6 +30,7 @@ export default function MainComponents() {
           </div>
         </div>
       </Background>
+      <TurnKeySection />
     </section>
   );
 }
