@@ -6,9 +6,9 @@ export default function ProOrderTypes() {
       <div className="h-[72px] shrink-0" />
 
       {/* Content */}
-      <div className="flex flex-1 gap-6">
-        {/* Left side - flexible */}
-        <div className="flex flex-1 flex-col justify-center px-3 lg:px-[40px] py-[60px]">
+      <div className="flex flex-1 flex-col gap-8 md:flex-row md:gap-6">
+        {/* Text section - on top for small, left for lg */}
+        <div className="flex flex-1 flex-col justify-center px-3 lg:px-[40px] py-6 lg:py-[60px]">
           <h3 className="text-[24px] lg:text-[40px] font-bold lg:font-normal leading-normal lg:leading-tight tracking-[-0.12px] lg:tracking-normal capitalize text-typo-active">
             Beyond buy and sell.
           </h3>
@@ -20,8 +20,8 @@ export default function ProOrderTypes() {
           </p>
         </div>
 
-        {/* Right side - fixed width */}
-        <div className="flex w-[352px] shrink-0 flex-col justify-end mr-1">
+        {/* Demo - below text for small, right for lg */}
+        <div className="flex w-full md:w-[352px] shrink-0 flex-col justify-end px-3 md:px-0 md:mr-1">
           <ProOrderDemoForm />
         </div>
       </div>

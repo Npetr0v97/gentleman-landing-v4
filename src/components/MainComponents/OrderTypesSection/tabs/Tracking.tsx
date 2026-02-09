@@ -1,21 +1,19 @@
-import { ChevronLeft, ChevronRight, PanelTopOpen } from "lucide-react";
-
 import TrackingDemoRow from "./TrackingDemoRow";
 import TrackingTwitterDemo from "./TrackingTwitterDemo";
 
 export default function Tracking() {
   return (
-    <div className="flex h-full flex-row">
+    <div className="flex h-full flex-col md:flex-row">
       {/* Left Section - Shrinkable */}
       <div className="flex min-w-0 flex-1 flex-col">
         {/* Demo Row */}
-        <div className="mt-[55px] shrink-0 px-3">
+        <div className="mt-8 md:mt-[55px] shrink-0 px-3">
           <TrackingDemoRow />
         </div>
 
-        {/* Blur Overlay with Description */}
+        {/* Description */}
         <div className="flex flex-1 flex-col items-start overflow-hidden">
-          <div className="flex flex-1 flex-col items-center gap-1.5 px-[60px] py-10 text-center">
+          <div className="flex flex-1 flex-col items-center gap-1.5 px-3 lg:px-[60px] py-6 lg:py-10 text-center">
             <h3 className="text-[24px] lg:text-[32px] font-bold capitalize leading-normal tracking-[-0.12px] lg:tracking-[-0.16px] text-typo-active">
               See everything. Miss nothing.
             </h3>
@@ -29,11 +27,11 @@ export default function Tracking() {
         </div>
       </div>
 
-      {/* Vertical Divider with Buttons */}
-      <div className="flex h-full flex-col items-center justify-center w-0.5 bg-stroke-main" />
+      {/* Vertical Divider - hidden on small */}
+      <div className="hidden md:flex h-full flex-col items-center justify-center w-0.5 bg-stroke-main" />
 
-      {/* Right Section - Twitter Demo */}
-      <div className="mt-[70px] shrink-0 px-3">
+      {/* Twitter Demo - below text on small, right side on lg */}
+      <div className="mt-6 md:mt-[70px] shrink-0 px-3">
         <TrackingTwitterDemo />
       </div>
     </div>

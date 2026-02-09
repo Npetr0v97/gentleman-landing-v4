@@ -9,7 +9,7 @@ const STATUS_BADGE = "/tabs/items/StatusBadge.png";
 
 export default function TokenDiscoveryDemoCard() {
   return (
-    <div className="flex items-center gap-2.5 overflow-hidden border border-special-case-stroke glow-special-case rounded-[10px] p-2.5 font-ibm-plex">
+    <div className="flex items-center gap-2.5 bg-bg-2 overflow-hidden border border-special-case-stroke glow-special-case rounded-[10px] p-2.5 font-ibm-plex">
       {/* Token Image */}
       <div className="relative h-[80px] w-[80px] shrink-0 overflow-hidden rounded-[5px]">
         <Image src={TOKEN_IMAGE} alt="Token" fill className="object-cover" />
