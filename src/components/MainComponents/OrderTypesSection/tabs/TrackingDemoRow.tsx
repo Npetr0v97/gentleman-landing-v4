@@ -2,7 +2,7 @@ import { ChevronDown, Copy } from "lucide-react";
 
 export default function TrackingDemoRow() {
   return (
-    <div className="flex items-center justify-between rounded-[5px] border border-special-case-stroke glow-special-case bg-bg-2 px-3 py-2.5 w-[341px] md:w-[425px] font-ibm-plex cursor-default">
+    <div className="flex items-center justify-between rounded-[5px] border border-special-case-stroke glow-special-case bg-bg-2 px-3 h-[46px] w-[341px] md:w-[425px] font-ibm-plex cursor-default">
       {/* Left: Name & Address */}
       <div className="flex items-center gap-1.5">
         <span className="text-[11px]">🚩</span>

@@ -9,7 +9,7 @@ export default function GranularTrading() {
       </div>
 
       {/* Content */}
-      <div className="flex px-[77px] flex-1 flex-col items-center justify-center text-center">
+      <div className="flex px-3 lg:px-[77px] flex-1 flex-col items-center justify-center text-center">
         <h3 className="text-[24px] lg:text-[32px] font-bold lg:font-normal leading-normal lg:leading-tight tracking-[-0.12px] lg:tracking-normal capitalize text-typo-active">
           Dial In Every Detail.
         </h3>

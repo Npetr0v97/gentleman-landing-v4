@@ -9,7 +9,7 @@ export default function TokenDiscovery() {
       </div>
 
       {/* Text Section */}
-      <div className="flex flex-1 flex-col gap-1.5 px-[60px] py-10">
+      <div className="flex flex-1 flex-col gap-1.5 px-3 lg:px-[60px] py-10">
         <h3 className="text-[24px] lg:text-[32px] font-bold capitalize leading-normal tracking-[-0.12px] lg:tracking-[-0.16px] text-typo-active">
           Every Chain. Every Launch. One Feed.
         </h3>

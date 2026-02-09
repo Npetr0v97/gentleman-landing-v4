@@ -9,7 +9,7 @@ export default function CopyTrading() {
       </div>
 
       {/* Description Section */}
-      <div className="flex w-full flex-col gap-1.5 px-[60px] py-10 backdrop-blur-sm bg-black/20">
+      <div className="flex w-full flex-col gap-1.5 px-3 md:px-[60px] py-10 backdrop-blur-sm bg-black/20">
         <h3 className="text-[24px] lg:text-[32px] font-bold capitalize leading-normal tracking-[-0.12px] lg:tracking-tight text-typo-active">
           Their Alpha. Your Gains.
         </h3>
