@@ -5,7 +5,7 @@ interface BackgroundProps {
 export default function Background({ children }: BackgroundProps) {
   return (
     <div
-      className="relative min-h-[4049px] w-full bg-[length:101.5%_auto] bg-top bg-no-repeat"
+      className="relative w-full bg-[length:101.5%_auto] bg-top bg-no-repeat"
       style={{ backgroundImage: "url(/main-bg.svg)" }}
     >
       {children}

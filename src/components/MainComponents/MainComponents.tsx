@@ -1,13 +1,13 @@
-import Image from "next/image";
-
+import AnimatedDecorFooter from "./AnimatedDecorFooter";
 import Background from "./Background";
 import BrandRows from "./BrandRows";
 import FirstRow from "./FirstRow";
+import FourthRow from "./FourthRow";
 import Header from "./Header";
 import OrderTypesSection from "./OrderTypesSection";
 import SecondRow from "./SecondRow";
+import ThirdRow from "./ThirdRow";
 import TradersDemandSection from "./TradersDemandSection";
-import AnimatedDecorFooter from "./AnimatedDecorFooter";
 export default function MainComponents() {
   return (
     <section className="flex flex-col bg-black">
@@ -23,6 +23,10 @@ export default function MainComponents() {
           <TradersDemandSection />
           <AnimatedDecorFooter />
           <OrderTypesSection />
+          <div className="my-[60px] md:my-[100px] flex flex-col gap-8 lg:my-[160px]">
+            <ThirdRow />
+            <FourthRow />
+          </div>
         </div>
       </Background>
     </section>
