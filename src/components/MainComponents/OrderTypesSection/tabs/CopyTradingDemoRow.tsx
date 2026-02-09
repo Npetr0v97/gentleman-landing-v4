@@ -1,16 +1,10 @@
-import {
-  BellRing,
-  Check,
-  Copy,
-  SquarePen,
-  Volume2,
-} from "lucide-react";
+import { BellRing, Check, Copy, SquarePen, Volume2 } from "lucide-react";
 
 import { SolanaLogoOriginal } from "@/components/icons";
 
 export default function CopyTradingDemoRow() {
   return (
-    <div className="flex flex-col items-start justify-center overflow-hidden rounded-[5px] border border-special-case-stroke bg-base-2-20 px-3 py-2 font-ibm-plex glow-special-case">
+    <div className="flex flex-col w-full items-start justify-center overflow-hidden rounded-[5px] border border-special-case-stroke bg-base-2-20 px-3 py-2 font-ibm-plex glow-special-case cursor-default">
       <div className="flex w-full items-center">
         {/* Left: Wallet Info */}
         <div className="flex w-[200px] items-center gap-1">
@@ -27,7 +21,7 @@ export default function CopyTradingDemoRow() {
           </span>
 
           {/* Copy Button */}
-          <button className="rounded-full p-0.5">
+          <button className="rounded-full p-0.5 cursor-default">
             <Copy className="h-4 w-4 text-icon-light" />
           </button>
         </div>
@@ -109,20 +103,20 @@ export default function CopyTradingDemoRow() {
         {/* Actions */}
         <div className="flex items-center justify-end gap-2">
           {/* Running Status */}
-          <div className="flex h-5 w-[74px] items-center justify-center gap-1 rounded-[3px]">
-            <Check className="h-4 w-4 text-typo-sec" />
+          <div className="flex h-5 w-[74px] items-center justify-center gap-1 rounded-[3px] pl-1 pr-1.5">
+            <Check className="h-6 w-6 text-green-main" />
             <span className="text-xs font-semibold text-typo-sec">Running</span>
           </div>
 
           {/* Icon Buttons */}
-          <button className="rounded-[3px] p-1">
-            <BellRing className="h-5 w-5 text-icon-light" />
+          <button className="rounded-[3px] p-1 cursor-default">
+            <BellRing className="!h-4 !w-4 text-custom-yellow-400" />
           </button>
-          <button className="rounded-[5px] p-1">
-            <Volume2 className="h-5 w-5 text-icon-light" />
+          <button className="rounded-[5px] p-1 cursor-default">
+            <Volume2 className="h-4 w-4 text-icon-active" />
           </button>
-          <button className="rounded-full p-0.5">
-            <SquarePen className="h-5 w-5 text-icon-light" />
+          <button className="rounded-full p-0.5 cursor-default">
+            <SquarePen className="h-4 w-4 text-icon-light" />
           </button>
         </div>
       </div>

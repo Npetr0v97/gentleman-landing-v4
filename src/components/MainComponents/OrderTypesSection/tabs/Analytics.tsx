@@ -1,11 +1,35 @@
+import Image from "next/image";
+
+const CHART_IMAGE = "/tabs/items/Chart.svg";
+
 export default function Analytics() {
   return (
-    <div className="flex h-full flex-col items-center justify-center gap-4">
-      <h3 className="text-2xl font-medium text-typo-active">Analytics</h3>
-      <p className="max-w-md text-center text-typo-sec">
-        Deep insights into your trading performance. Track P&L, win rates, average hold
-        times, and identify patterns to optimize your strategy.
-      </p>
+    <div className="flex h-full flex-col">
+      {/* Chart Header */}
+      <div className="relative w-full shrink-0 pt-[114px]">
+        <Image
+          src={CHART_IMAGE}
+          alt="Analytics Chart"
+          width={1200}
+          height={400}
+          className="w-full"
+        />
+      </div>
+
+      {/* Blur Overlay with Text */}
+      <div className="flex flex-1 flex-col items-center justify-center bg-black/20 px-[60px] backdrop-blur-[2px]">
+        <div className="flex w-full flex-col gap-1.5 text-center">
+          <h3 className="text-[32px] font-bold capitalize leading-normal tracking-[-0.16px] text-typo-active">
+            Know Your Numbers. Sharpen Your Edge.
+          </h3>
+          <p className="text-[20px] leading-[1.45] tracking-[-0.1px] text-typo-sec">
+            PnL breakdowns, win rates, average hold times, best-performing tokens
+            - all tracked automatically across every wallet. Spot what&apos;s
+            working, cut what isn&apos;t, and make data-backed decisions instead
+            of guessing.
+          </p>
+        </div>
+      </div>
     </div>
-  )
+  );
 }
