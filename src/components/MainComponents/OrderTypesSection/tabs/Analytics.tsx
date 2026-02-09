@@ -19,10 +19,10 @@ export default function Analytics() {
       {/* Blur Overlay with Text */}
       <div className="flex flex-1 flex-col items-center justify-center bg-black/20 px-[60px] backdrop-blur-[2px]">
         <div className="flex w-full flex-col gap-1.5 text-center">
-          <h3 className="text-[32px] font-bold capitalize leading-normal tracking-[-0.16px] text-typo-active">
+          <h3 className="text-[24px] lg:text-[32px] font-bold capitalize leading-normal tracking-[-0.12px] lg:tracking-[-0.16px] text-typo-active">
             Know Your Numbers. Sharpen Your Edge.
           </h3>
-          <p className="text-[20px] leading-[1.45] tracking-[-0.1px] text-typo-sec">
+          <p className="text-[14px] lg:text-[20px] leading-[1.45] tracking-[-0.07px] lg:tracking-[-0.1px] text-typo-sec">
             PnL breakdowns, win rates, average hold times, best-performing tokens
             - all tracked automatically across every wallet. Spot what&apos;s
             working, cut what isn&apos;t, and make data-backed decisions instead

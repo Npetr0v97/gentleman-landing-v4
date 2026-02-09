@@ -7,7 +7,7 @@ import Header from "./Header";
 import OrderTypesSection from "./OrderTypesSection";
 import SecondRow from "./SecondRow";
 import TradersDemandSection from "./TradersDemandSection";
-
+import AnimatedDecorFooter from "./AnimatedDecorFooter";
 export default function MainComponents() {
   return (
     <section className="flex flex-col bg-black">
@@ -21,15 +21,7 @@ export default function MainComponents() {
             <BrandRows />
           </div>
           <TradersDemandSection />
-          <footer className="flex h-20 w-full items-end justify-between lg:px-[100px]">
-            <Image
-              src="/globe.svg"
-              alt=""
-              width={70}
-              height={70}
-              className="shrink-0"
-            />
-          </footer>
+          <AnimatedDecorFooter />
           <OrderTypesSection />
         </div>
       </Background>

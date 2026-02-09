@@ -1,21 +1,21 @@
-import { CornerDecoration } from '@/components/shared'
-import { CornerDecorationColorVariant } from '@/types'
+import { CornerDecoration } from "@/components/shared";
+import { CornerDecorationColorVariant } from "@/types";
 
 export const TABS = [
-  'PRO Order Types',
-  'Granular Trading',
-  'Token Discovery',
-  'Tracking',
-  'Copy Trading',
-  'Analytics',
-] as const
+  "PRO Order Types",
+  "Granular Trading",
+  "Token Discovery",
+  "Tracking",
+  "Copy Trading",
+  "Analytics",
+] as const;
 
-export type Tab = (typeof TABS)[number]
+export type Tab = (typeof TABS)[number];
 
 interface TabButtonProps {
-  label: Tab
-  isSelected: boolean
-  onClick: () => void
+  label: Tab;
+  isSelected: boolean;
+  onClick: () => void;
 }
 
 function TabButton({ label, isSelected, onClick }: TabButtonProps) {
@@ -23,28 +23,33 @@ function TabButton({ label, isSelected, onClick }: TabButtonProps) {
     <button
       type="button"
       onClick={onClick}
-      className={`group relative cursor-pointer px-4 py-3 text-sm font-medium tracking-tight transition-colors ${
-        isSelected ? 'text-typo-active' : 'text-typo-sec hover:text-typo-active'
+      className={`group relative cursor-pointer px-5 py-3 text-sm font-medium tracking-tight transition-colors ${
+        isSelected ? "text-typo-active" : "text-typo-sec hover:text-typo-active"
       }`}
     >
       {isSelected ? (
         <CornerDecoration colorVariant={CornerDecorationColorVariant.SPECIAL} />
       ) : (
         <span className="opacity-0 transition-opacity group-hover:opacity-100">
-          <CornerDecoration colorVariant={CornerDecorationColorVariant.DEFAULT} />
+          <CornerDecoration
+            colorVariant={CornerDecorationColorVariant.DEFAULT}
+          />
         </span>
       )}
       {label}
     </button>
-  )
+  );
 }
 
 interface NavigationProps {
-  selectedTab: Tab
-  onTabChange: (tab: Tab) => void
+  selectedTab: Tab;
+  onTabChange: (tab: Tab) => void;
 }
 
-export default function Navigation({ selectedTab, onTabChange }: NavigationProps) {
+export default function Navigation({
+  selectedTab,
+  onTabChange,
+}: NavigationProps) {
   return (
     <nav className="flex flex-wrap items-center justify-start gap-1">
       {TABS.map((tab) => (
@@ -56,5 +61,5 @@ export default function Navigation({ selectedTab, onTabChange }: NavigationProps
         />
       ))}
     </nav>
-  )
+  );
 }
