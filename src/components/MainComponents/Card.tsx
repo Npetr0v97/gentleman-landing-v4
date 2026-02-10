@@ -30,24 +30,24 @@ export default function Card({
 
       {/* Title */}
       <div className="relative z-10 px-5">
-        <h3 className="font-fyodor text-[32px] leading-normal tracking-tight text-white">
+        <h3 className="font-fyodor text-[24px] md:text-[32px] leading-normal tracking-tight text-white">
           {title}
         </h3>
       </div>
 
       {/* Content with gradient overlay */}
       <div
-        className="relative z-10 flex flex-col gap-3 px-5 py-10"
+        className="relative z-10 flex flex-col gap-3 px-3 md:px-5 py-10 mt-auto"
         style={{
           background: backgroundImage
             ? "linear-gradient(to top, hsl(var(--black)) 50%, transparent 100%)"
             : "linear-gradient(to bottom, transparent 0%, hsl(var(--black)) 100%)",
         }}
       >
-        <p className="text-[16px] lg:text-xl leading-normal tracking-tight text-typo-sec">
+        <p className="text-[20px] leading-normal tracking-tight text-typo-sec">
           {subtitle}
         </p>
-        <p className="text-[16px] lg:text-base leading-normal tracking-tight text-typo-kicker">
+        <p className="text-[14px] md:text-[16px] lg:text-base leading-normal tracking-tight text-typo-kicker">
           {description}
         </p>
       </div>

@@ -1,6 +1,6 @@
 export default function FiveXMarks() {
   return (
-    <div className="flex gap-0">
+    <div className="gap-0 hidden lg:flex">
       {[...Array(5)].map((_, i) => (
         <svg
           key={i}
