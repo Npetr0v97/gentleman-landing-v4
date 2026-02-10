@@ -1,13 +1,7 @@
 import { useRef, useState } from "react";
 
-import { CHATS } from "@/constants";
+import { CHATS, EASTER_EGGS } from "@/constants";
 import type { Chat, ChatMessage } from "@/types";
-
-const EASTER_EGGS: Record<string, string> = {
-  "winner WINNER chicken dinner!": "https://solscan.io/block/399013860",
-  "postin me stendup": "Ma4kai ve.🎉",
-  "🔥🔥💪🔥🔥💪🔥🔥": "Yeah buddeeee! Lightweight💪",
-};
 
 export default function useTelegramDemo() {
   const [selectedChat, setSelectedChat] = useState<Chat | undefined>(CHATS[2]);

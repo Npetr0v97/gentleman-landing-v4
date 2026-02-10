@@ -120,6 +120,12 @@ export const TURNKEY_WALLETS = [
   { emoji: "🌌", name: "Galaxy" },
 ] as const;
 
+export const EASTER_EGGS: Record<string, string> = {
+  "winner WINNER chicken dinner!": "https://solscan.io/block/399013860",
+  "postin me stendup": "Ma4kai ve.🎉",
+  "🔥🔥💪🔥🔥💪🔥🔥": "Yeah buddeeee! Lightweight💪",
+};
+
 // Feedback section chats
 export const CHATS: Chat[] = [
   {
