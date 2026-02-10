@@ -13,27 +13,30 @@ import TurnKeySection from "./TurnKeySection";
 export default function MainComponents() {
   return (
     <section className="flex flex-col bg-black">
-      <Header />
-      <Background>
-        <div className="flex mt-[220px] flex-col gap-8 py-8">
-          <FirstRow />
-          <SecondRow />
-          <div className="flex flex-col gap-3 pt-[60px] pb-[120px]">
-            <BrandRows />
-            <BrandRows />
+      {/* Header is sticky only within this wrapper — stops sticking before LastFeaturesSection */}
+      <div>
+        <Header />
+        <Background>
+          <div className="flex mt-[220px] flex-col gap-8 py-8">
+            <FirstRow />
+            <SecondRow />
+            <div className="flex flex-col gap-3 pt-[60px] pb-[120px]">
+              <BrandRows />
+              <BrandRows />
+            </div>
+            <TradersDemandSection />
+            <div className="flex h-20 w-full items-end justify-between px-[40px] lg:px-[100px]">
+              <AnimatedExeDecor />
+            </div>
+            <OrderTypesSection />
+            <div className="my-[60px] md:my-[100px] flex flex-col gap-8 lg:my-[160px]">
+              <ThirdRow />
+              <FourthRow />
+            </div>
           </div>
-          <TradersDemandSection />
-          <div className="flex h-20 w-full items-end justify-between px-[40px] lg:px-[100px]">
-            <AnimatedExeDecor />
-          </div>
-          <OrderTypesSection />
-          <div className="my-[60px] md:my-[100px] flex flex-col gap-8 lg:my-[160px]">
-            <ThirdRow />
-            <FourthRow />
-          </div>
-        </div>
-      </Background>
-      <TurnKeySection />
+        </Background>
+        <TurnKeySection />
+      </div>
       <LastFeaturesSection />
     </section>
   );

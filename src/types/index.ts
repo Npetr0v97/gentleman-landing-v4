@@ -40,3 +40,16 @@ export interface BrandItem {
   label: string
   icon: string
 }
+
+export interface ChatMessage {
+  text: string
+  time: string
+  isOwn: boolean
+}
+
+export interface Chat {
+  name: string
+  avatar: string
+  isVerified: boolean
+  messages: ChatMessage[]
+}

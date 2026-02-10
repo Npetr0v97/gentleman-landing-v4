@@ -5,7 +5,7 @@ import InviteTradeEarnCard from "./InviteTradeEarnCard";
 export default function LastFeaturesSection() {
   return (
     <div>
-      <div className="flex flex-col gap-3 px-5 pb-[60px] lg:flex-row lg:px-[60px] mt-[80px]">
+      <div className="flex bg-black flex-col gap-3 px-5 pb-[60px] lg:flex-row lg:px-[60px] mt-[80px]">
         {/* API Card */}
         <div className="flex h-[215px] lg:h-[160px] w-full gap-3 md:gap-5 flex-col items-center justify-center overflow-hidden rounded-[10px] border-2 border-section-fill-1 bg-black px-3 md:px-5 py-10 lg:min-w-[250px] lg:flex-1">
           <h3 className="text-center font-fyodor text-[24px] md:text-[32px] leading-normal tracking-[-0.16px] text-white">
