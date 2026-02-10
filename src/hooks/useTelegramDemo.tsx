@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 
 import { CHATS } from "@/constants";
 import type { Chat, ChatMessage } from "@/types";
@@ -72,10 +72,6 @@ export default function useTelegramDemo() {
     ];
     return chatMessages[chatMessages.length - 1];
   }
-
-  useEffect(() => {
-    messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
-  }, [allMessages.length]);
 
   return {
     selectedChat,

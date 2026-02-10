@@ -25,7 +25,7 @@ export default function ChatsSelector({
   getChatPreview,
 }: ChatsSelectorProps) {
   return (
-    <div className="flex flex-[1_1_33.333%] min-w-0 flex-col">
+    <div className="flex w-1/3 overflow-hidden flex-col">
       <div className="flex items-center gap-4 px-4 py-2">
         <Menu className="h-6 w-6 shrink-0 text-typo-sec" />
         <div className="flex flex-1 items-center gap-1.5 rounded-[22px] bg-base-2 px-4 py-1.5">

@@ -81,7 +81,7 @@ export default function ChatContent({
                 msg.isOwn ? "bg-indigo-600" : "bg-bg-2"
               }`}
             >
-              <p className="text-[16px] leading-[20px] text-white">
+              <p className="text-[16px] leading-[20px] text-white break-words">
                 {msg.text}
               </p>
               <div className="flex items-center gap-1 self-end">
