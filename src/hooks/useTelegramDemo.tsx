@@ -3,6 +3,12 @@ import { useRef, useState } from "react";
 import { CHATS } from "@/constants";
 import type { Chat, ChatMessage } from "@/types";
 
+const EASTER_EGGS: Record<string, string> = {
+  "winner WINNER chicken dinner!": "https://solscan.io/block/399013860",
+  "postin me stendup": "Ma4kai ve.🎉",
+  "🔥🔥💪🔥🔥💪🔥🔥": "Yeah buddeeee! Lightweight💪",
+};
+
 export default function useTelegramDemo() {
   const [selectedChat, setSelectedChat] = useState<Chat | undefined>(CHATS[2]);
   const [search, setSearch] = useState("");
@@ -36,10 +42,7 @@ export default function useTelegramDemo() {
   );
 
   const allMessages = selectedChat
-    ? [
-        ...selectedChat.messages,
-        ...(extraMessages[selectedChat.name] ?? []),
-      ]
+    ? [...selectedChat.messages, ...(extraMessages[selectedChat.name] ?? [])]
     : [];
 
   const now = new Date();
@@ -47,16 +50,33 @@ export default function useTelegramDemo() {
 
   function sendMessage() {
     if (!messageInput.trim() || !selectedChat) return;
+    const trimmed = messageInput.trim();
     const newMsg: ChatMessage = {
-      text: messageInput.trim(),
+      text: trimmed,
       time: currentTime,
       isOwn: true,
     };
+    const chatName = selectedChat.name;
     setExtraMessages((prev) => ({
       ...prev,
-      [selectedChat.name]: [...(prev[selectedChat.name] ?? []), newMsg],
+      [chatName]: [...(prev[chatName] ?? []), newMsg],
     }));
     setMessageInput("");
+
+    const reply = EASTER_EGGS[trimmed];
+    if (reply) {
+      setTimeout(() => {
+        const replyMsg: ChatMessage = {
+          text: reply,
+          time: currentTime,
+          isOwn: false,
+        };
+        setExtraMessages((prev) => ({
+          ...prev,
+          [chatName]: [...(prev[chatName] ?? []), replyMsg],
+        }));
+      }, 800);
+    }
   }
 
   function addEmoji(emoji: string) {
