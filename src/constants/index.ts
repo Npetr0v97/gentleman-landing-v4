@@ -107,3 +107,15 @@ export const SUMMARY_STATS: { icon: LucideIcon; label: string; value: string; va
   { icon: Archive, label: "Holding", value: "0" },
   { icon: ChartLine, label: "PnL", value: "0", valueClass: "text-green-main" },
 ];
+
+// TurnkeyCard demo wallets
+export const TURNKEY_WALLETS = [
+  { emoji: "💎", name: "Winner" },
+  { emoji: "🎲", name: "Test" },
+  { emoji: "🍀", name: "Lucky" },
+  { emoji: "🌊", name: "Trendy" },
+  { emoji: "🚀", name: "Rocket" },
+  { emoji: "🔥", name: "Hot" },
+  { emoji: "⚡", name: "Fast" },
+  { emoji: "🌌", name: "Galaxy" },
+] as const;

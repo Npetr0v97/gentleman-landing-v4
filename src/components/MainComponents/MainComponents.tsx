@@ -4,6 +4,7 @@ import BrandRows from "./BrandRows";
 import FirstRow from "./FirstRow";
 import FourthRow from "./FourthRow";
 import Header from "./Header";
+import LastFeaturesSection from "./LastFeaturesSection";
 import OrderTypesSection from "./OrderTypesSection";
 import SecondRow from "./SecondRow";
 import ThirdRow from "./ThirdRow";
@@ -31,6 +32,7 @@ export default function MainComponents() {
         </div>
       </Background>
       <TurnKeySection />
+      <LastFeaturesSection />
     </section>
   );
 }
