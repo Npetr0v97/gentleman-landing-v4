@@ -51,5 +51,6 @@ export interface Chat {
   name: string
   avatar: string
   isVerified: boolean
+  notSeenMessages: number
   messages: ChatMessage[]
 }

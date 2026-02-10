@@ -126,6 +126,7 @@ export const CHATS: Chat[] = [
     name: "CryptoWhale",
     avatar: "chats/pc.svg",
     isVerified: true,
+    notSeenMessages: 2,
     messages: [
       { text: "Hey, have you tried Execute yet?", time: "17:30", isOwn: false },
       { text: "Yes! The speed is unmatched.", time: "17:32", isOwn: true },
@@ -136,6 +137,7 @@ export const CHATS: Chat[] = [
     name: "DeFi Duck",
     avatar: "chats/duck.svg",
     isVerified: true,
+    notSeenMessages: 1,
     messages: [
       { text: "Have you seen the copy trading feature?", time: "12:05", isOwn: false },
       { text: "Not yet, is it good?", time: "12:07", isOwn: true },
@@ -146,6 +148,7 @@ export const CHATS: Chat[] = [
     name: "TraderMike",
     avatar: "chats/man.svg",
     isVerified: false,
+    notSeenMessages: 0,
     messages: [
       { text: "What made you switch to Execute?", time: "09:15", isOwn: true },
       { text: "The API access alone is worth it. Built my entire dashboard on top of it.", time: "09:18", isOwn: false },
@@ -156,6 +159,7 @@ export const CHATS: Chat[] = [
     name: "ShibaTrader",
     avatar: "chats/dog.svg",
     isVerified: true,
+    notSeenMessages: 0,
     messages: [
       { text: "How's security on Execute?", time: "14:20", isOwn: true },
       { text: "Finally a platform that takes security seriously. Love it.", time: "14:22", isOwn: false },
@@ -165,6 +169,7 @@ export const CHATS: Chat[] = [
     name: "AlphaGrind",
     avatar: "chats/prison.svg",
     isVerified: false,
+    notSeenMessages: 0,
     messages: [
       { text: "Had any issues with the platform?", time: "20:40", isOwn: true },
       { text: "One small thing, but support resolved it in under 5 minutes. Impressive.", time: "20:43", isOwn: false },
@@ -174,6 +179,7 @@ export const CHATS: Chat[] = [
     name: "NeonVault",
     avatar: "chats/pc.svg",
     isVerified: true,
+    notSeenMessages: 0,
     messages: [
       { text: "Still using three different tools?", time: "11:00", isOwn: true },
       { text: "Nope! Switched to just Execute. All-in-one.", time: "11:02", isOwn: false },

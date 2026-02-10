@@ -1,4 +1,5 @@
 import Divider from "../MainComponents/Divider";
+import QnASection from "./QnASection";
 import TelegramDemo from "./TelegramDemo";
 export default function FeedbackSection() {
   return (
@@ -16,6 +17,9 @@ export default function FeedbackSection() {
       </div>
       <div className="pb-[40px] lg:pb-[140px]">
         <Divider />
+      </div>
+      <div className="mt-[10px]">
+        <QnASection />
       </div>
     </section>
   );
