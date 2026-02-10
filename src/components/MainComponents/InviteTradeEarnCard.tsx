@@ -1,0 +1,19 @@
+export default function InviteTradeEarnCard() {
+  return (
+    <div className="flex h-[496px] md:h-[537px] flex-col justify-between gap-5 px-5 lg:px-[60px]">
+      <h2 className="text-[24px] md:text-[48px] font-bold leading-normal tracking-[-0.24px] text-white lg:w-[590px]">
+        Invite. Trade. Earn.
+      </h2>
+      <p className="text-[20px] leading-[1.45] tracking-[-0.1px] text-typo-sec">
+        <span className="text-indigo-600">Trade</span>
+        {", "}
+        <span className="text-indigo-600">refer</span>
+        {", and "}
+        <span className="text-indigo-600">level up</span>
+        {
+          " to earn real rewards. Get SOL cashback on every trade, earn multi-tier referral income from your network, and collect points through trading and quests to unlock higher reward rates and future perks."
+        }
+      </p>
+    </div>
+  );
+}

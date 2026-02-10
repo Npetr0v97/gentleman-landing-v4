@@ -1,5 +1,6 @@
 import AnimatedExeDecor from "./AnimatedExeDecor";
 import Divider from "./Divider";
+import InviteTradeEarnCard from "./InviteTradeEarnCard";
 
 export default function LastFeaturesSection() {
   return (
@@ -39,6 +40,10 @@ export default function LastFeaturesSection() {
 
       <div className="px-5 lg:px-[60px] mt-1">
         <Divider />
+      </div>
+
+      <div className="mt-[60px] mb-[40px] lg:mb-[140px]">
+        <InviteTradeEarnCard />
       </div>
     </div>
   );
