@@ -22,6 +22,10 @@ export default function useTelegramDemo() {
     setSeenChats((prev) => new Set([...prev, chat.name]));
   }
 
+  function deselectChat() {
+    setSelectedChat(undefined);
+  }
+
   function getUnseenCount(chat: Chat): number {
     if (seenChats.has(chat.name)) return 0;
     return chat.notSeenMessages;
@@ -76,6 +80,7 @@ export default function useTelegramDemo() {
   return {
     selectedChat,
     selectChat,
+    deselectChat,
     getUnseenCount,
     search,
     setSearch,

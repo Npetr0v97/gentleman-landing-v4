@@ -2,6 +2,7 @@
 
 import {
   Check,
+  ChevronLeft,
   EllipsisVertical,
   Phone,
   Search,
@@ -24,6 +25,7 @@ interface ChatContentProps {
   sendMessage: () => void;
   addEmoji: (emoji: string) => void;
   toggleEmojiPicker: () => void;
+  onBack: () => void;
 }
 
 export default function ChatContent({
@@ -37,11 +39,15 @@ export default function ChatContent({
   sendMessage,
   addEmoji,
   toggleEmojiPicker,
+  onBack,
 }: ChatContentProps) {
   return (
     <>
       {/* Chat header */}
       <div className="flex shrink-0 items-center gap-2 border-b border-stroke-main bg-bg-2 px-4 py-2">
+        <button onClick={onBack} className="lg:hidden cursor-pointer">
+          <ChevronLeft className="h-5 w-5 text-typo-sec" />
+        </button>
         <Image
           src={selectedChat.avatar}
           alt={selectedChat.name}
@@ -57,8 +63,8 @@ export default function ChatContent({
             {selectedChat.activityText}
           </span>
         </div>
-        <div className="flex flex-row  gap-4 mr-1 justify-center items-center">
-          <Search className="h-5 w-5 text-typo-sec" />
+        <div className="flex flex-row gap-4 mr-1 justify-center items-center">
+          <Search className="hidden lg:block h-5 w-5 text-typo-sec" />
           <Phone className="h-5 w-5 text-typo-sec" />
           <EllipsisVertical className="h-5 w-5 text-typo-sec" />
         </div>
