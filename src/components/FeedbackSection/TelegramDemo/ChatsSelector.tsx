@@ -65,7 +65,7 @@ export default function ChatsSelector({
                 </span>
                 <span className="font-500 text-[12px]">{last?.time}</span>
               </div>
-              <div className="flex items-center justify-between">
+              <div className="flex items-center gap-1 justify-between">
                 <span className="text-[14px] font-[500] truncate text-typo-sec">
                   {last ? `${last.isOwn ? "You: " : ""}${last.text}` : ""}
                 </span>

@@ -4,7 +4,6 @@ import {
   Check,
   ChevronLeft,
   EllipsisVertical,
-  Phone,
   Search,
   Smile,
   SendHorizontal,
@@ -13,6 +12,8 @@ import Image from "next/image";
 import type { RefObject } from "react";
 
 import type { Chat, ChatMessage } from "@/types";
+
+import Call from "./Call";
 
 interface ChatContentProps {
   selectedChat: Chat;
@@ -65,7 +66,7 @@ export default function ChatContent({
         </div>
         <div className="flex flex-row gap-4 mr-1 justify-center items-center">
           <Search className="hidden lg:block h-5 w-5 text-typo-sec" />
-          <Phone className="h-5 w-5 text-typo-sec" />
+          <Call />
           <EllipsisVertical className="h-5 w-5 text-typo-sec" />
         </div>
       </div>
