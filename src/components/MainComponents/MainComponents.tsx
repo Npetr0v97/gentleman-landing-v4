@@ -1,4 +1,4 @@
-import AnimatedDecorFooter from "./AnimatedDecorFooter";
+import AnimatedExeDecor from "./AnimatedExeDecor";
 import Background from "./Background";
 import BrandRows from "./BrandRows";
 import FirstRow from "./FirstRow";
@@ -23,7 +23,9 @@ export default function MainComponents() {
             <BrandRows />
           </div>
           <TradersDemandSection />
-          <AnimatedDecorFooter />
+          <div className="flex h-20 w-full items-end justify-between px-[40px] lg:px-[100px]">
+            <AnimatedExeDecor />
+          </div>
           <OrderTypesSection />
           <div className="my-[60px] md:my-[100px] flex flex-col gap-8 lg:my-[160px]">
             <ThirdRow />
