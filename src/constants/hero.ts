@@ -1,7 +1,7 @@
 import type { TitleState } from "@/types";
 import { TitleStateType, GlitchVariant } from "@/types";
 
-const DELAY_IN_MILLISECONDS = 100;
+const DELAY_IN_MILLISECONDS = 110;
 
 export const TITLE_CONFIG = {
   speed: DELAY_IN_MILLISECONDS,
