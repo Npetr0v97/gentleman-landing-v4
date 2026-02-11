@@ -2,10 +2,14 @@
 
 import { useState } from "react";
 
-import { CornerDecoration } from "@/components/shared";
+import CornerDecoration from "./CornerDecoration";
 import { CornerDecorationColorVariant, CornerDecorationSize } from "@/types";
 
-export default function CTAButton() {
+interface CTAButtonProps {
+  text?: string;
+}
+
+export default function CTAButton({ text = "start now" }: CTAButtonProps) {
   const [isHovered, setIsHovered] = useState(false);
 
   return (
@@ -24,7 +28,7 @@ export default function CTAButton() {
           isHovered ? "text-typo-special-case" : "text-typo-kicker"
         }`}
       >
-        {isHovered ? "launch app" : "start now"}
+        {isHovered ? "launch app" : text}
       </span>
     </button>
   );

@@ -1,4 +1,4 @@
-import CTAButton from './CTAButton'
+import { CTAButton } from '@/components/shared'
 import GlitchedTitle from './GlitchedTitle'
 
 export default function HeroContent() {
