@@ -17,14 +17,14 @@ export default function CTAButton({ text = "start now" }: CTAButtonProps) {
       type="button"
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
-      className="relative cursor-pointer bg-dark-blur/20 px-[60px] py-3 backdrop-blur-sm"
+      className="relative cursor-pointer bg-dark-blur/20 w-[270px] md:w-[320px] py-3 backdrop-blur-sm"
     >
       <CornerDecoration
         colorVariant={CornerDecorationColorVariant.SPECIAL}
         size={CornerDecorationSize.LG}
       />
       <span
-        className={`flex h-[50px] w-[207px] items-center justify-center rounded-[10px] text-xl font-bold uppercase tracking-tight transition-colors ${
+        className={`flex h-[50px] items-center justify-center rounded-[10px] text-xl font-bold uppercase tracking-tight transition-colors ${
           isHovered ? "text-typo-special-case" : "text-typo-kicker"
         }`}
       >
