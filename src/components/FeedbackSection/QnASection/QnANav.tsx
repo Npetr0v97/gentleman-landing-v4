@@ -44,7 +44,7 @@ export default function QnANav({
     <div ref={containerRef} className="flex gap-5 items-start ml-5">
       <DashedTrack top={trackPos.top} height={trackPos.height} />
       {/* Questions */}
-      <div className="flex flex-col gap-3 md:gap-5 lg:gap-10 py-10 w-full lg:w-[390px]">
+      <div className="flex flex-col gap-3 md:gap-5 lg:gap-10 py-5 lg:py-10 w-full lg:w-[390px]">
         {questions.map((question, i) => (
           <button
             key={i}
