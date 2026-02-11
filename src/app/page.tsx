@@ -1,4 +1,4 @@
-import { Hero, MainComponents, FeedbackSection } from "@/components";
+import { Hero, MainComponents, FeedbackSection, Footer } from "@/components";
 
 export default function Home() {
   return (
@@ -6,6 +6,7 @@ export default function Home() {
       <Hero />
       <MainComponents />
       <FeedbackSection />
+      <Footer />
     </>
   );
 }
