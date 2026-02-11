@@ -7,13 +7,13 @@ interface QnAAnswersProps {
 
 export default function QnAAnswers({ question }: QnAAnswersProps) {
   return (
-    <div className="relative flex-1 backdrop-blur-sm">
+    <div className="relative flex min-h-[300px] items-center justify-center backdrop-blur-sm">
       <CornerDecoration
         colorVariant={CornerDecorationColorVariant.SPECIAL}
         size={CornerDecorationSize.LG}
       />
-      <div className="flex items-center justify-center border border-stroke-main bg-base-2/20 mx-5 h-full min-h-[300px] px-5 lg:px-[60px]">
-        <p className="text-[24px] font-bold leading-normal tracking-[-0.12px] text-white text-center">
+      <div className="mx-5 my-5 flex w-full md:max-w-[414px] lg:max-w-[600px] items-center justify-center border border-stroke-main bg-base-2/20 min-h-[260px] px-3 md:px-[40px] lg:px-[60px]">
+        <p className="text-[16px] md:text-[20px] lg:text-[24px] font-bold leading-normal tracking-[-0.12px] text-white text-center">
           {question}
         </p>
       </div>

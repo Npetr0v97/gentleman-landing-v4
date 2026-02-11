@@ -10,9 +10,21 @@ import {
   Tracking,
 } from "@/components/MainComponents/OrderTypesSection/tabs";
 import type { Tab } from "@/components/MainComponents/OrderTypesSection/Navigation";
-import type { CardHeight, CardWidth, Chat, Corner, CornerDecorationColorVariant, CornerDecorationSize } from "@/types";
+import type {
+  CardHeight,
+  CardWidth,
+  Chat,
+  Corner,
+  CornerDecorationColorVariant,
+  CornerDecorationSize,
+} from "@/types";
 
-export const CORNERS: Corner[] = ["top-left", "top-right", "bottom-left", "bottom-right"];
+export const CORNERS: Corner[] = [
+  "top-left",
+  "top-right",
+  "bottom-left",
+  "bottom-right",
+];
 
 export const CORNER_POSITION_CLASSES: Record<Corner, string> = {
   "top-left": "top-0 left-0",
@@ -35,12 +47,18 @@ export const CORNER_BORDER_BOLD_CLASSES: Record<Corner, string> = {
   "bottom-right": "border-b-2 border-r-2",
 };
 
-export const CORNER_DECORATION_COLOR_CLASSES: Record<CornerDecorationColorVariant, string> = {
+export const CORNER_DECORATION_COLOR_CLASSES: Record<
+  CornerDecorationColorVariant,
+  string
+> = {
   DEFAULT: "border-active-stroke-1",
   SPECIAL: "border-typo-special-case",
 };
 
-export const CORNER_DECORATION_SIZE_CLASSES: Record<CornerDecorationSize, string> = {
+export const CORNER_DECORATION_SIZE_CLASSES: Record<
+  CornerDecorationSize,
+  string
+> = {
   SM: "h-[9px] w-[10px]",
   LG: "h-[18px] w-[18px]",
 };
@@ -101,7 +119,12 @@ export const TIME_PERIODS = ["5m", "1h", "6h", "24h"] as const;
 export const PRESETS = ["P1", "P2", "P3"] as const;
 export const AMOUNT_VALUES = [0.1, 0.25, 0.5, 1] as const;
 
-export const SUMMARY_STATS: { icon: LucideIcon; label: string; value: string; valueClass?: string }[] = [
+export const SUMMARY_STATS: {
+  icon: LucideIcon;
+  label: string;
+  value: string;
+  valueClass?: string;
+}[] = [
   { icon: ShoppingCart, label: "Initial", value: "0" },
   { icon: Tag, label: "Sold", value: "0" },
   { icon: Archive, label: "Holding", value: "0" },
@@ -121,8 +144,8 @@ export const TURNKEY_WALLETS = [
 ] as const;
 
 export const EASTER_EGGS: Record<string, string> = {
-  "winner WINNER chicken dinner!": "https://solscan.io/block/399013860",
-  "postin me stendup": "Ma4kai ve.🎉",
+  "why did the chicken cross the road?": "to trade on execute! duh",
+  "sql injection": "loading private data...",
   "🔥🔥💪🔥🔥💪🔥🔥": "Yeah buddeeee! Lightweight💪",
 };
 
@@ -137,7 +160,11 @@ export const CHATS: Chat[] = [
     messages: [
       { text: "Hey, have you tried Execute yet?", time: "17:30", isOwn: false },
       { text: "Yes! The speed is unmatched.", time: "17:32", isOwn: true },
-      { text: "Execute has completely changed how I trade. Seriously impressive.", time: "17:33", isOwn: false },
+      {
+        text: "Execute has completely changed how I trade. Seriously impressive.",
+        time: "17:33",
+        isOwn: false,
+      },
     ],
   },
   {
@@ -147,9 +174,17 @@ export const CHATS: Chat[] = [
     notSeenMessages: 1,
     activityText: "last seen 2 hours ago",
     messages: [
-      { text: "Have you seen the copy trading feature?", time: "12:05", isOwn: false },
+      {
+        text: "Have you seen the copy trading feature?",
+        time: "12:05",
+        isOwn: false,
+      },
       { text: "Not yet, is it good?", time: "12:07", isOwn: true },
-      { text: "Copy trading on Execute is a game changer. Set it and forget it.", time: "12:08", isOwn: false },
+      {
+        text: "Copy trading on Execute is a game changer. Set it and forget it.",
+        time: "12:08",
+        isOwn: false,
+      },
     ],
   },
   {
@@ -160,7 +195,11 @@ export const CHATS: Chat[] = [
     activityText: "online",
     messages: [
       { text: "What made you switch to Execute?", time: "09:15", isOwn: true },
-      { text: "The API access alone is worth it. Built my entire dashboard on top of it.", time: "09:18", isOwn: false },
+      {
+        text: "The API access alone is worth it. Built my entire dashboard on top of it.",
+        time: "09:18",
+        isOwn: false,
+      },
       { text: "That's awesome", time: "09:19", isOwn: true },
     ],
   },
@@ -172,7 +211,11 @@ export const CHATS: Chat[] = [
     activityText: "last seen 30 mins ago",
     messages: [
       { text: "How's security on Execute?", time: "14:20", isOwn: true },
-      { text: "Finally a platform that takes security seriously. Love it.", time: "14:22", isOwn: false },
+      {
+        text: "Finally a platform that takes security seriously. Love it.",
+        time: "14:22",
+        isOwn: false,
+      },
     ],
   },
   {
@@ -183,7 +226,11 @@ export const CHATS: Chat[] = [
     activityText: "last seen yesterday",
     messages: [
       { text: "Had any issues with the platform?", time: "20:40", isOwn: true },
-      { text: "One small thing, but support resolved it in under 5 minutes. Impressive.", time: "20:43", isOwn: false },
+      {
+        text: "One small thing, but support resolved it in under 5 minutes. Impressive.",
+        time: "20:43",
+        isOwn: false,
+      },
     ],
   },
   {
@@ -193,9 +240,21 @@ export const CHATS: Chat[] = [
     notSeenMessages: 0,
     activityText: "last seen 1 hour ago",
     messages: [
-      { text: "Still using three different tools?", time: "11:00", isOwn: true },
-      { text: "Nope! Switched to just Execute. All-in-one.", time: "11:02", isOwn: false },
-      { text: "Best decision I've made this year.", time: "11:03", isOwn: false },
+      {
+        text: "Still using three different tools?",
+        time: "11:00",
+        isOwn: true,
+      },
+      {
+        text: "Nope! Switched to just Execute. All-in-one.",
+        time: "11:02",
+        isOwn: false,
+      },
+      {
+        text: "Best decision I've made this year.",
+        time: "11:03",
+        isOwn: false,
+      },
     ],
   },
   {
@@ -206,8 +265,16 @@ export const CHATS: Chat[] = [
     activityText: "last seen 15 mins ago",
     messages: [
       { text: "How's the latency on Execute?", time: "16:10", isOwn: true },
-      { text: "Sub-second on every trade. Feels like cheating honestly.", time: "16:12", isOwn: false },
-      { text: "Might have to give it a shot then.", time: "16:14", isOwn: true },
+      {
+        text: "Sub-second on every trade. Feels like cheating honestly.",
+        time: "16:12",
+        isOwn: false,
+      },
+      {
+        text: "Might have to give it a shot then.",
+        time: "16:14",
+        isOwn: true,
+      },
     ],
   },
 ];

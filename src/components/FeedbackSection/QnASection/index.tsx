@@ -27,8 +27,12 @@ export default function QnASection() {
           <FiveXMarks />
         </div>
       </div>
-      <section className="flex flex-col gap-3 md:flex-row py-5 px-5 md:px-10 lg:px-[60px]">
-        <QnANav questions={QUESTIONS} selectedIndex={selectedIndex} onSelect={setSelectedIndex} />
+      <section className="flex flex-col md:justify-between gap-3 md:flex-row py-5 px-5 md:px-10 lg:px-[60px]">
+        <QnANav
+          questions={QUESTIONS}
+          selectedIndex={selectedIndex}
+          onSelect={setSelectedIndex}
+        />
         <QnAAnswers question={QUESTIONS[selectedIndex]} />
       </section>
     </div>
