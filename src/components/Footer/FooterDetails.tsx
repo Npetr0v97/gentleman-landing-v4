@@ -11,7 +11,7 @@ export default function FooterDetails() {
         <div className="flex flex-row items-center justify-between gap-4 mb-3">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-1.5">
-            <ExecuteLogo />
+            <ExecuteLogo className="scale-120" />
             <span className="font-display text-2xl font-bold uppercase tracking-tight text-typo-active lg:text-4xl">
               Execute
             </span>
