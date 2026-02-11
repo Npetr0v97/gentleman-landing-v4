@@ -46,7 +46,7 @@ export default function ChatContent({
     <>
       {/* Chat header */}
       <div className="flex shrink-0 items-center gap-2 border-b border-stroke-main bg-bg-2 px-4 py-2">
-        <button onClick={onBack} className="lg:hidden cursor-pointer">
+        <button onClick={onBack} className="md:hidden cursor-pointer">
           <ChevronLeft className="h-5 w-5 text-typo-sec" />
         </button>
         <Image
@@ -65,7 +65,7 @@ export default function ChatContent({
           </span>
         </div>
         <div className="flex flex-row gap-4 mr-1 justify-center items-center">
-          <Search className="hidden lg:block h-5 w-5 text-typo-sec" />
+          <Search className="hidden md:block h-5 w-5 text-typo-sec" />
           <Call />
           <EllipsisVertical className="h-5 w-5 text-typo-sec" />
         </div>

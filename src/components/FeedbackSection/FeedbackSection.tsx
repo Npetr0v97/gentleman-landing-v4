@@ -18,7 +18,7 @@ export default function FeedbackSection() {
       <div className="pb-[40px] lg:pb-[140px]">
         <Divider />
       </div>
-      <div className="mt-[10px]">
+      <div className="mt-[10px] pb-[40px]">
         <QnASection />
       </div>
     </section>

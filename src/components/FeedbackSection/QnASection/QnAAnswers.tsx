@@ -12,7 +12,7 @@ export default function QnAAnswers({ question }: QnAAnswersProps) {
         colorVariant={CornerDecorationColorVariant.SPECIAL}
         size={CornerDecorationSize.LG}
       />
-      <div className="mx-5 my-5 flex w-full md:max-w-[414px] lg:max-w-[600px] items-center justify-center border border-stroke-main bg-base-2/20 min-h-[260px] px-3 md:px-[40px] lg:px-[60px]">
+      <div className="mx-5 flex w-full md:max-w-[414px] min-h-[260px] h-[calc(100%-40px)] lg:max-w-[600px] items-center justify-center border border-stroke-main bg-base-2/20 px-3 md:px-[40px] lg:px-[60px]">
         <p className="text-[16px] md:text-[20px] lg:text-[24px] font-bold leading-normal tracking-[-0.12px] text-white text-center">
           {question}
         </p>
