@@ -1,5 +1,5 @@
-import type { TitleState } from "@/types";
-import { TitleStateType, GlitchVariant } from "@/types";
+import type { TitleState, CTAButtonState } from "@/types";
+import { TitleStateType, GlitchVariant, CTATextVariant } from "@/types";
 
 const DELAY_IN_MILLISECONDS = 100;
 
@@ -87,13 +87,35 @@ export const TITLE_CONFIG = {
   ] as TitleState[],
 };
 
+export const CTA_TEXT_VARIANT_CLASSES: Record<CTATextVariant, string> = {
+  [CTATextVariant.ACTIVE]: "text-typo-active",
+  [CTATextVariant.SEC]: "text-typo-sec",
+  [CTATextVariant.SPECIAL]: "text-typo-special-case",
+};
+
 export const CTA_BUTTON_CONFIG = {
   speed: DELAY_IN_MILLISECONDS,
   states: [
-    { type: TitleStateType.BASIC, highlightString: "start now" },
+    {
+      type: TitleStateType.BASIC,
+      text: "start now",
+      variant: CTATextVariant.SEC,
+    },
     { type: TitleStateType.GLITCHED, text: "xżeqťn" },
-    { type: TitleStateType.BASIC, additionalString: "erxq" },
-    { type: TitleStateType.BASIC, additionalString: "erxqub" },
-    { type: TitleStateType.BASIC, highlightString: "launch app" },
-  ] as TitleState[],
+    {
+      type: TitleStateType.BASIC,
+      text: "erxq",
+      variant: CTATextVariant.ACTIVE,
+    },
+    {
+      type: TitleStateType.BASIC,
+      text: "erxqub",
+      variant: CTATextVariant.ACTIVE,
+    },
+    {
+      type: TitleStateType.BASIC,
+      text: "launch app",
+      variant: CTATextVariant.SPECIAL,
+    },
+  ] as CTAButtonState[],
 };

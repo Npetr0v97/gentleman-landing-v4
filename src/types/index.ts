@@ -78,3 +78,20 @@ export type TitleState =
       text: string
       variant?: GlitchVariant
     }
+
+export enum CTATextVariant {
+  ACTIVE,
+  SEC,
+  SPECIAL,
+}
+
+export type CTAButtonState =
+  | {
+      type: TitleStateType.BASIC
+      text: string
+      variant?: CTATextVariant
+    }
+  | {
+      type: TitleStateType.GLITCHED
+      text: string
+    }

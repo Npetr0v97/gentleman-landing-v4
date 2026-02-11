@@ -143,4 +143,4 @@ export const TURNKEY_WALLETS = [
 ] as const;
 
 export { EASTER_EGGS, CHATS } from "./telegram-demo";
-export { TITLE_CONFIG, CTA_BUTTON_CONFIG } from "./hero";
+export { TITLE_CONFIG, CTA_BUTTON_CONFIG, CTA_TEXT_VARIANT_CLASSES } from "./hero";

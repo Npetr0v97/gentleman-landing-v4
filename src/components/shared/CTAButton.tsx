@@ -4,8 +4,8 @@ import { useEffect, useRef, useState } from "react";
 
 import CornerDecoration from "./CornerDecoration";
 import { CornerDecorationColorVariant, CornerDecorationSize } from "@/types";
-import { CTA_BUTTON_CONFIG } from "@/constants";
-import { TitleStateType, GlitchVariant } from "@/types";
+import { CTA_BUTTON_CONFIG, CTA_TEXT_VARIANT_CLASSES } from "@/constants";
+import { TitleStateType, CTATextVariant } from "@/types";
 
 const lastIndex = CTA_BUTTON_CONFIG.states.length - 1;
 
@@ -29,7 +29,7 @@ export default function CTAButton() {
 
     const timer = setTimeout(() => {
       setCurrentIndex((prev) =>
-        direction.current === "forward" ? prev + 1 : prev - 1
+        direction.current === "forward" ? prev + 1 : prev - 1,
       );
     }, CTA_BUTTON_CONFIG.speed);
 
@@ -67,36 +67,27 @@ export default function CTAButton() {
       />
       <span className="flex h-[50px] items-center justify-center rounded-[10px] text-xl font-bold uppercase tracking-tight select-none">
         {state.type === TitleStateType.BASIC ? (
-          <>
-            {state.highlightString && (
-              <span className="text-typo-active">{state.highlightString}</span>
-            )}
-            {state.additionalString && (
-              <span className="text-typo-sec"> {state.additionalString}</span>
-            )}
-          </>
+          <span
+            className={
+              CTA_TEXT_VARIANT_CLASSES[state.variant ?? CTATextVariant.ACTIVE]
+            }
+          >
+            {state.text}
+          </span>
         ) : (
           <span className="relative inline-block">
-            {(state.variant === undefined ||
-              state.variant === GlitchVariant.DEFAULT ||
-              state.variant === GlitchVariant.RED_ONLY) && (
-              <span
-                aria-hidden="true"
-                className="absolute -inset-0.75 z-2 text-logo-left-wing-red"
-              >
-                {state.text}
-              </span>
-            )}
-            {(state.variant === undefined ||
-              state.variant === GlitchVariant.DEFAULT ||
-              state.variant === GlitchVariant.BLUE_ONLY) && (
-              <span
-                aria-hidden="true"
-                className="absolute inset-0.75 z-1 text-logo-right-wing-blue"
-              >
-                {state.text}
-              </span>
-            )}
+            <span
+              aria-hidden="true"
+              className="absolute -inset-0.5 z-2 text-logo-left-wing-red"
+            >
+              {state.text}
+            </span>
+            <span
+              aria-hidden="true"
+              className="absolute inset-0.5 z-1 text-logo-right-wing-blue"
+            >
+              {state.text}
+            </span>
             <span className="relative z-10 text-typo-active">{state.text}</span>
           </span>
         )}
