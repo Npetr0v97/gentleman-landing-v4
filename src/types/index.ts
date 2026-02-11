@@ -55,3 +55,26 @@ export interface Chat {
   activityText: string
   messages: ChatMessage[]
 }
+
+export enum TitleStateType {
+  BASIC,
+  GLITCHED,
+}
+
+export enum GlitchVariant {
+  DEFAULT,
+  RED_ONLY,
+  BLUE_ONLY,
+}
+
+export type TitleState =
+  | {
+      type: TitleStateType.BASIC
+      highlightString?: string
+      additionalString?: string
+    }
+  | {
+      type: TitleStateType.GLITCHED
+      text: string
+      variant?: GlitchVariant
+    }

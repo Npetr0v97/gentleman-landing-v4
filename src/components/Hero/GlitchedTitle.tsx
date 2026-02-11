@@ -4,47 +4,54 @@ import { useEffect, useState } from "react";
 
 import BasicText from "./BasicText";
 import GlitchedText from "./GlitchedText";
-
-type TitleState =
-  | { type: "basic"; highlightString: string; additionalString?: string }
-  | { type: "glitched"; text: string };
+import { TitleStateType } from "@/types";
+import type { TitleState } from "@/types";
 
 const TITLE_CONFIG = {
-  speed: 200,
+  speed: 100,
   states: [
-    { type: "basic", highlightString: "t" },
-    { type: "basic", highlightString: "th" },
-    { type: "basic", highlightString: "the" },
-    { type: "glitched", text: "the " },
-    { type: "basic", highlightString: "the u" },
-    { type: "basic", highlightString: "the un" },
-    { type: "glitched", text: "the unf" },
-    { type: "basic", highlightString: "the unfa" },
-    { type: "basic", highlightString: "the unfai" },
-    { type: "basic", highlightString: "the unfair" },
-    { type: "glitched", text: "the unfair" },
-    { type: "basic", highlightString: "the unfair", additionalString: "a" },
-    { type: "basic", highlightString: "the unfair", additionalString: "ad" },
-    { type: "glitched", text: "the unfair adv" },
-    { type: "basic", highlightString: "the unfair", additionalString: "adva" },
-    { type: "basic", highlightString: "the unfair", additionalString: "advan" },
+    { type: TitleStateType.BASIC, additionalString: "x" },
+    { type: TitleStateType.BASIC, additionalString: "xv" },
+    { type: TitleStateType.BASIC, additionalString: "~v2" },
+    { type: TitleStateType.BASIC, additionalString: "sk2-" },
+    { type: TitleStateType.BASIC, additionalString: "ǎrp-w" },
+    { type: TitleStateType.BASIC, additionalString: "uyć<wq" },
+    { type: TitleStateType.BASIC, highlightString: "t", additionalString: "ixětqr" },
+    { type: TitleStateType.BASIC, highlightString: "th", additionalString: "aobqr7" },
+    { type: TitleStateType.BASIC, highlightString: "the", additionalString: "tra8w7o" },
+    { type: TitleStateType.BASIC, highlightString: "the ", additionalString: "xzqy4os" },
+    { type: TitleStateType.BASIC, highlightString: "the u", additionalString: "naog2s9" },
+    { type: TitleStateType.BASIC, highlightString: "the un", additionalString: "3aoq69x" },
+    { type: TitleStateType.BASIC, highlightString: "the unfa", additionalString: "nazytx8" },
     {
-      type: "basic",
-      highlightString: "the unfair",
-      additionalString: "advant",
+      type: TitleStateType.BASIC,
+      highlightString: "the unfai",
+      additionalString: "sqlopt2",
     },
-    { type: "glitched", text: "the unfair advanta" },
+    { type: TitleStateType.BASIC, highlightString: "the unfair. |" },
+    { type: TitleStateType.BASIC, highlightString: "the unfair." },
+    { type: TitleStateType.BASIC, highlightString: "the unfair. |" },
+    { type: TitleStateType.BASIC, highlightString: "the unfair" },
+    { type: TitleStateType.GLITCHED, text: "the unfair adv xžer" },
     {
-      type: "basic",
-      highlightString: "the unfair",
-      additionalString: "advantag",
+      type: TitleStateType.BASIC,
+      highlightString: "the unfair adva ",
+      additionalString: "Prhyrtq10",
     },
     {
-      type: "basic",
-      highlightString: "the unfair",
-      additionalString: "advantage",
+      type: TitleStateType.BASIC,
+      highlightString: "the unfair advant",
+      additionalString: "10110",
     },
-    { type: "glitched", text: "the unfair advantage" },
+    {
+      type: TitleStateType.BASIC,
+      highlightString: "the unfair advanta",
+      additionalString: "qky",
+    },
+    { type: TitleStateType.BASIC, highlightString: "the unfair advantage" },
+    { type: TitleStateType.GLITCHED, text: "the unfair advantage" },
+    { type: TitleStateType.GLITCHED, text: "the unfair advantage" },
+    { type: TitleStateType.BASIC, highlightString: "the unfair advantage" },
   ] as TitleState[],
 };
 
@@ -65,13 +72,13 @@ export default function GlitchedTitle() {
   return (
     <div className="relative select-none">
       <h1 className="font-fyodor text-[40px] md:text-[48px] lg:text-[64px] leading-[1.45] tracking-tight text-nowrap">
-        {state.type === "basic" ? (
+        {state.type === TitleStateType.BASIC ? (
           <BasicText
             highlightString={state.highlightString}
             additionalString={state.additionalString}
           />
         ) : (
-          <GlitchedText text={state.text} />
+          <GlitchedText text={state.text} variant={state.variant} />
         )}
       </h1>
     </div>
