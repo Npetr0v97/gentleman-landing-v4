@@ -1,7 +1,7 @@
 import type { TitleState } from "@/types";
 import { TitleStateType, GlitchVariant } from "@/types";
 
-const DELAY_IN_MILLISECONDS = 110;
+const DELAY_IN_MILLISECONDS = 100;
 
 export const TITLE_CONFIG = {
   speed: DELAY_IN_MILLISECONDS,
@@ -84,5 +84,16 @@ export const TITLE_CONFIG = {
       variant: GlitchVariant.BLUE_ONLY,
     },
     { type: TitleStateType.BASIC, highlightString: "the unfair advantage" },
+  ] as TitleState[],
+};
+
+export const CTA_BUTTON_CONFIG = {
+  speed: DELAY_IN_MILLISECONDS,
+  states: [
+    { type: TitleStateType.BASIC, highlightString: "start now" },
+    { type: TitleStateType.GLITCHED, text: "xżeqťn" },
+    { type: TitleStateType.BASIC, additionalString: "erxq" },
+    { type: TitleStateType.BASIC, additionalString: "erxqub" },
+    { type: TitleStateType.BASIC, highlightString: "launch app" },
   ] as TitleState[],
 };
