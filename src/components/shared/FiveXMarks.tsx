@@ -1,23 +1,30 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import Image from "next/image";
+
+import { FIVE_MARKS_FRAMES, FIVE_MARKS_DELAY_IN_MILLISECONDS } from "@/constants";
+
 export default function FiveXMarks() {
+  const [frameIndex, setFrameIndex] = useState(0);
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setFrameIndex((prev) => (prev + 1) % FIVE_MARKS_FRAMES.length);
+    }, FIVE_MARKS_DELAY_IN_MILLISECONDS);
+
+    return () => clearInterval(timer);
+  }, []);
+
   return (
-    <div className="gap-0 hidden lg:flex">
-      {[...Array(5)].map((_, i) => (
-        <svg
-          key={i}
-          width="28"
-          height="28"
-          viewBox="0 0 28 28"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <path
-            d="M7 7L21 21M21 7L7 21"
-            stroke="currentColor"
-            strokeWidth="3"
-            strokeLinecap="round"
-          />
-        </svg>
-      ))}
+    <div className="hidden lg:flex">
+      <Image
+        src={FIVE_MARKS_FRAMES[frameIndex]}
+        alt=""
+        width={140}
+        height={28}
+        className="shrink-0"
+      />
     </div>
   );
 }
