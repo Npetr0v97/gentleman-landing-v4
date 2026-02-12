@@ -25,7 +25,7 @@ export default function MainComponents() {
               <BrandRows />
             </div>
             <TradersDemandSection />
-            <div className="flex h-20 w-full items-end justify-between px-[40px] lg:px-[100px]">
+            <div className="flex h-20 w-full items-end justify-between px-[40px] lg:px-[115px]">
               <AnimatedExeDecor />
             </div>
             <OrderTypesSection />

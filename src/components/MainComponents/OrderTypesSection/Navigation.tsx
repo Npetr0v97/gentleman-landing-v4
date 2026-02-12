@@ -24,7 +24,9 @@ function TabButton({ label, isSelected, onClick }: TabButtonProps) {
       type="button"
       onClick={onClick}
       className={`group relative cursor-pointer px-5 py-3 text-sm font-medium tracking-tight transition-colors ${
-        isSelected ? "text-typo-active" : "text-typo-sec hover:text-typo-active"
+        isSelected
+          ? "text-typo-active bg-section-fill-2"
+          : "text-typo-sec hover:text-typo-active"
       }`}
     >
       {isSelected ? (

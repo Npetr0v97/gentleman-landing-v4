@@ -1,10 +1,9 @@
 import type { TitleState, CTAButtonState } from "@/types";
 import { TitleStateType, GlitchVariant, CTATextVariant } from "@/types";
-
-const DELAY_IN_MILLISECONDS = 100;
+import { TITLE_AND_CTA_DELAY_IN_MILLISECONDS } from "./animation-delays";
 
 export const TITLE_CONFIG = {
-  speed: DELAY_IN_MILLISECONDS,
+  speed: TITLE_AND_CTA_DELAY_IN_MILLISECONDS,
   states: [
     { type: TitleStateType.BASIC, additionalString: "x" },
     { type: TitleStateType.BASIC, additionalString: "xv" },
@@ -94,7 +93,7 @@ export const CTA_TEXT_VARIANT_CLASSES: Record<CTATextVariant, string> = {
 };
 
 export const CTA_BUTTON_CONFIG = {
-  speed: DELAY_IN_MILLISECONDS,
+  speed: TITLE_AND_CTA_DELAY_IN_MILLISECONDS,
   states: [
     {
       type: TitleStateType.BASIC,

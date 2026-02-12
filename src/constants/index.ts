@@ -144,3 +144,12 @@ export const TURNKEY_WALLETS = [
 
 export { EASTER_EGGS, CHATS } from "./telegram-demo";
 export { TITLE_CONFIG, CTA_BUTTON_CONFIG, CTA_TEXT_VARIANT_CLASSES } from "./hero";
+export { ANIMATED_DECOR_DELAY_IN_MILLISECONDS, TITLE_AND_CTA_DELAY_IN_MILLISECONDS } from "./animation-delays";
+
+export const ANIMATED_DECOR_FRAMES = [
+  "/animated-decor/ad-1.svg",
+  "/animated-decor/ad-2.svg",
+  "/animated-decor/ad-3.svg",
+  "/animated-decor/ad-4.svg",
+  "/animated-decor/ad-5.svg",
+];
