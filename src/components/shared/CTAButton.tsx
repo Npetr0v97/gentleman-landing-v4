@@ -78,13 +78,13 @@ export default function CTAButton() {
           <span className="relative inline-block">
             <span
               aria-hidden="true"
-              className="absolute -inset-0.5 z-2 text-logo-left-wing-red"
+              className="absolute inset-0 -translate-x-0.5 z-2 text-logo-left-wing-red"
             >
               {state.text}
             </span>
             <span
               aria-hidden="true"
-              className="absolute inset-0.5 z-1 text-logo-right-wing-blue"
+              className="absolute inset-0 translate-x-0.5 z-1 text-logo-right-wing-blue"
             >
               {state.text}
             </span>
