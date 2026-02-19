@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 
 import { FADE_IN_INTERSECTION_THRESHOLD } from "@/constants/animations";
 
-export default function useIntersection() {
+export default function useIntersection(threshold = FADE_IN_INTERSECTION_THRESHOLD) {
   const ref = useRef<HTMLDivElement>(null);
   const [isInView, setIsInView] = useState(false);
 
@@ -19,7 +19,7 @@ export default function useIntersection() {
           observer.unobserve(element);
         }
       },
-      { threshold: FADE_IN_INTERSECTION_THRESHOLD },
+      { threshold },
     );
 
     observer.observe(element);

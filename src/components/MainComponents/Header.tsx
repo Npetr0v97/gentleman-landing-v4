@@ -7,7 +7,7 @@ import Divider from './Divider'
 export default function Header() {
   return (
     <header className="sticky top-0 z-50 flex flex-col items-center justify-center gap-1 bg-black pt-2.5 pb-2.5">
-      <FadeIn>
+      <FadeIn threshold={1}>
         <h2 className="font-fyodor text-[32px] leading-normal tracking-tight text-typo-active text-center lg:text-5xl">
           Precision, Layer by Layer
         </h2>
