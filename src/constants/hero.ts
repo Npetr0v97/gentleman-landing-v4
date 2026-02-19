@@ -1,6 +1,6 @@
 import type { TitleState, CTAButtonState } from "@/types";
 import { TitleStateType, GlitchVariant, CTATextVariant } from "@/types";
-import { TITLE_AND_CTA_DELAY_IN_MILLISECONDS } from "./animation-delays";
+import { TITLE_AND_CTA_DELAY_IN_MILLISECONDS } from "./animations";
 
 export const TITLE_CONFIG = {
   speed: TITLE_AND_CTA_DELAY_IN_MILLISECONDS,
