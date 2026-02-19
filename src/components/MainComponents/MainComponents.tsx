@@ -17,7 +17,7 @@ export default function MainComponents() {
       <div>
         <Header />
         <Background>
-          <div className="flex mt-[220px] flex-col gap-8 py-8">
+          <div className="flex pt-[220px] flex-col gap-8 py-8">
             <FirstRow />
             <SecondRow />
             <div className="flex flex-col gap-3 pt-[60px] pb-[120px]">
