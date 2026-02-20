@@ -360,3 +360,26 @@ body {
     transform: none;
   }
 }
+
+@keyframes scale-in-up {
+  from {
+    opacity: 0;
+    transform: scale(0.5) translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-scale-in-up {
+  animation: scale-in-up 1s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-scale-in-up {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
