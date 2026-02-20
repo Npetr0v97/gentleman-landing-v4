@@ -81,19 +81,19 @@ export const CARD_BACKGROUNDS = {
   TELEGRAM_BOT: "/cards/mock-card-image.png",
 } as const;
 
-const MOCK_BRAND_ICON = "/brands/mock-brand-image.svg";
+const MOCK_ICON = "/brands/mock-brand-image.svg";
 
 export const BRAND_ITEMS = [
-  { label: "Solana", icon: MOCK_BRAND_ICON },
-  { label: "Ethereum", icon: MOCK_BRAND_ICON },
-  { label: "Base", icon: MOCK_BRAND_ICON },
-  { label: "BNB", icon: MOCK_BRAND_ICON },
-  { label: "Moonshot", icon: MOCK_BRAND_ICON },
-  { label: "Mayhem", icon: MOCK_BRAND_ICON },
-  { label: "Bonk", icon: MOCK_BRAND_ICON },
-  { label: "Believe", icon: MOCK_BRAND_ICON },
-  { label: "Soar", icon: MOCK_BRAND_ICON },
-] as const;
+  { label: "Solana", icon: MOCK_ICON, hoverIcon: MOCK_ICON },
+  { label: "Ethereum", icon: MOCK_ICON, hoverIcon: MOCK_ICON },
+  { label: "Base", icon: MOCK_ICON, hoverIcon: MOCK_ICON },
+  { label: "BNB", icon: MOCK_ICON, hoverIcon: MOCK_ICON },
+  { label: "Moonshot", icon: "/brands/default-state/moonshot.svg", hoverIcon: "/brands/hovered/moonshot.svg" },
+  { label: "Mayhem", icon: MOCK_ICON, hoverIcon: MOCK_ICON },
+  { label: "Bonk", icon: MOCK_ICON, hoverIcon: MOCK_ICON },
+  { label: "Believe", icon: MOCK_ICON, hoverIcon: MOCK_ICON },
+  { label: "Soar", icon: MOCK_ICON, hoverIcon: MOCK_ICON },
+];
 
 export const TAB_COMPONENTS: Record<Tab, React.ComponentType> = {
   "PRO Order Types": ProOrderTypes,

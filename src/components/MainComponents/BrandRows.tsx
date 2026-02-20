@@ -1,13 +1,31 @@
-import { BRAND_ITEMS } from '@/constants'
+"use client";
 
-import BrandButton from './BrandButton'
+import BrandButton from "./BrandButton";
+import type { BrandItem } from "./BrandButton";
 
-export default function BrandRows() {
+interface BrandRowsProps {
+  items: BrandItem[];
+  movesForward?: boolean;
+}
+
+export default function BrandRows({
+  items,
+  movesForward = true,
+}: BrandRowsProps) {
+  const direction = movesForward
+    ? "animate-marquee"
+    : "animate-marquee-reverse";
+
   return (
-    <div className="flex flex-wrap items-center justify-center gap-4 px-5 lg:px-16">
-      {BRAND_ITEMS.map((item) => (
-        <BrandButton key={item.label} label={item.label} icon={item.icon} />
-      ))}
+    <div className="overflow-hidden">
+      <div className={`flex w-max gap-4 ${direction}`}>
+        {items.map((item) => (
+          <BrandButton key={item.label} {...item} />
+        ))}
+        {items.map((item) => (
+          <BrandButton key={`dup-${item.label}`} {...item} />
+        ))}
+      </div>
     </div>
-  )
+  );
 }

@@ -1,3 +1,6 @@
+import { FadeIn } from "@/components/shared";
+import { BRAND_ITEMS } from "@/constants";
+
 import AnimatedExeDecor from "./AnimatedExeDecor";
 import Background from "./Background";
 import BrandRows from "./BrandRows";
@@ -20,9 +23,13 @@ export default function MainComponents() {
           <div className="flex pt-[220px] flex-col gap-8 py-8">
             <FirstRow />
             <SecondRow />
-            <div className="flex flex-col gap-3 pt-[60px] pb-[120px]">
-              <BrandRows />
-              <BrandRows />
+            <div className="flex flex-col gap-3 px-[80px] pt-[60px] pb-[120px]">
+              <FadeIn>
+                <BrandRows items={BRAND_ITEMS} movesForward={true} />
+              </FadeIn>
+              <FadeIn>
+                <BrandRows items={BRAND_ITEMS} movesForward={false} />
+              </FadeIn>
             </div>
             <TradersDemandSection />
             <div className="flex h-20 w-full items-end justify-between px-[40px] lg:px-[115px]">
