@@ -343,7 +343,16 @@ body {
     transform: translateX(0);
   }
   to {
-    transform: translateX(-50%);
+    transform: translateX(calc(-1 * var(--copy-width)));
+  }
+}
+
+@keyframes marquee-reverse {
+  from {
+    transform: translateX(calc(-1 * var(--copy-width)));
+  }
+  to {
+    transform: translateX(0);
   }
 }
 
@@ -352,7 +361,7 @@ body {
 }
 
 .animate-marquee-reverse {
-  animation: marquee 20s linear infinite reverse;
+  animation: marquee-reverse 20s linear infinite;
 }
 
 @keyframes divider-scroll {

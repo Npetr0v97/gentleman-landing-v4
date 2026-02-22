@@ -39,7 +39,7 @@ export default function BrandButton({
         />
       </div>
       <span
-        className={`text-sm font-bold uppercase tracking-tight text-section-fill-1 transition-colors ${textClassName ?? "group-hover:text-typo-active"}`}
+        className={`text-sm text-nowrap font-bold uppercase tracking-tight text-section-fill-1 transition-colors ${textClassName ?? "group-hover:text-typo-active"}`}
       >
         {label}
       </span>
