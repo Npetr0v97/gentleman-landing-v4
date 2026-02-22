@@ -1,3 +1,6 @@
+"use client";
+
+import { useIntersection } from "@/hooks";
 import CornerDecoration from "../../shared/CornerDecoration";
 import { CornerDecorationColorVariant, CornerDecorationSize } from "@/types";
 
@@ -6,8 +9,10 @@ interface QnAAnswersProps {
 }
 
 export default function QnAAnswers({ question }: QnAAnswersProps) {
+  const { ref, isInView } = useIntersection();
+
   return (
-    <div className="relative flex min-h-[300px] items-center justify-center backdrop-blur-sm">
+    <div ref={ref} className={`relative flex min-h-[300px] items-center justify-center backdrop-blur-sm ${isInView ? "animate-fade-in-up" : "opacity-0"}`}>
       <CornerDecoration
         colorVariant={CornerDecorationColorVariant.SPECIAL}
         size={CornerDecorationSize.LG}

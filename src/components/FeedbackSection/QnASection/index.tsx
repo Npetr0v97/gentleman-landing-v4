@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 
+import FadeIn from "../../shared/FadeIn";
 import FiveXMarks from "../../shared/FiveXMarks";
 import QnANav from "./QnANav";
 import QnAAnswers from "./QnAAnswers";
@@ -20,9 +21,11 @@ export default function QnASection() {
   return (
     <div>
       <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between py-5 px-5 md:px-10 lg:px-[60px]">
-        <h2 className="font-fyodor text-[32px] md:text-[64px] leading-normal tracking-[-0.32px] text-white">
-          Questions Answered
-        </h2>
+        <FadeIn delay={0}>
+          <h2 className="font-fyodor text-[32px] md:text-[64px] leading-normal tracking-[-0.32px] text-white">
+            Questions Answered
+          </h2>
+        </FadeIn>
         <div className="flex items-center gap-0">
           <FiveXMarks />
         </div>

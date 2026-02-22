@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 
+import FadeIn from "../../shared/FadeIn";
 import DashedTrack from "./DashedTrack";
 
 interface QnANavProps {
@@ -46,20 +47,21 @@ export default function QnANav({
       {/* Questions */}
       <div className="flex flex-col gap-3 md:gap-5 lg:gap-10 py-5 lg:py-10 w-full lg:w-[390px]">
         {questions.map((question, i) => (
-          <button
-            key={i}
-            ref={(el) => {
-              buttonRefs.current[i] = el;
-            }}
-            onClick={() => onSelect(i)}
-            className={`text-left text-[14px] md:text-[16px] lg:text-[24px] font-bold leading-normal tracking-[-0.12px] cursor-pointer transition-colors duration-200 ${
-              i === selectedIndex
-                ? "text-typo-special-case"
-                : "text-typo-kicker"
-            }`}
-          >
-            {question}
-          </button>
+          <FadeIn key={i} delay={0}>
+            <button
+              ref={(el) => {
+                buttonRefs.current[i] = el;
+              }}
+              onClick={() => onSelect(i)}
+              className={`text-left text-[14px] md:text-[16px] lg:text-[24px] font-bold leading-normal tracking-[-0.12px] cursor-pointer transition-colors duration-200 ${
+                i === selectedIndex
+                  ? "text-typo-special-case"
+                  : "text-typo-kicker"
+              }`}
+            >
+              {question}
+            </button>
+          </FadeIn>
         ))}
       </div>
     </div>
