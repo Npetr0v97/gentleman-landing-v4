@@ -4,6 +4,11 @@ import { useEffect, useRef, useState } from "react";
 import BrandButton from "./BrandButton";
 import type { BrandItem } from "./BrandButton";
 
+// Seamless marquee: renders enough copies to fill the viewport, then CSS-translates
+// the strip left by exactly one copy's pixel width (--copy-width) and snaps back.
+// Because the offset matches the copy width precisely, the snap is invisible.
+// ResizeObserver recalculates copy count on resize; duration scales with width so
+// all rows move at the same visual speed regardless of how many items they contain.
 const ITEM_STRIDE = 203; // 187px button + 16px gap
 const PIXELS_PER_SECOND = 60;
 
