@@ -9,7 +9,7 @@ export default function Header() {
     <div className="sticky top-0 z-50">
       <header className="flex flex-col items-center justify-center gap-1 overflow-hidden bg-black pt-2.5 pb-2.5">
         <FadeIn threshold={1}>
-          <h2 className="font-fyodor text-[32px] leading-normal tracking-tight text-typo-active text-center lg:text-5xl">
+          <h2 className="font-sans font-bold text-[32px] leading-normal tracking-tight text-typo-active text-center lg:text-5xl">
             Precision, Layer by Layer
           </h2>
         </FadeIn>

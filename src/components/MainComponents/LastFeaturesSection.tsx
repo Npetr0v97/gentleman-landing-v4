@@ -10,7 +10,7 @@ export default function LastFeaturesSection() {
         {/* API Card */}
         <FadeIn delay={0}>
           <div className="flex h-[215px] lg:h-[160px] w-full gap-3 md:gap-5 flex-col items-center justify-center overflow-hidden rounded-[10px] border-2 border-section-fill-1 bg-black px-3 md:px-5 py-10 lg:min-w-[250px] lg:flex-1">
-            <h3 className="text-center font-fyodor text-[24px] md:text-[32px] leading-normal tracking-[-0.16px] text-white">
+            <h3 className="text-center font-sans text-[24px] md:text-[32px] leading-normal tracking-[-0.16px] text-white">
               Complete Programmatic Access
             </h3>
             <p className="text-center text-[14px] md:text-[16px] font-bold leading-normal tracking-[-0.08px] text-typo-sec">
@@ -24,7 +24,7 @@ export default function LastFeaturesSection() {
         {/* Support Card */}
         <FadeIn delay={600}>
           <div className="flex h-[215px] lg:h-[160px] w-full flex-col items-center gap-3 md:gap-5 overflow-hidden rounded-[10px] border-2 border-section-fill-1 bg-black px-3 md:px-5 py-10 text-center lg:min-w-[250px] lg:flex-1">
-            <h3 className="font-fyodor text-[24px] md:text-[32px] leading-normal tracking-[-0.16px] text-white">
+            <h3 className="font-sans text-[24px] md:text-[32px] leading-normal tracking-[-0.16px] text-white">
               24/7 Support
             </h3>
             <p className="text-center text-[14px] md:text-[16px] font-bold leading-normal tracking-[-0.08px] text-typo-sec">
@@ -38,7 +38,7 @@ export default function LastFeaturesSection() {
       {/* They Trade, You Earn Section */}
       <div className="flex flex-col-reverse gap-3 px-5 pt-[10px] lg:flex-row lg:items-end lg:justify-between lg:px-[60px]">
         <SlideInLeft>
-          <h2 className="font-fyodor text-[32px] md:text-[64px] leading-normal tracking-[-0.32px] text-white">
+          <h2 className="font-sans text-[32px] md:text-[64px] leading-normal tracking-[-0.32px] text-white">
             They Trade, You Earn.
           </h2>
         </SlideInLeft>

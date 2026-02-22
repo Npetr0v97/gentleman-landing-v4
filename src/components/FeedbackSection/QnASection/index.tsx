@@ -22,7 +22,7 @@ export default function QnASection() {
     <div>
       <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between py-5 px-5 md:px-10 lg:px-[60px]">
         <FadeIn delay={0}>
-          <h2 className="font-fyodor text-[32px] md:text-[64px] leading-normal tracking-[-0.32px] text-white">
+          <h2 className="font-sans text-[32px] md:text-[64px] leading-normal tracking-[-0.32px] text-white">
             Questions Answered
           </h2>
         </FadeIn>

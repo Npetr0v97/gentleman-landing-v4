@@ -25,12 +25,6 @@ const ibmPlexSans = IBM_Plex_Sans({
   weight: ["400", "500", "600", "700"],
 });
 
-const fyodor = localFont({
-  src: "../fonts/Fyodor-Bold.ttf",
-  variable: "--font-fyodor",
-  weight: "700",
-});
-
 const imuch = localFont({
   src: [
     { path: "../fonts/iMuch Regular.otf", weight: "400" },
@@ -53,7 +47,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${jost.variable} ${fyodor.variable} ${imuch.variable} ${ibmPlexSans.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${jost.variable} ${imuch.variable} ${ibmPlexSans.variable} antialiased`}
       >
         {children}
       </body>

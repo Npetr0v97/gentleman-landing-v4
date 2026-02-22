@@ -30,7 +30,7 @@ export default function Card({
 
       {/* Title */}
       <div className="relative z-10 px-5">
-        <h3 className="font-fyodor text-[24px] md:text-[32px] leading-normal tracking-tight text-white">
+        <h3 className="font-sans text-[24px] md:text-[32px] leading-normal tracking-tight text-white">
           {title}
         </h3>
       </div>

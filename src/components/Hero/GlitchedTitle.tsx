@@ -21,7 +21,7 @@ export default function GlitchedTitle() {
 
   return (
     <div className="relative select-none">
-      <h1 className="font-fyodor text-[40px] md:text-[48px] lg:text-[64px] leading-[1.45] tracking-tight text-nowrap">
+      <h1 className="font-sans font-bold text-[40px] md:text-[48px] lg:text-[64px] leading-[1.45] tracking-tight text-nowrap">
         {state.type === TitleStateType.BASIC ? (
           <>
             {state.highlightString && (
