@@ -1,27 +1,20 @@
 import { FadeIn } from "@/components/shared";
-import { CardHeight, CardWidth } from "@/types";
 
 import Card from "./Card";
 
 export default function ThirdRow() {
   return (
     <div className="flex flex-col gap-4 px-5 lg:flex-row lg:px-16">
-      <FadeIn delay={600}>
+      <FadeIn delay={600} className="w-full lg:min-w-[250px] lg:w-auto lg:flex-1">
         <Card
-          height={CardHeight.SHORT}
-          width={CardWidth.NARROW}
           title="Trade without getting hunted."
-          subtitle="Frontrunning-Proof Execution."
-          description="Every order routes through MEV-resistant paths that block frontrunning and sandwich attacks."
+          description={<>MEV-resistant routing. <br />No frontrunning. No sandwich attacks.</>}
         />
       </FadeIn>
-      <FadeIn delay={200}>
+      <FadeIn delay={200} className="w-full lg:w-[780px] lg:flex-none">
         <Card
-          height={CardHeight.SHORT}
-          width={CardWidth.WIDE}
           title="Your strategy. Your rules."
-          subtitle="Build Workflows That Think Like You."
-          description="Chain actions, set conditions, and create fully custom trading logic. If/then triggers, multi-step sequences, and conditional exits. What others do manually, you run on autopilot."
+          description={<>If/then triggers. Multi-step sequences. <br />Conditional exits. What others do manually, you run on autopilot.</>}
         />
       </FadeIn>
     </div>

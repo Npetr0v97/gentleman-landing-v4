@@ -10,15 +10,7 @@ export enum CornerDecorationSize {
   LG = 'LG',
 }
 
-export enum CardHeight {
-  TALL = 'TALL',
-  SHORT = 'SHORT',
-}
 
-export enum CardWidth {
-  NARROW = 'NARROW',
-  WIDE = 'WIDE',
-}
 
 export interface CornerDecorationProps {
   colorVariant?: CornerDecorationColorVariant
@@ -28,11 +20,9 @@ export interface CornerDecorationProps {
 }
 
 export interface CardProps {
-  title?: string
-  subtitle?: string
-  description?: string
-  height?: CardHeight
-  width?: CardWidth
+  title?: React.ReactNode
+  description?: React.ReactNode
+
   backgroundImage?: string
 }
 

@@ -11,7 +11,7 @@ export default function Header() {
       {/* Centered Logo */}
       <Link href="/" className="flex items-center gap-1.5">
         <ExecuteLogo />
-        <span className="font-display text-2xl font-bold uppercase tracking-tight text-typo-active lg:text-4xl">
+        <span className="font-display text-2xl font-semibold uppercase tracking-tight text-typo-active lg:text-4xl">
           Execute
         </span>
       </Link>
@@ -20,13 +20,13 @@ export default function Header() {
       <nav className="flex items-center gap-3 lg:flex-1 lg:justify-end">
         <Link
           href="/login"
-          className="flex w-[68px] items-center justify-center rounded-[5px] py-3 text-sm font-medium text-typo-active transition-colors hover:bg-typo-active/10 lg:w-[83px] lg:text-base"
+          className="flex w-[68px] items-center justify-center rounded-[5px] py-3 text-sm font-semibold text-typo-active transition-colors hover:bg-typo-active/10 lg:w-[83px] lg:text-base"
         >
           Log In
         </Link>
         <Link
           href="/signup"
-          className="flex w-[85px] items-center justify-center rounded-[5px] bg-special-btn-dark py-3 text-sm font-medium text-typo-active transition-colors hover:bg-special-btn-mid lg:w-[102px] lg:text-base"
+          className="flex w-[85px] items-center justify-center rounded-[5px] bg-special-btn-dark py-3 text-sm font-semibold text-typo-active transition-colors hover:bg-special-btn-mid lg:w-[102px] lg:text-base"
         >
           Sign Up
         </Link>

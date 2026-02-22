@@ -11,8 +11,6 @@ import {
 } from "@/components/MainComponents/OrderTypesSection/tabs";
 import type { Tab } from "@/components/MainComponents/OrderTypesSection/Navigation";
 import type {
-  CardHeight,
-  CardWidth,
   Corner,
   CornerDecorationColorVariant,
   CornerDecorationSize,
@@ -62,15 +60,6 @@ export const CORNER_DECORATION_SIZE_CLASSES: Record<
   LG: "h-[18px] w-[18px]",
 };
 
-export const CARD_HEIGHT_CLASSES: Record<CardHeight, string> = {
-  TALL: "h-[360px]",
-  SHORT: "h-[280px]",
-};
-
-export const CARD_WIDTH_CLASSES: Record<CardWidth, string> = {
-  NARROW: "w-full lg:min-w-[250px] lg:w-auto lg:flex-1",
-  WIDE: "w-full lg:w-[780px] lg:flex-none",
-};
 
 export const CARD_BACKGROUNDS = {
   HFT_ENGINE: "/cards/mock-card-image.png",
