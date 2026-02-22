@@ -81,18 +81,35 @@ export const CARD_BACKGROUNDS = {
   TELEGRAM_BOT: "/cards/mock-card-image.png",
 } as const;
 
-const MOCK_ICON = "/brands/mock-brand-image.svg";
+const brandIcon = (name: string) => ({
+  icon: `/brands/default-state/${name}.svg`,
+  hoverIcon: `/brands/hovered/${name}.svg`,
+});
 
-export const BRAND_ITEMS = [
-  { label: "Solana", icon: MOCK_ICON, hoverIcon: MOCK_ICON },
-  { label: "Ethereum", icon: MOCK_ICON, hoverIcon: MOCK_ICON },
-  { label: "Base", icon: MOCK_ICON, hoverIcon: MOCK_ICON },
-  { label: "BNB", icon: MOCK_ICON, hoverIcon: MOCK_ICON },
-  { label: "Moonshot", icon: "/brands/default-state/moonshot.svg", hoverIcon: "/brands/hovered/moonshot.svg" },
-  { label: "Mayhem", icon: MOCK_ICON, hoverIcon: MOCK_ICON },
-  { label: "Bonk", icon: MOCK_ICON, hoverIcon: MOCK_ICON },
-  { label: "Believe", icon: MOCK_ICON, hoverIcon: MOCK_ICON },
-  { label: "Soar", icon: MOCK_ICON, hoverIcon: MOCK_ICON },
+export const CHAIN_ITEMS = [
+  { label: "Solana", ...brandIcon("solana") },
+  { label: "Ethereum", ...brandIcon("ethereum") },
+  { label: "Base", ...brandIcon("base") },
+  { label: "Binance", ...brandIcon("binance") },
+];
+
+export const DEX_ITEMS = [
+  { label: "Moonshot", ...brandIcon("moonshot") },
+  { label: "Daosfun", ...brandIcon("daosfun") },
+  { label: "Mayhem", ...brandIcon("mayhem") },
+  { label: "Bonk", ...brandIcon("bonk") },
+  { label: "Believe", ...brandIcon("believe") },
+  { label: "Soar", ...brandIcon("soar") },
+  { label: "Candle", ...brandIcon("candle") },
+  { label: "Moonit", ...brandIcon("moonit") },
+  { label: "Jupiter Studio", ...brandIcon("jupstudio") },
+  { label: "Bags", ...brandIcon("bags") },
+  { label: "Heaven", ...brandIcon("heaven") },
+  { label: "Boop", ...brandIcon("boop") },
+  { label: "Dynamic BC", ...brandIcon("dynamicbc") },
+  { label: "Launchlab", ...brandIcon("launchlab") },
+  { label: "Wavebreak", ...brandIcon("wavebreak") },
+  { label: "Sugar", ...brandIcon("sugar") },
 ];
 
 export const TAB_COMPONENTS: Record<Tab, React.ComponentType> = {
@@ -143,8 +160,17 @@ export const TURNKEY_WALLETS = [
 ] as const;
 
 export { EASTER_EGGS, CHATS } from "./telegram-demo";
-export { TITLE_CONFIG, CTA_BUTTON_CONFIG, CTA_TEXT_VARIANT_CLASSES } from "./hero";
-export { ANIMATED_DECOR_DELAY_IN_MILLISECONDS, FIVE_MARKS_DELAY_IN_MILLISECONDS, TITLE_AND_CTA_DELAY_IN_MILLISECONDS, FADE_IN_INTERSECTION_THRESHOLD } from "./animations";
+export {
+  TITLE_CONFIG,
+  CTA_BUTTON_CONFIG,
+  CTA_TEXT_VARIANT_CLASSES,
+} from "./hero";
+export {
+  ANIMATED_DECOR_DELAY_IN_MILLISECONDS,
+  FIVE_MARKS_DELAY_IN_MILLISECONDS,
+  TITLE_AND_CTA_DELAY_IN_MILLISECONDS,
+  FADE_IN_INTERSECTION_THRESHOLD,
+} from "./animations";
 
 export const ANIMATED_DECOR_FRAMES = [
   "/animated-decor/ad-1.svg",
