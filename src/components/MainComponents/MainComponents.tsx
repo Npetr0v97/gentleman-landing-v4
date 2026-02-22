@@ -42,7 +42,9 @@ export default function MainComponents() {
             </div>
           </div>
         </Background>
-        <TurnKeySection />
+        <FadeIn>
+          <TurnKeySection />
+        </FadeIn>
       </div>
       <LastFeaturesSection />
     </section>

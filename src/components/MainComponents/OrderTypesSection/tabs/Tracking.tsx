@@ -1,3 +1,4 @@
+import { FadeIn } from "@/components/shared";
 import TrackingDemoRow from "./TrackingDemoRow";
 import TrackingTwitterDemo from "./TrackingTwitterDemo";
 
@@ -14,15 +15,17 @@ export default function Tracking() {
         {/* Description */}
         <div className="flex flex-col items-start overflow-hidden">
           <div className="flex flex-col items-center gap-1.5 px-3 lg:px-[60px] py-3 md:py-10 text-center">
-            <h3 className="text-center md:text-left text-[24px] lg:text-[32px] font-bold capitalize leading-normal tracking-[-0.12px] lg:tracking-[-0.16px] text-typo-active">
-              See everything.<br className="md:hidden" /> Miss nothing.
-            </h3>
-            <p className="text-[14px] lg:text-[20px] tracking-[-0.07px] lg:tracking-[-0.1px] text-typo-sec">
-              Track any wallet with custom tags and real-time alerts. Monitor
-              social feeds for breaking alpha. Follow developer wallets to spot
-              rugs before they pull. All activity. One stream. Instant
-              notifications.
-            </p>
+            <FadeIn delay={0}>
+              <h3 className="text-center md:text-left text-[24px] lg:text-[32px] font-bold capitalize leading-normal tracking-[-0.12px] lg:tracking-[-0.16px] text-typo-active">
+                See everything.<br className="md:hidden" /> Miss nothing.
+              </h3>
+              <p className="text-[14px] lg:text-[20px] tracking-[-0.07px] lg:tracking-[-0.1px] text-typo-sec">
+                Track any wallet with custom tags and real-time alerts. Monitor
+                social feeds for breaking alpha. Follow developer wallets to spot
+                rugs before they pull. All activity. One stream. Instant
+                notifications.
+              </p>
+            </FadeIn>
           </div>
         </div>
       </div>
