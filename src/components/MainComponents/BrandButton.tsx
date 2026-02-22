@@ -18,7 +18,7 @@ export default function BrandButton({
   return (
     <button
       type="button"
-      className="group flex justify-center items-center relative bg-dark-blur/20 hover:bg-base-2/20 flex items-center gap-2 px-6 py-3 w-[187px] backdrop-blur-[24px] transition-colors"
+      className="group flex justify-center items-center relative bg-black flex items-center gap-2 px-6 py-3 w-[187px] transition-colors"
     >
       <CornerDecoration />
 
