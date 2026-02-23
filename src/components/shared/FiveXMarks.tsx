@@ -5,7 +5,7 @@ import Image from "next/image";
 
 import { FIVE_MARKS_FRAMES, FIVE_MARKS_DELAY_IN_MILLISECONDS } from "@/constants";
 
-export default function FiveXMarks() {
+export default function FiveXMarks({ className }: { className?: string }) {
   const [frameIndex, setFrameIndex] = useState(0);
 
   useEffect(() => {
@@ -17,7 +17,7 @@ export default function FiveXMarks() {
   }, []);
 
   return (
-    <div className="hidden lg:flex">
+    <div className={className ?? "flex"}>
       <Image
         src={FIVE_MARKS_FRAMES[frameIndex]}
         alt=""

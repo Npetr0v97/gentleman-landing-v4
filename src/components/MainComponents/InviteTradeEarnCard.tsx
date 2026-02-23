@@ -1,7 +1,7 @@
 export default function InviteTradeEarnCard() {
   return (
     <div className="flex h-[496px] md:h-[537px] flex-col justify-between gap-5 px-5 lg:px-[60px]">
-      <h2 className="text-[24px] md:text-[48px] font-bold leading-normal tracking-[-0.24px] text-white lg:w-[590px]">
+      <h2 className="text-[20px] md:text-[30px] font-semibold leading-normal tracking-[-0.24px] text-white lg:w-[590px]">
         Invite. Trade. Earn.
       </h2>
       <p className="text-[20px] leading-[1.45] tracking-[-0.1px] text-typo-sec">

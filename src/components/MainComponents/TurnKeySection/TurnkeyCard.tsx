@@ -10,7 +10,7 @@ export default function TurnkeyCard() {
   return (
     <div className="mx-5 rounded-lg border border-section-fill-1 bg-dark-blur-60 px-1.5 md:px-5 py-5 lg:mx-16">
       <div className="overflow-hidden rounded-[5px] backdrop-blur-[3px]">
-        <div className="flex flex-col gap-8 gradient-app-background p-5 lg:flex-row lg:items-stretch lg:gap-0 lg:px-10 lg:py-5">
+        <div className="flex flex-col gap-8 gradient-app-background p-5 lg:flex-row lg:items-stretch lg:gap-0 lg:px-10 py-12 lg:py-5">
           {/* Left Section - Visual */}
           <div className="flex flex-col lg:flex-1">
             {/* Visual - Blurred wallets with Turnkey overlay */}
@@ -47,12 +47,18 @@ export default function TurnkeyCard() {
 
           {/* Right Section - Text Content */}
           <div className="flex flex-col gap-3 md:gap-5 lg:flex-1 lg:items-end lg:gap-[120px] lg:py-5">
-            <FadeIn delay={200}>
+            <FadeIn delay={200} className="hidden lg:block">
               <FiveXMarks />
             </FadeIn>
             <div className="flex w-full flex-col">
+              <FadeIn
+                delay={200}
+                className="w-full justify-center flex lg:hidden mb-3"
+              >
+                <FiveXMarks />
+              </FadeIn>
               <FadeIn delay={400}>
-                <h4 className="text-[20px] font-bold leading-[1.45] tracking-[-0.14px] text-typo-active text-center md:text-[40px] md:tracking-[-0.2px] lg:text-left">
+                <h4 className="text-[20px] font-bold leading-[1.45] tracking-[-0.14px] text-typo-active text-center md:text-[32px] md:tracking-[-0.2px] lg:text-left">
                   Secured by{" "}
                   <span className="text-special-case-stroke">Turnkey</span>.
                   <br />
