@@ -45,7 +45,7 @@ export default function QnANav({
     <div ref={containerRef} className="flex gap-5 items-start ml-5">
       <DashedTrack top={trackPos.top} height={trackPos.height} />
       {/* Questions */}
-      <div className="flex flex-col gap-3 md:gap-5 lg:gap-10 py-5 lg:py-10 w-full lg:w-[390px]">
+      <div className="flex flex-col gap-3 md:gap-5 lg:gap-10 py-5 lg:py-10 w-full">
         {questions.map((question, i) => (
           <FadeIn key={i} delay={0}>
             <button
@@ -53,7 +53,7 @@ export default function QnANav({
                 buttonRefs.current[i] = el;
               }}
               onClick={() => onSelect(i)}
-              className={`text-left text-[14px] md:text-[16px] lg:text-[24px] font-bold leading-normal tracking-[-0.12px] cursor-pointer transition-colors duration-200 ${
+              className={`text-left text-[14px] md:text-[16px] lg:text-[24px] leading-normal tracking-[-0.12px] cursor-pointer transition-colors duration-200 ${
                 i === selectedIndex
                   ? "text-typo-special-case"
                   : "text-typo-kicker"
