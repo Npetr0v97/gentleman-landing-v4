@@ -77,11 +77,11 @@ export const CARD_BACKGROUNDS = {
     imageOffset: 90,
   },
   // ThirdRow
-  TRADE_WITHOUT_GETTING_HUNTED: { src: "/cards/mock-card-image.png" },
-  YOUR_STRATEGY: { src: "/cards/mock-card-image.png" },
+  TRADE_WITHOUT_GETTING_HUNTED: { src: "/cards/mev.webp" },
+  YOUR_STRATEGY: { src: "/cards/chain-selector.webp" },
   // FourthRow
-  LEVERAGE_ON_CHAIN: { src: "/cards/mock-card-image.png" },
-  ONE_TERMINAL: { src: "/cards/mock-card-image.png" },
+  LEVERAGE_ON_CHAIN: { src: "/cards/hyper.webp" },
+  ONE_TERMINAL: { src: "/cards/strategy.webp" },
 } satisfies Record<string, import("@/types").CardBackground>;
 
 const brandIcon = (name: string) => ({
