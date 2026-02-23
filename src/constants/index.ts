@@ -62,26 +62,41 @@ export const CORNER_DECORATION_SIZE_CLASSES: Record<
 
 export const CARD_BACKGROUNDS = {
   // FirstRow
-  BLOCKS_AHEAD: { src: "/cards/latency.webp", imageOffset: 35 },
+  BLOCKS_AHEAD: {
+    src: "/cards/latency.webp",
+    imageOffset: { base: 10, md: 44, lg: 33 },
+  },
   MARKET_LIMIT_CUSTOM: {
     src: "/cards/orders.webp",
-    imageOffset: 90,
+    imageOffset: { base: 50, md: 130, lg: 90 },
   },
   // SecondRow
   FIRST_IN: {
     src: "/cards/cut.webp",
-    imageOffset: 70,
+    imageOffset: { base: 50, md: 88, lg: 70 },
   },
   SEE_THE_FULL_PICTURE: {
     src: "/cards/magnifying-glass.webp",
-    imageOffset: 90,
+    imageOffset: { base: 50, md: 113, lg: 90 },
   },
   // ThirdRow
-  TRADE_WITHOUT_GETTING_HUNTED: { src: "/cards/mev.webp" },
-  YOUR_STRATEGY: { src: "/cards/chain-selector.webp" },
+  TRADE_WITHOUT_GETTING_HUNTED: {
+    src: "/cards/mev.webp",
+    imageOffset: { base: 100, md: 125, lg: 100 },
+  },
+  YOUR_STRATEGY: {
+    src: "/cards/strategy.webp",
+    imageOffset: { base: 40, md: 50, lg: 40 },
+  },
   // FourthRow
-  LEVERAGE_ON_CHAIN: { src: "/cards/hyper.webp" },
-  ONE_TERMINAL: { src: "/cards/strategy.webp" },
+  LEVERAGE_ON_CHAIN: {
+    src: "/cards/hyper.webp",
+    imageOffset: { base: 10, md: 13, lg: 10 },
+  },
+  ONE_TERMINAL: {
+    src: "/cards/chain-selector.webp",
+    imageOffset: { base: 70, md: 88, lg: 70 },
+  },
 } satisfies Record<string, import("@/types").CardBackground>;
 
 const brandIcon = (name: string) => ({

@@ -458,3 +458,11 @@ body {
     transform: none;
   }
 }
+
+/* Card image responsive offset — 2px bleed on all sides crops edge artifacts */
+.card-img-inner {
+  left: -2px; right: -2px; bottom: -2px;
+  top: calc(var(--img-offset-base, 0px) - 2px);
+}
+@media (min-width: 768px)  { .card-img-inner { top: calc(var(--img-offset-md,  var(--img-offset-base, 0px)) - 2px); } }
+@media (min-width: 1024px) { .card-img-inner { top: calc(var(--img-offset-lg,  var(--img-offset-md, var(--img-offset-base, 0px))) - 2px); } }

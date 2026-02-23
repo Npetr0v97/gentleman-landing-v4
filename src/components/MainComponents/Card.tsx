@@ -1,12 +1,30 @@
 import Image from "next/image";
 
-import type { CardProps } from "@/types";
+import type { CardProps, CardBackgroundOffset, CardBackgroundClassName } from "@/types";
+
+function resolveImageClassName(cls: string | CardBackgroundClassName | undefined): string {
+  if (!cls) return ''
+  if (typeof cls === 'string') return cls
+  return [cls.base, cls.md, cls.lg].filter(Boolean).join(' ')
+}
+
+function resolveOffsets(offset: number | CardBackgroundOffset | undefined) {
+  if (offset === undefined) return { base: 0, md: 0, lg: 0 }
+  if (typeof offset === 'number') return { base: offset, md: offset, lg: offset }
+  return {
+    base: offset.base ?? 0,
+    md: offset.md ?? offset.base ?? 0,
+    lg: offset.lg ?? offset.md ?? offset.base ?? 0,
+  }
+}
 
 export default function Card({
   title,
   description,
   backgroundImage,
 }: CardProps) {
+  const offsets = resolveOffsets(backgroundImage?.imageOffset)
+
   return (
     <div
       className="relative flex flex-col overflow-hidden rounded-[10px] border-2 border-section-fill-1 bg-black p-5 h-[320px] w-full"
@@ -15,14 +33,21 @@ export default function Card({
       {backgroundImage && (
         <div className={`absolute top-0 left-0 right-0 h-[80%] overflow-hidden pointer-events-none ${backgroundImage.containerClassName ?? ''}`}>
           <div
-            className="absolute left-0 right-0 bottom-0"
-            style={{ top: backgroundImage.imageOffset ? `-${backgroundImage.imageOffset}px` : 0 }}
+            className="card-img-inner absolute"
+            style={{
+              '--img-offset-base': `-${offsets.base}px`,
+              '--img-offset-md': `-${offsets.md}px`,
+              '--img-offset-lg': `-${offsets.lg}px`,
+              left: '-2px',
+              right: '-2px',
+              bottom: '-2px',
+            } as React.CSSProperties}
           >
             <Image
               src={backgroundImage.src}
               alt=""
               fill
-              className={`object-cover object-top ${backgroundImage.imageClassName ?? ''}`}
+              className={`object-contain md:object-cover object-top ${resolveImageClassName(backgroundImage.imageClassName)}`}
             />
           </div>
         </div>

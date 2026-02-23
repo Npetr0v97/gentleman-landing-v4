@@ -19,11 +19,23 @@ export interface CornerDecorationProps {
   className?: string
 }
 
+export interface CardBackgroundOffset {
+  base?: number
+  md?: number
+  lg?: number
+}
+
+export interface CardBackgroundClassName {
+  base?: string
+  md?: string   // include the prefix, e.g. "md:scale-90"
+  lg?: string   // include the prefix, e.g. "lg:scale-100"
+}
+
 export interface CardBackground {
   src: string
-  imageOffset?: number         // pixels to shift the visible crop upward (image still covers full 80%)
-  imageClassName?: string      // extra classes on the Image element (scale, object-position, etc.)
-  containerClassName?: string  // extra classes on the wrapper div (height, etc.)
+  imageOffset?: number | CardBackgroundOffset
+  imageClassName?: string | CardBackgroundClassName  // string or per-breakpoint (prefix included in value)
+  containerClassName?: string
 }
 
 export interface CardProps {
