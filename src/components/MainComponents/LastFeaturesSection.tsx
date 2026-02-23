@@ -26,8 +26,7 @@ export default function LastFeaturesSection() {
                   src="/cards/api.webp"
                   alt=""
                   fill
-                  className="object-cover"
-                  style={{ objectPosition: 'center -50px' }}
+                  className="object-cover [object-position:center_-50px] md:[object-position:center_-50px] lg:[object-position:center_-50px]"
                 />
               </div>
             </div>
@@ -59,8 +58,7 @@ export default function LastFeaturesSection() {
                   src="/cards/support.webp"
                   alt=""
                   fill
-                  className="object-cover"
-                  style={{ objectPosition: 'center -20px' }}
+                  className="object-cover [object-position:center_-10px] md:[object-position:center_-50px] lg:[object-position:center_-50px]"
                 />
               </div>
             </div>
