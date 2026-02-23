@@ -4,8 +4,8 @@ import { DiscordIcon, TelegramIcon, TwitterXIcon } from "@/components/icons";
 import { MetricItem, MetricItemBordered } from "./MetricItems";
 
 // Demo images
-const TOKEN_IMAGE = "/tabs/items/TokenImage.png";
-const STATUS_BADGE = "/tabs/items/StatusBadge.png";
+const TOKEN_IMAGE = "/tabs/items/TokenImage.webp";
+const STATUS_BADGE = "/tabs/items/StatusBadge.webp";
 
 export default function TokenDiscoveryDemoCard() {
   return (

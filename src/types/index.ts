@@ -19,11 +19,17 @@ export interface CornerDecorationProps {
   className?: string
 }
 
+export interface CardBackground {
+  src: string
+  imageOffset?: number         // pixels to shift the visible crop upward (image still covers full 80%)
+  imageClassName?: string      // extra classes on the Image element (scale, object-position, etc.)
+  containerClassName?: string  // extra classes on the wrapper div (height, etc.)
+}
+
 export interface CardProps {
   title?: React.ReactNode
   description?: React.ReactNode
-
-  backgroundImage?: string
+  backgroundImage?: CardBackground
 }
 
 export interface BrandItem {

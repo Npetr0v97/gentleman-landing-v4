@@ -1,3 +1,4 @@
+import { CARD_BACKGROUNDS } from "@/constants";
 import { FadeIn } from "@/components/shared";
 
 import Card from "./Card";
@@ -9,12 +10,14 @@ export default function SecondRow() {
         <Card
           title="First in. Every time."
           description={<>Proprietary execution engine. <br />Your orders don't wait - they cut to the front.</>}
+          backgroundImage={CARD_BACKGROUNDS.FIRST_IN}
         />
       </FadeIn>
       <FadeIn delay={400} className="w-full lg:w-[780px] lg:flex-none">
         <Card
           title="See the full picture."
           description={<>Sub-second candles. Volume overlays, custom indicators, <br />full TradingView integration - all updating faster than anything on the market.</>}
+          backgroundImage={CARD_BACKGROUNDS.SEE_THE_FULL_PICTURE}
         />
       </FadeIn>
     </div>

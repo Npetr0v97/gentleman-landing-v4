@@ -4,9 +4,9 @@ import Image from "next/image";
 import { VerifiedBadge } from "@/components/icons";
 
 // Demo images
-const ALOH_AVATAR = "/tabs/items/AlohAvatar.png";
-const BOLD_AVATAR = "/tabs/items/BoldAvatar.png";
-const POST_IMAGE = "/tabs/items/image.png";
+const ALOH_AVATAR = "/tabs/items/AlohAvatar.webp";
+const BOLD_AVATAR = "/tabs/items/BoldAvatar.webp";
+const POST_IMAGE = "/tabs/items/image.webp";
 
 export default function TrackingTwitterDemo() {
   return (

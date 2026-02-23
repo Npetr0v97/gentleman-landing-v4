@@ -62,18 +62,27 @@ export const CORNER_DECORATION_SIZE_CLASSES: Record<
 
 export const CARD_BACKGROUNDS = {
   // FirstRow
-  BLOCKS_AHEAD: "/cards/mock-card-image.png",
-  MARKET_LIMIT_CUSTOM: "/cards/mock-card-image.png",
+  BLOCKS_AHEAD: { src: "/cards/latency.webp", imageOffset: 35 },
+  MARKET_LIMIT_CUSTOM: {
+    src: "/cards/orders.webp",
+    imageOffset: 90,
+  },
   // SecondRow
-  FIRST_IN: "/cards/mock-card-image.png",
-  SEE_THE_FULL_PICTURE: "/cards/mock-card-image.png",
+  FIRST_IN: {
+    src: "/cards/cut.webp",
+    imageOffset: 70,
+  },
+  SEE_THE_FULL_PICTURE: {
+    src: "/cards/magnifying-glass.webp",
+    imageOffset: 90,
+  },
   // ThirdRow
-  TRADE_WITHOUT_GETTING_HUNTED: "/cards/mock-card-image.png",
-  YOUR_STRATEGY: "/cards/mock-card-image.png",
+  TRADE_WITHOUT_GETTING_HUNTED: { src: "/cards/mock-card-image.png" },
+  YOUR_STRATEGY: { src: "/cards/mock-card-image.png" },
   // FourthRow
-  LEVERAGE_ON_CHAIN: "/cards/mock-card-image.png",
-  ONE_TERMINAL: "/cards/mock-card-image.png",
-} as const;
+  LEVERAGE_ON_CHAIN: { src: "/cards/mock-card-image.png" },
+  ONE_TERMINAL: { src: "/cards/mock-card-image.png" },
+} satisfies Record<string, import("@/types").CardBackground>;
 
 const brandIcon = (name: string) => ({
   icon: `/brands/default-state/${name}.svg`,
@@ -81,10 +90,26 @@ const brandIcon = (name: string) => ({
 });
 
 export const CHAIN_ITEMS = [
-  { label: "Solana", ...brandIcon("solana"), textClassName: "text-solana-hover" },
-  { label: "Ethereum", ...brandIcon("ethereum"), textClassName: "group-hover:text-[#627EEA]" },
-  { label: "Base", ...brandIcon("base"), textClassName: "group-hover:text-[#0052FF]" },
-  { label: "Bsc", ...brandIcon("binance"), textClassName: "group-hover:text-[#F3BA2F]" },
+  {
+    label: "Solana",
+    ...brandIcon("solana"),
+    textClassName: "text-solana-hover",
+  },
+  {
+    label: "Ethereum",
+    ...brandIcon("ethereum"),
+    textClassName: "group-hover:text-[#627EEA]",
+  },
+  {
+    label: "Base",
+    ...brandIcon("base"),
+    textClassName: "group-hover:text-[#0052FF]",
+  },
+  {
+    label: "Bsc",
+    ...brandIcon("binance"),
+    textClassName: "group-hover:text-[#F3BA2F]",
+  },
 ];
 
 export const DEX_ITEMS = [
@@ -116,12 +141,12 @@ export const TAB_COMPONENTS: Record<Tab, React.ComponentType> = {
 };
 
 export const TAB_BACKGROUNDS: Record<Tab, string> = {
-  "PRO Order Types": "/tabs/ProOrderTypes.png",
-  "Granular Trading": "/tabs/GranularTrading.png",
-  "Token Discovery": "/tabs/TokenDiscovery.png",
-  Tracking: "/tabs/Tracking.png",
-  "Copy Trading": "/tabs/CopyTrading.png",
-  Analytics: "/tabs/Analytics.png",
+  "PRO Order Types": "/tabs/ProOrderTypes.webp",
+  "Granular Trading": "/tabs/GranularTrading.webp",
+  "Token Discovery": "/tabs/TokenDiscovery.webp",
+  Tracking: "/tabs/Tracking.webp",
+  "Copy Trading": "/tabs/CopyTrading.webp",
+  Analytics: "/tabs/Analytics.webp",
 };
 
 // ProOrderDemoForm constants

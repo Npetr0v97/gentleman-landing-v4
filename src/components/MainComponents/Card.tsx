@@ -13,13 +13,18 @@ export default function Card({
     >
       {/* Background image — top-aligned, 80% height */}
       {backgroundImage && (
-        <div className="absolute top-0 left-0 right-0 h-[80%] pointer-events-none">
-          <Image
-            src={backgroundImage}
-            alt=""
-            fill
-            className="object-cover object-top"
-          />
+        <div className={`absolute top-0 left-0 right-0 h-[80%] overflow-hidden pointer-events-none ${backgroundImage.containerClassName ?? ''}`}>
+          <div
+            className="absolute left-0 right-0 bottom-0"
+            style={{ top: backgroundImage.imageOffset ? `-${backgroundImage.imageOffset}px` : 0 }}
+          >
+            <Image
+              src={backgroundImage.src}
+              alt=""
+              fill
+              className={`object-cover object-top ${backgroundImage.imageClassName ?? ''}`}
+            />
+          </div>
         </div>
       )}
 

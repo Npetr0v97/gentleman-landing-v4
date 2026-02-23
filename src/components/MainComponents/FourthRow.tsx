@@ -1,3 +1,4 @@
+import { CARD_BACKGROUNDS } from "@/constants";
 import { FadeIn } from "@/components/shared";
 
 import Card from "./Card";
@@ -9,12 +10,14 @@ export default function FourthRow() {
         <Card
           title="Leverage. On Chain."
           description={<>Long or short with full leverage. <br />Same interface, same speed - no platform hopping.</>}
+          backgroundImage={CARD_BACKGROUNDS.LEVERAGE_ON_CHAIN}
         />
       </FadeIn>
       <FadeIn delay={600} className="w-full lg:min-w-[250px] lg:w-auto lg:flex-1">
         <Card
           title="One terminal. Every chain."
           description={<>Solana, BSC, Base, and beyond - one interface.<br />No bridging and no missed opportunities.</>}
+          backgroundImage={CARD_BACKGROUNDS.ONE_TERMINAL}
         />
       </FadeIn>
     </div>
