@@ -6,7 +6,11 @@ export default function HeroContent() {
     <div className="flex flex-1 flex-col items-center justify-center gap-[70px] px-5 lg:px-0">
       {/* Text container */}
       <div className="flex flex-col items-center">
-        <GlitchedTitle />
+        <div className="relative h-[56px] w-full md:h-auto">
+          <div className="absolute left-0 right-0 flex justify-center md:static">
+            <GlitchedTitle />
+          </div>
+        </div>
 
         {/* Subtitle */}
         <ScaleIn>

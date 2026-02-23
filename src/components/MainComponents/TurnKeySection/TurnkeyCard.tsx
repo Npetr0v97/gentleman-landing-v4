@@ -8,9 +8,9 @@ import WalletCard from "./WalletCard";
 
 export default function TurnkeyCard() {
   return (
-    <div className="mx-5 rounded-lg border border-section-fill-1 bg-dark-blur-60 px-1.5 md:px-5 py-5 lg:mx-16">
+    <div className="mx-5 rounded-lg border border-section-fill-1 bg-dark-blur-60 px-1.5 md:px-5 py-2.5 md:py-5 lg:mx-16">
       <div className="overflow-hidden rounded-[5px] backdrop-blur-[3px]">
-        <div className="flex flex-col gap-8 gradient-app-background p-5 lg:flex-row lg:items-stretch lg:gap-0 lg:px-10 py-12 lg:py-5">
+        <div className="flex flex-col gap-8 gradient-app-background p-5 lg:flex-row lg:items-stretch lg:gap-0 lg:px-10 py-5 md:py-12 lg:py-5">
           {/* Left Section - Visual */}
           <div className="flex flex-col lg:flex-1">
             {/* Visual - Blurred wallets with Turnkey overlay */}
@@ -67,7 +67,7 @@ export default function TurnkeyCard() {
                 </h4>
               </FadeIn>
               <FadeIn delay={600}>
-                <p className="text-[14px] leading-[1.45] tracking-[-0.07px] text-typo-sec text-center md:text-[20px] md:tracking-[-0.1px] lg:text-left sm:mt-[12px] md:mt-[20px] lg:mt-[120px]">
+                <p className="text-[14px] font-sans font-normal leading-[36px] tracking-[-0.07px] text-typo-sec text-center md:font-[inherit] md:leading-[1.45] md:text-[20px] md:tracking-[-0.1px] lg:text-left sm:mt-[12px] md:mt-[20px] lg:mt-[120px]">
                   True self-custody backed by Turnkey&apos;s institutional-grade
                   infrastructure. Air-gapped architecture protects your private
                   keys from vulnerabilities while enabling seamless recovery and

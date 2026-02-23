@@ -22,7 +22,7 @@ export default function MainComponents() {
           <div className="flex pt-[220px] flex-col gap-4 lg:gap-8 py-8">
             <FirstRow />
             <SecondRow />
-            <div className="flex flex-col gap-3 lg:px-[80px] md:px-[40px] px-[12px] pt-[60px] pb-[120px]">
+            <div className="flex flex-col gap-3 lg:px-[80px] md:px-[40px] px-[12px] pt-[60px] pb-[50px] md:pb-[80px] lg:pb-[120px]">
               <FadeIn>
                 <BrandRows items={CHAIN_ITEMS} movesForward={true} />
               </FadeIn>
