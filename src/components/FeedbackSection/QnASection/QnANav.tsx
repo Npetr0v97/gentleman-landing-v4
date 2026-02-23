@@ -53,7 +53,7 @@ export default function QnANav({
                 buttonRefs.current[i] = el;
               }}
               onClick={() => onSelect(i)}
-              className={`text-left text-[14px] md:text-[16px] lg:text-[24px] leading-normal tracking-[-0.12px] cursor-pointer transition-colors duration-200 ${
+              className={`font-sans text-left text-[14px] md:text-[16px] lg:text-[24px] leading-normal tracking-[-0.12px] cursor-pointer transition-colors duration-200 ${
                 i === selectedIndex
                   ? "text-typo-special-case"
                   : "text-typo-kicker"

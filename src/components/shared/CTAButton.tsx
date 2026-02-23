@@ -65,7 +65,7 @@ export default function CTAButton() {
         colorVariant={CornerDecorationColorVariant.SPECIAL}
         size={CornerDecorationSize.LG}
       />
-      <span className="flex h-[50px] items-center justify-center rounded-[10px] text-xl font-bold uppercase tracking-tight select-none">
+      <span className="flex h-[50px] items-center justify-center rounded-[10px] text-xl font-semibold uppercase tracking-tight select-none">
         {state.type === TitleStateType.BASIC ? (
           <span
             className={

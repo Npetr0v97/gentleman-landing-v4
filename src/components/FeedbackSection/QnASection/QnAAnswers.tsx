@@ -21,7 +21,7 @@ export default function QnAAnswers({ question }: QnAAnswersProps) {
         size={CornerDecorationSize.LG}
       />
       <div className="mx-5 flex w-[calc(100%-40px)] md:w-[414px] min-h-[260px] h-[calc(100%-40px)] lg:w-[600px] items-center justify-center border border-stroke-main bg-base-2/20 px-3 md:px-[40px] lg:px-[60px]">
-        <p className="text-[24px] font-medium leading-normal tracking-[-0.12px] text-white text-center">
+        <p className="font-sans text-[24px] font-medium leading-normal tracking-[-0.12px] text-white text-center">
           {question}
         </p>
       </div>
