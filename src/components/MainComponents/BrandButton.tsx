@@ -38,10 +38,20 @@ export default function BrandButton({
           className="absolute inset-0 h-5 w-5 opacity-0 transition-opacity group-hover:opacity-100"
         />
       </div>
-      <span
-        className={`text-sm text-nowrap font-bold uppercase tracking-tight text-section-fill-1 transition-colors ${textClassName ?? "group-hover:text-typo-active"}`}
-      >
-        {label}
+      <span className="relative text-sm text-nowrap font-medium uppercase tracking-tight">
+        {/* Default label */}
+        <span className={`transition-opacity text-section-fill-1 ${textClassName ? "group-hover:opacity-0" : "group-hover:text-typo-active transition-colors"}`}>
+          {label}
+        </span>
+        {/* Hover label — only rendered when a custom textClassName is provided */}
+        {textClassName && (
+          <span
+            aria-hidden
+            className={`absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity ${textClassName}`}
+          >
+            {label}
+          </span>
+        )}
       </span>
     </button>
   );

@@ -311,6 +311,13 @@ body {
   font-family: var(--font-sans);
 }
 
+.text-solana-hover {
+  background: linear-gradient(225deg, #14F195 0%, #9945FF 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
 .gradient-app-background {
   background: linear-gradient(
     248deg,

@@ -1,7 +1,6 @@
 import { FadeIn } from "@/components/shared";
 import { CHAIN_ITEMS, DEX_ITEMS } from "@/constants";
 
-import AnimatedExeDecor from "./AnimatedExeDecor";
 import Background from "./Background";
 import BrandRows from "./BrandRows";
 import FirstRow from "./FirstRow";
@@ -32,9 +31,6 @@ export default function MainComponents() {
               </FadeIn>
             </div>
             <TradersDemandSection />
-            <div className="flex h-20 w-full items-end justify-between px-[40px] lg:px-[115px]">
-              <AnimatedExeDecor />
-            </div>
             <OrderTypesSection />
             <div className="my-[60px] md:my-[100px] flex flex-col gap-8 lg:my-[160px]">
               <ThirdRow />

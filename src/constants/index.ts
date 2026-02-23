@@ -60,7 +60,6 @@ export const CORNER_DECORATION_SIZE_CLASSES: Record<
   LG: "h-[18px] w-[18px]",
 };
 
-
 export const CARD_BACKGROUNDS = {
   HFT_ENGINE: "/cards/mock-card-image.png",
   SMART_ROUTING: "/cards/mock-card-image.png",
@@ -76,10 +75,10 @@ const brandIcon = (name: string) => ({
 });
 
 export const CHAIN_ITEMS = [
-  { label: "Solana", ...brandIcon("solana") },
-  { label: "Ethereum", ...brandIcon("ethereum") },
-  { label: "Base", ...brandIcon("base") },
-  { label: "Binance", ...brandIcon("binance") },
+  { label: "Solana", ...brandIcon("solana"), textClassName: "text-solana-hover" },
+  { label: "Ethereum", ...brandIcon("ethereum"), textClassName: "group-hover:text-[#627EEA]" },
+  { label: "Base", ...brandIcon("base"), textClassName: "group-hover:text-[#0052FF]" },
+  { label: "Bsc", ...brandIcon("binance"), textClassName: "group-hover:text-[#F3BA2F]" },
 ];
 
 export const DEX_ITEMS = [
