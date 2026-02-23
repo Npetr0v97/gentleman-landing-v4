@@ -57,6 +57,11 @@
   --icon-active: 0 0% 100%; /* Icons/Active #FFFFFF */
   --icon-special-case: 243 75% 59%; /* Icons/Special-Case #4F46E5 */
 
+  /*===SOCIALS===*/
+  --discord: 235 85% 65%; /* Socials/Discord #5965F2 */
+  --telegram: 201 85% 55%; /* Socials/Telegram #2AABEE */
+  --twitter: 0 0% 0%; /* Socials/Twitter #000000 */
+
   /* Typography */
   --typo-active: 0 0% 100%; /* Typography/Active #FFFFFF */
   --typo-sec: 240 15% 74%; /* Typography/Secondary #B3B3C7 */
@@ -205,6 +210,11 @@
   --color-icon-dark: hsl(var(--icon-dark));
   --color-icon-active: hsl(var(--icon-active));
   --color-icon-special-case: hsl(var(--icon-special-case));
+
+  /* Socials */
+  --color-discord: hsl(var(--discord));
+  --color-telegram: hsl(var(--telegram));
+  --color-twitter: hsl(var(--twitter));
 
   /* Typography */
   --color-typo-active: hsl(var(--typo-active));

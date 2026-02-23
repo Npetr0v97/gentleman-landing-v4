@@ -22,17 +22,23 @@ export default function TokenDiscoveryDemoCard() {
       {/* Token Info */}
       <div className="flex min-w-0 flex-1 flex-col gap-[5px]">
         {/* Row 1: Name & Socials */}
-        <div className="flex h-5 items-center gap-[5px]">
+        <div className="flex h-5 items-center gap-[5px] scale-[0.85] origin-left md:scale-100">
           <span className="text-xs font-semibold text-indigo-600">1s</span>
           <span className="text-sm font-bold text-typo-active">VYBEZ</span>
           <span className="text-sm font-semibold text-typo-sec">Jack...</span>
           {/* Social Icons */}
           <div className="flex items-center gap-1">
-            <DiscordIcon className="h-4 w-4 text-icon-light" />
-            <TelegramIcon className="h-4 w-4 text-icon-light" />
+            <div className="flex h-[16px] w-[16px] items-center justify-center rounded-[5px] bg-discord">
+              <DiscordIcon className="!h-[12px] !w-[12px] text-white" />
+            </div>
+            <div className="flex h-[16px] w-[16px] items-center justify-center rounded-[5px] bg-telegram">
+              <TelegramIcon className="!h-[12px] !w-[12px] text-white" />
+            </div>
             <div className="relative">
-              <TwitterXIcon className="h-3 w-3 text-icon-light" />
-              <div className="absolute -right-3 -top-1 flex h-[13px] w-[13px] items-center justify-center rounded-full bg-custom-yellow-700 text-[7px] font-bold">
+              <div className="flex h-[16px] w-[16px] items-center justify-center rounded-[5px] bg-twitter">
+                <TwitterXIcon className="!h-[12px] !w-[12px] text-white" />
+              </div>
+              <div className="absolute -right-2 -top-1 flex h-[13px] w-[13px] items-center justify-center rounded-full bg-custom-yellow-700 text-[7px] font-bold">
                 <span className="text-typo-active">5</span>
               </div>
             </div>

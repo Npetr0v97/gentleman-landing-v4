@@ -1,2 +1,5 @@
 export { default as SolanaLogoOriginal } from './SolanaLogoOriginal'
-export { DiscordIcon, TelegramIcon, TwitterXIcon, VerifiedBadge } from './SocialIcons'
+export { DiscordIcon } from './DiscordIcon'
+export { TelegramIcon } from './TelegramIcon'
+export { TwitterXIcon } from './TwitterXIcon'
+export { default as VerifiedBadge } from './VerifiedBadge'
