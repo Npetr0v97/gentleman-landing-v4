@@ -7,7 +7,7 @@ export default function ProOrderTypes() {
       {/* Text section */}
       <div className="flex flex-1 flex-col justify-center px-3 lg:px-[40px] py-5 md:py-6 lg:py-[60px]">
         <FadeIn delay={0}>
-          <h3 className="text-[24px] lg:text-[40px] font-bold lg:font-normal leading-normal lg:leading-tight tracking-[-0.12px] lg:tracking-normal capitalize text-typo-active">
+          <h3 className="text-[24px] lg:text-[40px] font-bold leading-normal lg:leading-tight tracking-[-0.12px] lg:tracking-normal capitalize text-typo-active">
             Beyond buy and sell.
           </h3>
           <p className="mt-1.5 max-w-[580px] text-[14px] lg:text-lg leading-[1.45] lg:leading-relaxed tracking-[-0.07px] lg:tracking-normal text-typo-sec">

@@ -32,7 +32,7 @@ export default function MainComponents() {
             </div>
             <TradersDemandSection />
             <OrderTypesSection />
-            <div className="my-[60px] md:my-[100px] flex flex-col gap-8 lg:my-[160px]">
+            <div className="my-[60px] md:my-[100px] flex flex-col gap-8 lg:my-[140px]">
               <ThirdRow />
               <FourthRow />
             </div>

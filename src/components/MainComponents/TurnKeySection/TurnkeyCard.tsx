@@ -17,7 +17,7 @@ export default function TurnkeyCard() {
             <FadeIn delay={200}>
               <div className="relative h-[450px] w-full max-w-[450px] overflow-hidden flex flex-1 items-center mx-auto lg:mx-0">
                 {/* Blurred wallet cards */}
-                <div className="absolute left-1/2 -translate-x-1/2 flex gap-5 blur-[10px]">
+                <div className="absolute ml-2.5 left-1/2 -translate-x-1/2 flex gap-5 blur-[10px]">
                   <div className="flex flex-col gap-5 -translate-y-4">
                     {TURNKEY_WALLETS.slice(0, 4).map((wallet) => (
                       <WalletCard key={wallet.name} {...wallet} />
