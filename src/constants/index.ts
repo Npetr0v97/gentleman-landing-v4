@@ -64,11 +64,13 @@ export const CARD_BACKGROUNDS = {
   // FirstRow
   BLOCKS_AHEAD: {
     src: "/cards/latency.webp",
-    imageOffset: { base: 10, md: 44, lg: 33 },
+    imageOffset: { base: -30, md: 44, lg: 33 },
+    imageClassName: "scale-[1.45] md:scale-100",
   },
   MARKET_LIMIT_CUSTOM: {
     src: "/cards/orders.webp",
     imageOffset: { base: 50, md: 130, lg: 90 },
+    imageClassName: "scale-[1.05] md:scale-100",
   },
   // SecondRow
   FIRST_IN: {
@@ -77,25 +79,29 @@ export const CARD_BACKGROUNDS = {
   },
   SEE_THE_FULL_PICTURE: {
     src: "/cards/magnifying-glass.webp",
-    imageOffset: { base: 50, md: 113, lg: 90 },
+    imageOffset: { base: 5, md: 113, lg: 90 },
+    imageClassName: "scale-[1.25] md:scale-100",
   },
   // ThirdRow
   TRADE_WITHOUT_GETTING_HUNTED: {
     src: "/cards/mev.webp",
-    imageOffset: { base: 100, md: 125, lg: 100 },
+    imageOffset: { base: 50, md: 260, lg: 100 },
+    // imageClassName: "md:scale-[0.8] lg:scale-100",
   },
   YOUR_STRATEGY: {
     src: "/cards/strategy.webp",
-    imageOffset: { base: 40, md: 50, lg: 40 },
+    imageOffset: { base: -30, md: 50, lg: 40 },
+    imageClassName: "scale-[1.25] md:scale-100",
   },
   // FourthRow
   LEVERAGE_ON_CHAIN: {
     src: "/cards/hyper.webp",
-    imageOffset: { base: 10, md: 13, lg: 10 },
+    imageOffset: { base: -30, md: 13, lg: 10 },
+    imageClassName: "scale-[1.15] md:scale-100",
   },
   ONE_TERMINAL: {
     src: "/cards/chain-selector.webp",
-    imageOffset: { base: 70, md: 88, lg: 70 },
+    imageOffset: { base: 10, md: 88, lg: 70 },
   },
 } satisfies Record<string, import("@/types").CardBackground>;
 

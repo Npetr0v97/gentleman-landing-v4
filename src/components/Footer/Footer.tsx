@@ -9,8 +9,17 @@ import FooterDetails from "./FooterDetails";
 export default function Footer() {
   return (
     <footer className="bg-black">
-      <section className="flex h-dvh min-h-[600px] flex-col items-center justify-center px-5">
-        <div className="relative flex flex-col items-center justify-center gap-10 w-full max-w-[310px] md:max-w-[658px] lg:max-w-[840px] h-[343px] md:h-[319px] lg:h-[374px]">
+      <section className="relative flex h-dvh min-h-[600px] flex-col items-center justify-center px-5 overflow-hidden">
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          className="absolute inset-0 h-full w-full object-cover"
+        >
+          <source src="/videos/footer.mp4" type="video/mp4" />
+        </video>
+        <div className="relative z-10 flex flex-col items-center justify-center gap-10 w-full max-w-[310px] md:max-w-[658px] lg:max-w-[840px] h-[343px] md:h-[319px] lg:h-[374px]">
           <CornerDecoration className="z-10" />
           <div className="absolute inset-[0.5px] border border-dashed border-stroke-main pointer-events-none" />
           <div className="flex flex-col items-center text-center  px-3 md:px-15">

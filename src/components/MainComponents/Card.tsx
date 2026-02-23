@@ -33,11 +33,11 @@ export default function Card({
       {backgroundImage && (
         <div className={`absolute top-0 left-0 right-0 h-[80%] overflow-hidden pointer-events-none ${backgroundImage.containerClassName ?? ''}`}>
           <div
-            className="card-img-inner absolute"
+            className={`card-img-inner absolute origin-top ${resolveImageClassName(backgroundImage.imageClassName)}`}
             style={{
-              '--img-offset-base': `-${offsets.base}px`,
-              '--img-offset-md': `-${offsets.md}px`,
-              '--img-offset-lg': `-${offsets.lg}px`,
+              '--img-offset-base': `${-offsets.base}px`,
+              '--img-offset-md': `${-offsets.md}px`,
+              '--img-offset-lg': `${-offsets.lg}px`,
               left: '-2px',
               right: '-2px',
               bottom: '-2px',
@@ -47,7 +47,7 @@ export default function Card({
               src={backgroundImage.src}
               alt=""
               fill
-              className={`object-contain md:object-cover object-top ${resolveImageClassName(backgroundImage.imageClassName)}`}
+              className="object-contain md:object-cover object-top"
             />
           </div>
         </div>
