@@ -16,7 +16,7 @@ export default function FirstRow() {
         <Card
           title="Market. Limit. Custom."
           description="Snipe at launch, graduation, or liquidity. Execute lands your position before the crowd sees it."
-          backgroundImage={CARD_BACKGROUNDS.SMART_ROUTING}
+          backgroundImage={CARD_BACKGROUNDS.MARKET_LIMIT_CUSTOM}
         />
       </FadeIn>
     </div>

@@ -61,12 +61,18 @@ export const CORNER_DECORATION_SIZE_CLASSES: Record<
 };
 
 export const CARD_BACKGROUNDS = {
-  HFT_ENGINE: "/cards/mock-card-image.png",
-  SMART_ROUTING: "/cards/mock-card-image.png",
-  MEV_PROTECTION: "/cards/mock-card-image.png",
-  LIMIT_ORDERS: "/cards/mock-card-image.png",
-  COPY_TRADING: "/cards/mock-card-image.png",
-  TELEGRAM_BOT: "/cards/mock-card-image.png",
+  // FirstRow
+  BLOCKS_AHEAD: "/cards/mock-card-image.png",
+  MARKET_LIMIT_CUSTOM: "/cards/mock-card-image.png",
+  // SecondRow
+  FIRST_IN: "/cards/mock-card-image.png",
+  SEE_THE_FULL_PICTURE: "/cards/mock-card-image.png",
+  // ThirdRow
+  TRADE_WITHOUT_GETTING_HUNTED: "/cards/mock-card-image.png",
+  YOUR_STRATEGY: "/cards/mock-card-image.png",
+  // FourthRow
+  LEVERAGE_ON_CHAIN: "/cards/mock-card-image.png",
+  ONE_TERMINAL: "/cards/mock-card-image.png",
 } as const;
 
 const brandIcon = (name: string) => ({

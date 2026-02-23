@@ -5,14 +5,14 @@ import { XTwitterIcon, TelegramIcon } from "@/components/icons/footer";
 
 export default function FooterDetails() {
   return (
-    <div className="relative border-t border-white/5 bg-bg-3 bg-footer-pattern bg-no-repeat bg-center bg-cover">
-      <div className="relative px-4 md:px-8 py-8 md:py-[54px]">
+    <div className="relative border-t border-white/5 bg-bg-3 bg-footer-pattern bg-no-repeat bg-center bg-cover h-[200px]">
+      <div className="relative px-4 md:px-8 py-9 md:py-[40px]">
         {/* Top section */}
         <div className="flex flex-row items-center justify-between gap-4 mb-3">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-1.5">
             <ExecuteLogo className="scale-120" />
-            <span className="font-display text-2xl font-bold uppercase tracking-tight text-typo-active lg:text-4xl">
+            <span className="font-display text-[32px] font-semibold uppercase tracking-tight text-typo-active">
               Execute
             </span>
           </Link>
