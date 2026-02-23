@@ -85,8 +85,7 @@ export const CARD_BACKGROUNDS = {
   // ThirdRow
   TRADE_WITHOUT_GETTING_HUNTED: {
     src: "/cards/mev.webp",
-    imageOffset: { base: 50, md: 260, lg: 100 },
-    // imageClassName: "md:scale-[0.8] lg:scale-100",
+    imageOffset: { base: 50, md: 260, lg: 130 },
   },
   YOUR_STRATEGY: {
     src: "/cards/strategy.webp",

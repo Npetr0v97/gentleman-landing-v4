@@ -12,14 +12,22 @@ export default function LastFeaturesSection() {
         {/* API Card */}
         <FadeIn delay={0} className="lg:flex-1">
           <div className="relative flex h-[240px] w-full flex-col justify-end overflow-hidden rounded-[10px] border-2 border-section-fill-1 bg-black px-5 pb-5">
-            <ExternalLink className="absolute cursor-pointer top-3 right-3 z-10 w-[14] h-[14] text-icon-light hover:text-icon-active transition-colors" />
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="absolute top-3 right-3 z-10"
+            >
+              <ExternalLink className="cursor-pointer w-[14] h-[14] text-icon-light hover:text-icon-active transition-colors" />
+            </a>
             <div className="absolute top-0 left-0 w-full h-[60%]">
               <div className="relative w-full h-full">
                 <Image
-                  src="/cards/mock-card-image.png"
+                  src="/cards/api.webp"
                   alt=""
                   fill
                   className="object-cover"
+                  style={{ objectPosition: 'center -50px' }}
                 />
               </div>
             </div>
@@ -37,14 +45,22 @@ export default function LastFeaturesSection() {
         {/* Support Card */}
         <FadeIn delay={600} className="lg:flex-1">
           <div className="relative flex h-[240px] w-full flex-col justify-end overflow-hidden rounded-[10px] border-2 border-section-fill-1 bg-black px-5 pb-5">
-            <ExternalLink className="absolute top-3 right-3 z-10 w-[13.5px] h-[13.5px] text-icon-light hover:text-icon-active transition-colors" />
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="absolute top-3 right-3 z-10"
+            >
+              <ExternalLink className="cursor-pointer w-[13.5px] h-[13.5px] text-icon-light hover:text-icon-active transition-colors" />
+            </a>
             <div className="absolute top-0 left-0 w-full h-[60%]">
               <div className="relative w-full h-full">
                 <Image
-                  src="/cards/mock-card-image.png"
+                  src="/cards/support.webp"
                   alt=""
                   fill
                   className="object-cover"
+                  style={{ objectPosition: 'center -20px' }}
                 />
               </div>
             </div>
