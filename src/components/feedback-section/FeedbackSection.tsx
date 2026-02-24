@@ -1,7 +1,7 @@
 import Divider from "../shared/Divider";
 import FadeIn from "../shared/FadeIn";
-import QnASection from "./QnASection";
-import TelegramDemo from "./TelegramDemo";
+import QnASection from "./qna-section";
+import TelegramDemo from "./telegram-demo";
 export default function FeedbackSection() {
   return (
     <section className="bg-black">

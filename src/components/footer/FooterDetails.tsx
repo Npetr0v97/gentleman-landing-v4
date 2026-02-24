@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import { ExecuteLogo } from "@/components/Hero";
+import { ExecuteLogo } from "@/components/hero";
 import { XTwitterIcon, TelegramIcon } from "@/components/icons/footer";
 
 export default function FooterDetails() {

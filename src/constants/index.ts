@@ -2,7 +2,7 @@ import type { LucideIcon } from "lucide-react";
 import { Archive, ChartLine, ShoppingCart, Tag } from "lucide-react";
 import dynamic from "next/dynamic";
 
-import type { Tab } from "@/components/MainComponents/OrderTypesSection/Navigation";
+import type { Tab } from "@/components/main-components/order-types-section/Navigation";
 import type {
   Corner,
   CornerDecorationColorVariant,
@@ -145,12 +145,12 @@ export const DEX_ITEMS = [
 ];
 
 export const TAB_COMPONENTS: Record<Tab, React.ComponentType> = {
-  "PRO Order Types": dynamic(() => import("@/components/MainComponents/OrderTypesSection/tabs/ProOrderTypes")),
-  "Granular Trading": dynamic(() => import("@/components/MainComponents/OrderTypesSection/tabs/GranularTrading")),
-  "Token Discovery": dynamic(() => import("@/components/MainComponents/OrderTypesSection/tabs/TokenDiscovery")),
-  Tracking: dynamic(() => import("@/components/MainComponents/OrderTypesSection/tabs/Tracking")),
-  "Copy Trading": dynamic(() => import("@/components/MainComponents/OrderTypesSection/tabs/CopyTrading")),
-  Analytics: dynamic(() => import("@/components/MainComponents/OrderTypesSection/tabs/Analytics")),
+  "PRO Order Types": dynamic(() => import("@/components/main-components/order-types-section/tabs/ProOrderTypes")),
+  "Granular Trading": dynamic(() => import("@/components/main-components/order-types-section/tabs/GranularTrading")),
+  "Token Discovery": dynamic(() => import("@/components/main-components/order-types-section/tabs/TokenDiscovery")),
+  Tracking: dynamic(() => import("@/components/main-components/order-types-section/tabs/Tracking")),
+  "Copy Trading": dynamic(() => import("@/components/main-components/order-types-section/tabs/CopyTrading")),
+  Analytics: dynamic(() => import("@/components/main-components/order-types-section/tabs/Analytics")),
 };
 
 export const TAB_BACKGROUNDS: Record<Tab, string> = {

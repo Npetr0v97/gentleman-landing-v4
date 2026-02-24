@@ -3,15 +3,15 @@ import { CHAIN_ITEMS, DEX_ITEMS } from "@/constants";
 
 import Background from "./Background";
 import BrandRows from "./BrandRows";
-import FirstRow from "./CardRows/FirstRow";
-import FourthRow from "./CardRows/FourthRow";
+import FirstRow from "./card-rows/FirstRow";
+import FourthRow from "./card-rows/FourthRow";
 import Header from "./Header";
 import LastFeaturesSection from "./LastFeaturesSection";
-import OrderTypesSection from "./OrderTypesSection";
-import SecondRow from "./CardRows/SecondRow";
-import ThirdRow from "./CardRows/ThirdRow";
+import OrderTypesSection from "./order-types-section";
+import SecondRow from "./card-rows/SecondRow";
+import ThirdRow from "./card-rows/ThirdRow";
 import TradersDemandSection from "./TradersDemandSection";
-import TurnKeySection from "./TurnKeySection";
+import TurnKeySection from "./turnkey-section";
 export default function MainComponents() {
   return (
     <section className="flex flex-col bg-black">

@@ -1,5 +1,5 @@
-export { Hero, Header, ExecuteLogo } from "./Hero";
-export { MainComponents, Card } from "./MainComponents";
+export { Hero, Header, ExecuteLogo } from "./hero";
+export { MainComponents, Card } from "./main-components";
 export { CornerDecoration } from "./shared";
-export { FeedbackSection } from "./FeedbackSection";
-export { Footer } from "./Footer";
+export { FeedbackSection } from "./feedback-section";
+export { Footer } from "./footer";
