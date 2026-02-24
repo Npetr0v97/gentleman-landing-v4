@@ -24,7 +24,7 @@ yarn build && yarn lint
 src/
 ├── components/      # All UI components
 ├── hooks/           # Custom hooks
-├── utils/           # Utility functions
+├── types/           # Shared TypeScript types
 ├── constants/       # Site-wide constants
 └── app/             # Next.js pages
 ```
@@ -99,7 +99,7 @@ Use CSS animations + Intersection Observer:
 
 // ✅ Intersection Observer for scroll reveals
 const { ref, isInView } = useIntersection()
-<div ref={ref} className={isInView ? 'animate-slide-up' : 'opacity-0'} />
+<div ref={ref} className={isInView ? 'animate-fade-in-up' : 'opacity-0'} />
 
 // ❌ AVOID - Heavy libraries
 import { motion } from 'framer-motion'  // ~32-50KB gzipped
@@ -108,14 +108,14 @@ import { motion } from 'framer-motion'  // ~32-50KB gzipped
 Define animations in globals.css:
 
 ```css
-@keyframes fade-in {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-
-@keyframes slide-up {
+@keyframes fade-in-up {
   from { opacity: 0; transform: translateY(20px); }
   to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slide-in-left {
+  from { opacity: 0; transform: translateX(-20px); }
+  to { opacity: 1; transform: translateX(0); }
 }
 ```
 
@@ -124,6 +124,8 @@ Define animations in globals.css:
 ## Theme System
 
 **NEVER hardcode colors. Use theme variables from globals.css.**
+
+> **Exception:** SVG icon/logo files may use hardcoded brand colors (e.g. `fill="#9945FF"`) when they represent exact, non-tokenizable brand values.
 
 ```tsx
 // ❌ BAD
@@ -210,7 +212,8 @@ Using `next/font` for optimized font loading (configured in layout.tsx):
 |-------|------|-------|
 | Default (body) | iMuch | (none needed) |
 | "EXECUTE" logo | Jost | `font-display` |
-| Special headings | Fyodor | `font-fyodor` |
+| UI / demo components | IBM Plex Sans | `font-ibm-plex` |
+| Sans fallback | Geist Sans | `font-sans` |
 | Code | Geist Mono | `font-mono` |
 
 ```tsx
@@ -220,16 +223,16 @@ Using `next/font` for optimized font loading (configured in layout.tsx):
 // Jost for branding
 <span className="font-display">EXECUTE</span>
 
-// Fyodor for special headings
-<h2 className="font-fyodor">Heading</h2>
+// IBM Plex Sans for UI / demo components
+<div className="font-ibm-plex">Demo content</div>
 
 // Monospace for code
 <code className="font-mono">const x = 1</code>
 ```
 
 - Fonts are self-hosted via `next/font` (no external requests)
-- Local fonts (iMuch, Fyodor) in `src/fonts/`
-- Google fonts (Jost, Geist) loaded automatically
+- Local fonts (iMuch) in `src/fonts/`
+- Google fonts (Jost, Geist, IBM Plex Sans) loaded automatically
 
 ### Code Splitting
 
