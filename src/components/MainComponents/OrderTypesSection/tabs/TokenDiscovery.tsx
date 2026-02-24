@@ -1,5 +1,5 @@
 import { FadeIn } from "@/components/shared";
-import TokenDiscoveryDemoCard from "./TokenDiscoveryDemoCard";
+import TokenDiscoveryDemoCard from "./demos/TokenDiscoveryDemoCard";
 
 export default function TokenDiscovery() {
   return (
@@ -16,10 +16,10 @@ export default function TokenDiscovery() {
             Every Chain. Every Launch. One Feed.
           </h3>
           <p className="text-[14px] lg:text-[20px] leading-[1.45] tracking-[-0.07px] lg:tracking-[-0.1px] text-typo-sec">
-            Real-time aggregation from dozens of launchpads. Filter by chain, age,
-            volume, liquidity.
-            <br /> Surface opportunities the moment they deploy — before the crowd
-            even knows they exist.
+            Real-time aggregation from dozens of launchpads. Filter by chain,
+            age, volume, liquidity.
+            <br /> Surface opportunities the moment they deploy — before the
+            crowd even knows they exist.
           </p>
         </FadeIn>
       </div>

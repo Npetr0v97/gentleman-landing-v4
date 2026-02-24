@@ -1,5 +1,5 @@
 import { FadeIn } from "@/components/shared";
-import ProOrderDemoForm from "./ProOrderDemoForm";
+import ProOrderDemoForm from "./demos/ProOrderDemoForm";
 
 export default function ProOrderTypes() {
   return (
@@ -11,9 +11,10 @@ export default function ProOrderTypes() {
             Beyond buy and sell.
           </h3>
           <p className="mt-1.5 max-w-[580px] text-[14px] lg:text-lg leading-[1.45] lg:leading-relaxed tracking-[-0.07px] lg:tracking-normal text-typo-sec">
-            Ladder in. Scale out. Trail stops. Chain take-profits with stop-losses
-            in a single setup. Stack conditional orders that fire in sequence - so
-            your strategy plays out exactly as planned, even while you sleep.
+            Ladder in. Scale out. Trail stops. Chain take-profits with
+            stop-losses in a single setup. Stack conditional orders that fire in
+            sequence - so your strategy plays out exactly as planned, even while
+            you sleep.
           </p>
         </FadeIn>
       </div>

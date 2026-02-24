@@ -1,8 +1,8 @@
 import Image from "next/image";
 import { ExternalLink } from "lucide-react";
 import { FadeIn, SlideInLeft } from "@/components/shared";
-import AnimatedExeDecor from "./AnimatedExeDecor";
-import Divider from "./Divider";
+import AnimatedExeDecor from "../shared/AnimatedExeDecor";
+import Divider from "../shared/Divider";
 import InviteTradeEarnCard from "./InviteTradeEarnCard";
 
 export default function LastFeaturesSection() {

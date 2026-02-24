@@ -2,7 +2,7 @@
 
 import { FadeIn } from "@/components/shared";
 
-import Divider from "./Divider";
+import Divider from "../shared/Divider";
 
 export default function Header() {
   return (

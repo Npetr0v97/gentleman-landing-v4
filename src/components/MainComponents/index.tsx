@@ -1,12 +1,12 @@
 export { default as MainComponents } from "./MainComponents";
 export { default as Header } from "./Header";
-export { default as Divider } from "./Divider";
+export { default as Divider } from "../shared/Divider";
 export { default as Background } from "./Background";
 export { default as Card } from "./Card";
-export { default as FirstRow } from "./FirstRow";
-export { default as SecondRow } from "./SecondRow";
+export { default as FirstRow } from "./CardRows/FirstRow";
+export { default as SecondRow } from "./CardRows/SecondRow";
 export { default as BrandButton } from "./BrandButton";
 export { default as BrandRows } from "./BrandRows";
 export { default as TradersDemandSection } from "./TradersDemandSection";
 export { default as CreateOrderTypesSection } from "./OrderTypesSection";
-export { default as AnimatedExeDecor } from "./AnimatedExeDecor";
+export { default as AnimatedExeDecor } from "../shared/AnimatedExeDecor";

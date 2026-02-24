@@ -1,6 +1,6 @@
 import { ScaleIn } from "@/components/shared";
 
-import AnimatedExeDecor from "./AnimatedExeDecor";
+import AnimatedExeDecor from "../shared/AnimatedExeDecor";
 
 export default function TradersDemandSection() {
   return (

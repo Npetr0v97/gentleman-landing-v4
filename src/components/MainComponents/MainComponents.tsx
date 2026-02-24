@@ -3,13 +3,13 @@ import { CHAIN_ITEMS, DEX_ITEMS } from "@/constants";
 
 import Background from "./Background";
 import BrandRows from "./BrandRows";
-import FirstRow from "./FirstRow";
-import FourthRow from "./FourthRow";
+import FirstRow from "./CardRows/FirstRow";
+import FourthRow from "./CardRows/FourthRow";
 import Header from "./Header";
 import LastFeaturesSection from "./LastFeaturesSection";
 import OrderTypesSection from "./OrderTypesSection";
-import SecondRow from "./SecondRow";
-import ThirdRow from "./ThirdRow";
+import SecondRow from "./CardRows/SecondRow";
+import ThirdRow from "./CardRows/ThirdRow";
 import TradersDemandSection from "./TradersDemandSection";
 import TurnKeySection from "./TurnKeySection";
 export default function MainComponents() {

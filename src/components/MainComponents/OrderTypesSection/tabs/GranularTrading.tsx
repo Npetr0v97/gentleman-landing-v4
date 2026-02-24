@@ -1,5 +1,5 @@
 import { FadeIn } from "@/components/shared";
-import { GranularTradingDemo } from "./GranularTradingDemo";
+import { GranularTradingDemo } from "./demos/GranularTradingDemo";
 
 export default function GranularTrading() {
   return (
@@ -17,9 +17,9 @@ export default function GranularTrading() {
           </h3>
           <p className="mt-1.5 text-[14px] lg:text-xl leading-[1.45] tracking-[-0.07px] lg:tracking-tight text-typo-sec">
             Slippage, priority fees, gas limits, position sizing, auto-sell
-            triggers - configure everything down to the decimal. Save presets for
-            different strategies and switch between them instantly. Nothing is
-            hardcoded. Everything is yours to tune.
+            triggers - configure everything down to the decimal. Save presets
+            for different strategies and switch between them instantly. Nothing
+            is hardcoded. Everything is yours to tune.
           </p>
         </FadeIn>
       </div>

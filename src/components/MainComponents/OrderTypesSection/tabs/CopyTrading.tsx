@@ -1,5 +1,5 @@
 import { FadeIn } from "@/components/shared";
-import CopyTradingDemoRow from "./CopyTradingDemoRow";
+import CopyTradingDemoRow from "./demos/CopyTradingDemoRow";
 
 export default function CopyTrading() {
   return (
@@ -17,8 +17,8 @@ export default function CopyTrading() {
           </h3>
           <p className="text-[14px] lg:text-xl leading-[1.45] tracking-[-0.07px] lg:tracking-tight text-typo-sec">
             Copy buys and sells from any wallet with fully customizable
-            parameters. Set position limits, filters, and risk controls – capture
-            the edge without blind exposure.
+            parameters. Set position limits, filters, and risk controls –
+            capture the edge without blind exposure.
           </p>
         </FadeIn>
       </div>

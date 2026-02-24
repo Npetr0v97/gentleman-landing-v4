@@ -1,4 +1,4 @@
-import Divider from "../MainComponents/Divider";
+import Divider from "../shared/Divider";
 import FadeIn from "../shared/FadeIn";
 import QnASection from "./QnASection";
 import TelegramDemo from "./TelegramDemo";

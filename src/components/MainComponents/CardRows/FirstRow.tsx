@@ -1,7 +1,7 @@
 import { CARD_BACKGROUNDS } from "@/constants";
 import { FadeIn } from "@/components/shared";
 
-import Card from "./Card";
+import Card from "../Card";
 
 export default function FirstRow() {
   return (
