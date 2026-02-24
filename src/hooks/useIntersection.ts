@@ -27,7 +27,7 @@ export default function useIntersection(threshold = FADE_IN_INTERSECTION_THRESHO
     return () => {
       observer.disconnect();
     };
-  }, []);
+  }, [threshold]);
 
   return { ref, isInView };
 }

@@ -298,7 +298,6 @@
   --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
   --font-display: var(--font-jost), ui-sans-serif, system-ui, sans-serif;
-  --font-fyodor: var(--font-fyodor), ui-sans-serif, system-ui, sans-serif;
   --font-ibm-plex:
     var(--font-ibm-plex-sans), "IBM Plex Sans", ui-sans-serif, system-ui,
     sans-serif;

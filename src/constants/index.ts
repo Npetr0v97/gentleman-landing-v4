@@ -1,14 +1,7 @@
 import type { LucideIcon } from "lucide-react";
 import { Archive, ChartLine, ShoppingCart, Tag } from "lucide-react";
+import dynamic from "next/dynamic";
 
-import {
-  Analytics,
-  CopyTrading,
-  GranularTrading,
-  ProOrderTypes,
-  TokenDiscovery,
-  Tracking,
-} from "@/components/MainComponents/OrderTypesSection/tabs";
 import type { Tab } from "@/components/MainComponents/OrderTypesSection/Navigation";
 import type {
   Corner,
@@ -152,12 +145,12 @@ export const DEX_ITEMS = [
 ];
 
 export const TAB_COMPONENTS: Record<Tab, React.ComponentType> = {
-  "PRO Order Types": ProOrderTypes,
-  "Granular Trading": GranularTrading,
-  "Token Discovery": TokenDiscovery,
-  Tracking: Tracking,
-  "Copy Trading": CopyTrading,
-  Analytics: Analytics,
+  "PRO Order Types": dynamic(() => import("@/components/MainComponents/OrderTypesSection/tabs/ProOrderTypes")),
+  "Granular Trading": dynamic(() => import("@/components/MainComponents/OrderTypesSection/tabs/GranularTrading")),
+  "Token Discovery": dynamic(() => import("@/components/MainComponents/OrderTypesSection/tabs/TokenDiscovery")),
+  Tracking: dynamic(() => import("@/components/MainComponents/OrderTypesSection/tabs/Tracking")),
+  "Copy Trading": dynamic(() => import("@/components/MainComponents/OrderTypesSection/tabs/CopyTrading")),
+  Analytics: dynamic(() => import("@/components/MainComponents/OrderTypesSection/tabs/Analytics")),
 };
 
 export const TAB_BACKGROUNDS: Record<Tab, string> = {

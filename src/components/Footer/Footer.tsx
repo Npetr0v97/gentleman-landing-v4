@@ -68,6 +68,7 @@ export default function Footer() {
           muted
           loop
           playsInline
+          preload="none"
           className="absolute inset-0 h-full w-full object-cover"
         >
           <source src="/videos/footer.mp4" type="video/mp4" />
