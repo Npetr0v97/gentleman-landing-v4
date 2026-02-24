@@ -8,7 +8,6 @@ import {
   Percent,
   SquareMinus,
   SquarePen,
-  SquarePlus,
   WalletMinimal,
 } from "lucide-react";
 

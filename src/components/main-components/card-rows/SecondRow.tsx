@@ -15,7 +15,7 @@ export default function SecondRow() {
           description={
             <>
               Proprietary execution engine. <br />
-              Your orders don't wait - they cut to the front.
+              Your orders don&apos;t wait - they cut to the front.
             </>
           }
           backgroundImage={CARD_BACKGROUNDS.FIRST_IN}

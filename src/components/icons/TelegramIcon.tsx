@@ -3,7 +3,7 @@ interface TelegramIconProps {
   size?: number
 }
 
-export function TelegramIcon({ className, size = 9 }: TelegramIconProps) {
+export function TelegramIcon({ className }: TelegramIconProps) {
   return (
     <svg
       width="10"

@@ -3,7 +3,7 @@ interface DiscordIconProps {
   size?: number
 }
 
-export function DiscordIcon({ className, size = 9 }: DiscordIconProps) {
+export function DiscordIcon({ className }: DiscordIconProps) {
   return (
     <svg
       width="21"
